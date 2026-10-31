@@ -1,0 +1,3014 @@
+{
+ "id": "wf-bai-giang",
+ "title": "Phân biệt từ loại (Word formation) – Bài giảng video",
+ "description": "Nghe giảng lý thuyết về danh từ, động từ, tính từ, trạng từ rồi làm bài tập ở các mốc dừng.",
+ "scoring": {
+  "fullMarkMax": 5,
+  "passRatio": 0.8
+ },
+ "timeline": [
+  {
+   "type": "theory",
+   "chip": "A · Danh từ (nouns)",
+   "heading": "A. Danh từ – nouns",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Danh từ là những từ chỉ **người, sự vật, sự việc, khái niệm, hiện tượng, địa điểm** hay nơi chốn."
+    },
+    {
+     "t": "p",
+     "text": "Ví dụ:"
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "en": "car",
+       "vi": "ô tô"
+      },
+      {
+       "en": "lady",
+       "vi": "người phụ nữ"
+      },
+      {
+       "en": "Paris",
+       "vi": "thành phố Paris"
+      }
+     ]
+    }
+   ],
+   "narration": [
+    {
+     "lang": "vi",
+     "text": "Phần A. Danh từ, trong tiếng Anh gọi là nouns."
+    },
+    {
+     "lang": "vi",
+     "text": "Danh từ là những từ chỉ người, sự vật, sự việc, khái niệm, hiện tượng, địa điểm hay nơi chốn.",
+     "hl": "p0"
+    },
+    {
+     "lang": "vi",
+     "text": "Ví dụ:",
+     "hl": "p1"
+    },
+    {
+     "lang": "en",
+     "text": "car",
+     "hl": "l0"
+    },
+    {
+     "lang": "vi",
+     "text": "nghĩa là ô tô.",
+     "hl": "l0"
+    },
+    {
+     "lang": "en",
+     "text": "lady",
+     "hl": "l1"
+    },
+    {
+     "lang": "vi",
+     "text": "nghĩa là người phụ nữ.",
+     "hl": "l1"
+    },
+    {
+     "lang": "en",
+     "text": "Paris",
+     "hl": "l2"
+    },
+    {
+     "lang": "vi",
+     "text": "là thành phố Paris.",
+     "hl": "l2"
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "chip": "A · Danh từ (nouns)",
+   "heading": "Dấu hiệu nhận biết danh từ (1/2)",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Hậu tố danh từ",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "−tion",
+       "educa**tion** / imagina**tion** / na**tion**",
+       null
+      ],
+      [
+       "−sion",
+       "vi**sion** / televi**sion** / impres**sion**",
+       null
+      ],
+      [
+       "−ment",
+       "move**ment** / environ**ment** / pave**ment**",
+       null
+      ],
+      [
+       "−ce",
+       "differen**ce** / confiden**ce** / applian**ce**",
+       null
+      ],
+      [
+       "−ness",
+       "kind**ness** / happi**ness** / careful**ness**",
+       null
+      ],
+      [
+       "−er/or",
+       "work**er** / driv**er** / coordinat**or** / ment**or**",
+       "(thường là những danh từ chỉ người)"
+      ],
+      [
+       "−ity",
+       "abil**ity** / responsibil**ity**",
+       null
+      ]
+     ]
+    }
+   ],
+   "narration": [
+    {
+     "lang": "vi",
+     "text": "Dấu hiệu nhận biết danh từ: danh từ tiếng Anh thường được nhận biết bởi các đuôi, hay còn gọi là hậu tố. Chúng ta cùng xem từng đuôi."
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r0"
+    },
+    {
+     "lang": "en",
+     "text": "tion, as in: education, imagination, nation.",
+     "hl": "r0"
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r1"
+    },
+    {
+     "lang": "en",
+     "text": "sion, as in: vision, television, impression.",
+     "hl": "r1"
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r2"
+    },
+    {
+     "lang": "en",
+     "text": "ment, as in: movement, environment, pavement.",
+     "hl": "r2"
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r3"
+    },
+    {
+     "lang": "en",
+     "text": "c e, as in: difference, confidence, appliance.",
+     "hl": "r3"
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r4"
+    },
+    {
+     "lang": "en",
+     "text": "ness, as in: kindness, happiness, carefulness.",
+     "hl": "r4"
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r5"
+    },
+    {
+     "lang": "en",
+     "text": "e r, or o r, as in: worker, driver, coordinator, mentor.",
+     "hl": "r5"
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi này thường là những danh từ chỉ người.",
+     "hl": "r5"
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r6"
+    },
+    {
+     "lang": "en",
+     "text": "ity, as in: ability, responsibility.",
+     "hl": "r6"
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "chip": "A · Danh từ (nouns)",
+   "heading": "Dấu hiệu nhận biết danh từ (2/2)",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Hậu tố danh từ",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "−ship",
+       "friend**ship** / relation**ship** / champion**ship**",
+       null
+      ],
+      [
+       "−ics",
+       "polit**ics** / econom**ics** / phys**ics**",
+       null
+      ],
+      [
+       "−dom",
+       "free**dom** / king**dom** / bore**dom**",
+       null
+      ],
+      [
+       "−ture",
+       "na**ture** / pic**ture** / crea**ture**",
+       null
+      ],
+      [
+       "−cy",
+       "constan**cy** / priva**cy** / competen**cy**",
+       null
+      ],
+      [
+       "−an/ian",
+       "music**ian** / politic**ian** / magic**ian**",
+       null
+      ],
+      [
+       "−th",
+       "leng**th** / grow**th** / you**th**",
+       null
+      ]
+     ]
+    }
+   ],
+   "narration": [
+    {
+     "lang": "vi",
+     "text": "Chúng ta tiếp tục với các đuôi còn lại."
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r0"
+    },
+    {
+     "lang": "en",
+     "text": "ship, as in: friendship, relationship, championship.",
+     "hl": "r0"
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r1"
+    },
+    {
+     "lang": "en",
+     "text": "ics, as in: politics, economics, physics.",
+     "hl": "r1"
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r2"
+    },
+    {
+     "lang": "en",
+     "text": "dom, as in: freedom, kingdom, boredom.",
+     "hl": "r2"
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r3"
+    },
+    {
+     "lang": "en",
+     "text": "ture, as in: nature, picture, creature.",
+     "hl": "r3"
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r4"
+    },
+    {
+     "lang": "en",
+     "text": "c y, as in: constancy, privacy, competency.",
+     "hl": "r4"
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r5"
+    },
+    {
+     "lang": "en",
+     "text": "an, or ian, as in: musician, politician, magician.",
+     "hl": "r5"
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r6"
+    },
+    {
+     "lang": "en",
+     "text": "t h, as in: length, growth, youth.",
+     "hl": "r6"
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "chip": "A · Danh từ (nouns)",
+   "heading": "Bài tập 1: Odd-One-Out",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "I. Odd-One-Out: Khoanh tròn **danh từ** trong các câu sau."
+    },
+    {
+     "t": "p",
+     "text": "Mỗi câu có 4 từ, chỉ một từ là danh từ. Hãy chọn từ đó."
+    }
+   ],
+   "narration": [
+    {
+     "lang": "vi",
+     "text": "Bây giờ chúng ta làm bài tập. Bài tập một, Odd-One-Out.",
+     "hl": "p0"
+    },
+    {
+     "lang": "vi",
+     "text": "Trong mỗi câu có bốn từ, nhưng chỉ có một từ là danh từ. Hãy chọn từ đó.",
+     "hl": "p1"
+    },
+    {
+     "lang": "vi",
+     "text": "Bạn cần làm đúng từ tám mươi phần trăm để được xem tiếp. Nếu chưa đạt, bạn sẽ phải xem lại phần lý thuyết."
+    }
+   ]
+  },
+  {
+   "type": "cp",
+   "id": "n-ooo",
+   "tag": "1",
+   "rewindTo": 0,
+   "title": "Odd-One-Out – danh từ",
+   "intro": "Chọn từ là danh từ trong mỗi câu.",
+   "questions": [
+    {
+     "id": "c1",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "play",
+      "playful",
+      "painfully",
+      "player"
+     ],
+     "answer": 3,
+     "explanation": "player là danh từ. Các từ còn lại: play (v), playful (adj), painfully (adv)."
+    },
+    {
+     "id": "c2",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "collector",
+      "collect",
+      "collected",
+      "often"
+     ],
+     "answer": 0,
+     "explanation": "collector là danh từ. Các từ còn lại: collect (v), collected (V-ed), often (adv)."
+    },
+    {
+     "id": "c3",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "decorate",
+      "decoration",
+      "decoratively",
+      "decorative"
+     ],
+     "answer": 1,
+     "explanation": "decoration là danh từ. Các từ còn lại: decorate (v), decoratively (adv), decorative (adj)."
+    },
+    {
+     "id": "c4",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "imagine",
+      "imaginative",
+      "imaginably",
+      "imagination"
+     ],
+     "answer": 3,
+     "explanation": "imagination là danh từ. Các từ còn lại: imagine (v), imaginative (adj), imaginably (adv)."
+    },
+    {
+     "id": "c5",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "please",
+      "pleasant",
+      "pleasantly",
+      "pleasure"
+     ],
+     "answer": 3,
+     "explanation": "pleasure là danh từ. Các từ còn lại: please (v), pleasant (adj), pleasantly (adv)."
+    },
+    {
+     "id": "c6",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "safe",
+      "safety",
+      "safely",
+      "protect"
+     ],
+     "answer": 1,
+     "explanation": "safety là danh từ. Các từ còn lại: safe (adj), safely (adv), protect (v)."
+    },
+    {
+     "id": "c7",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "invitation",
+      "inviting",
+      "invitingly",
+      "invite"
+     ],
+     "answer": 0,
+     "explanation": "invitation là danh từ. Các từ còn lại: inviting (adj), invitingly (adv), invite (v)."
+    },
+    {
+     "id": "c8",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "temperate",
+      "hurt",
+      "healthily",
+      "temperature"
+     ],
+     "answer": 3,
+     "explanation": "temperature là danh từ. Các từ còn lại: temperate (adj), hurt (v), healthily (adv)."
+    },
+    {
+     "id": "c9",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "pain",
+      "painful",
+      "painfully",
+      "hurting"
+     ],
+     "answer": 0,
+     "explanation": "pain là danh từ. Các từ còn lại: painful (adj), painfully (adv), hurting (V-ing)."
+    },
+    {
+     "id": "c10",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "sicken",
+      "sick",
+      "sickness",
+      "sickly"
+     ],
+     "answer": 2,
+     "explanation": "sickness là danh từ. Các từ còn lại: sicken (v), sick (adj), sickly (adj)."
+    },
+    {
+     "id": "c11",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "appoint",
+      "appointed",
+      "appointment",
+      "regularly"
+     ],
+     "answer": 2,
+     "explanation": "appointment là danh từ. Các từ còn lại: appoint (v), appointed (V-ed), regularly (adv)."
+    },
+    {
+     "id": "c12",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "depressing",
+      "depressed",
+      "depressingly",
+      "depression"
+     ],
+     "answer": 3,
+     "explanation": "depression là danh từ. Các từ còn lại: depressing (adj), depressed (adj), depressingly (adv)."
+    },
+    {
+     "id": "c13",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "create",
+      "creativity",
+      "creatively",
+      "creative"
+     ],
+     "answer": 1,
+     "explanation": "creativity là danh từ. Các từ còn lại: create (v), creatively (adv), creative (adj)."
+    },
+    {
+     "id": "c14",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "compete",
+      "competitive",
+      "competitively",
+      "competitions"
+     ],
+     "answer": 3,
+     "explanation": "competitions là danh từ. Các từ còn lại: compete (v), competitive (adj), competitively (adv)."
+    },
+    {
+     "id": "c15",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "bakery",
+      "baked",
+      "warmly",
+      "bake"
+     ],
+     "answer": 0,
+     "explanation": "bakery là danh từ. Các từ còn lại: baked (V-ed), warmly (adv), bake (v)."
+    },
+    {
+     "id": "c16",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "act",
+      "actor",
+      "actively",
+      "active"
+     ],
+     "answer": 1,
+     "explanation": "actor là danh từ. Các từ còn lại: act (v), actively (adv), active (adj)."
+    },
+    {
+     "id": "c17",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "donate",
+      "donated",
+      "willingly",
+      "donation"
+     ],
+     "answer": 3,
+     "explanation": "donation là danh từ. Các từ còn lại: donate (v), donated (V-ed), willingly (adv)."
+    },
+    {
+     "id": "c18",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "happiness",
+      "happily",
+      "enjoy",
+      "happy"
+     ],
+     "answer": 0,
+     "explanation": "happiness là danh từ. Các từ còn lại: happily (adv), enjoy (v), happy (adj)."
+    },
+    {
+     "id": "c19",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "differ",
+      "different",
+      "difference",
+      "differently"
+     ],
+     "answer": 2,
+     "explanation": "difference là danh từ. Các từ còn lại: differ (v), different (adj), differently (adv)."
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "chip": "A · Danh từ (nouns)",
+   "heading": "Bài tập 2: Điền từ",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "II. Điền vào chỗ trống **danh từ** của các từ đã cho."
+    },
+    {
+     "t": "p",
+     "text": "VD: Basketball **players** will find our new trainers comfortable and efficient. (PLAY)"
+    }
+   ],
+   "narration": [
+    {
+     "lang": "vi",
+     "text": "Bài tập hai. Điền vào chỗ trống danh từ của các từ đã cho.",
+     "hl": "p0"
+    },
+    {
+     "lang": "vi",
+     "text": "Ví dụ:",
+     "hl": "p1"
+    },
+    {
+     "lang": "en",
+     "text": "Basketball players will find our new trainers comfortable and efficient. The given word is: play.",
+     "hl": "p1"
+    },
+    {
+     "lang": "vi",
+     "text": "Từ play biến thành players, là danh từ chỉ người. Bạn hãy làm các câu tiếp theo nhé.",
+     "hl": "p1"
+    },
+    {
+     "lang": "vi",
+     "text": "Bạn cần làm đúng từ tám mươi phần trăm để được xem tiếp."
+    }
+   ]
+  },
+  {
+   "type": "cp",
+   "id": "n-fill",
+   "tag": "2",
+   "rewindTo": 0,
+   "title": "Điền danh từ",
+   "intro": "Điền danh từ của từ trong ngoặc vào chỗ trống.",
+   "questions": [
+    {
+     "id": "c1",
+     "type": "fill",
+     "prompt": "Nick's hobby is collecting stamps. He is a stamp ____.",
+     "hint": "COLLECT",
+     "answer": [
+      "collector"
+     ],
+     "explanation": "(COLLECT) → collector"
+    },
+    {
+     "id": "c2",
+     "type": "fill",
+     "prompt": "The photocopy is between the ____ and the drugstore.",
+     "hint": "BAKE",
+     "answer": [
+      "bakery"
+     ],
+     "explanation": "(BAKE) → bakery"
+    },
+    {
+     "id": "c3",
+     "type": "fill",
+     "prompt": "Is your brother an ____?",
+     "hint": "ACT",
+     "answer": [
+      "actor"
+     ],
+     "explanation": "(ACT) → actor"
+    },
+    {
+     "id": "c4",
+     "type": "fill",
+     "prompt": "It costs 10 dollars to rent the ____ equipment.",
+     "hint": "SAFE",
+     "answer": [
+      "safety"
+     ],
+     "explanation": "(SAFE) → safety"
+    },
+    {
+     "id": "c5",
+     "type": "fill",
+     "prompt": "Kate sent me an ____ for her birthday yesterday.",
+     "hint": "INVITE",
+     "answer": [
+      "invitation"
+     ],
+     "explanation": "(INVITE) → invitation"
+    },
+    {
+     "id": "c6",
+     "type": "fill",
+     "prompt": "Rob has a ____ of 39.5°C.",
+     "hint": "TEMPERATE",
+     "answer": [
+      "temperature"
+     ],
+     "explanation": "(TEMPERATE) → temperature"
+    },
+    {
+     "id": "c7",
+     "type": "fill",
+     "prompt": "I have a ____ in my back. I'm going to lie down.",
+     "hint": "PAINFUL",
+     "answer": [
+      "pain"
+     ],
+     "explanation": "(PAINFUL) → pain"
+    },
+    {
+     "id": "c8",
+     "type": "fill",
+     "prompt": "I have an ____ with my doctor at 5 p.m.",
+     "hint": "APPOINT",
+     "answer": [
+      "appointment"
+     ],
+     "explanation": "(APPOINT) → appointment"
+    },
+    {
+     "id": "c9",
+     "type": "fill",
+     "prompt": "That's a bad ____. Why don't you have a glass of water?",
+     "hint": "COUGHING",
+     "answer": [
+      "cough"
+     ],
+     "explanation": "(COUGHING) → cough"
+    },
+    {
+     "id": "c10",
+     "type": "fill",
+     "prompt": "My sister has a big ____ of stamps.",
+     "hint": "COLLECT",
+     "answer": [
+      "collection"
+     ],
+     "explanation": "(COLLECT) → collection"
+    },
+    {
+     "id": "c11",
+     "type": "fill",
+     "prompt": "You can use carved eggshells as ____ in your house.",
+     "hint": "DECORATE",
+     "answer": [
+      "decorations",
+      "decoration"
+     ],
+     "explanation": "(DECORATE) → decorations"
+    },
+    {
+     "id": "c12",
+     "type": "fill",
+     "prompt": "He can reduce his serious ____ when he relaxes in time.",
+     "hint": "DEPRESSED",
+     "answer": [
+      "depression"
+     ],
+     "explanation": "(DEPRESSED) → depression"
+    },
+    {
+     "id": "c13",
+     "type": "fill",
+     "prompt": "People admire his ____ to the community.",
+     "hint": "DONATE",
+     "answer": [
+      "donation",
+      "donations"
+     ],
+     "explanation": "(DONATE) → donation"
+    },
+    {
+     "id": "c14",
+     "type": "fill",
+     "prompt": "Lan was absent from class because of her ____.",
+     "hint": "SICK",
+     "answer": [
+      "sickness"
+     ],
+     "explanation": "(SICK) → sickness"
+    },
+    {
+     "id": "c15",
+     "type": "fill",
+     "prompt": "Reading books can also develop our ____.",
+     "hint": "IMAGINE",
+     "answer": [
+      "imagination"
+     ],
+     "explanation": "(IMAGINE) → imagination"
+    },
+    {
+     "id": "c16",
+     "type": "fill",
+     "prompt": "Taking up a hobby will give you ____ and help you relax.",
+     "hint": "PLEASE",
+     "answer": [
+      "pleasure"
+     ],
+     "explanation": "(PLEASE) → pleasure"
+    },
+    {
+     "id": "c17",
+     "type": "fill",
+     "prompt": "Trung's new essay has ____.",
+     "hint": "CREATE",
+     "answer": [
+      "creativity"
+     ],
+     "explanation": "(CREATE) → creativity"
+    },
+    {
+     "id": "c18",
+     "type": "fill",
+     "prompt": "There are six ____ in our school.",
+     "hint": "COMPETITIVE",
+     "answer": [
+      "competitions"
+     ],
+     "explanation": "(COMPETITIVE) → competitions"
+    },
+    {
+     "id": "c19",
+     "type": "fill",
+     "prompt": "There is no ____ between my answer and his.",
+     "hint": "DIFFER",
+     "answer": [
+      "difference"
+     ],
+     "explanation": "(DIFFER) → difference"
+    },
+    {
+     "id": "c20",
+     "type": "fill",
+     "prompt": "There are about 200 ____ in this company.",
+     "hint": "EMPLOY",
+     "answer": [
+      "employees"
+     ],
+     "explanation": "(EMPLOY) → employees"
+    },
+    {
+     "id": "c21",
+     "type": "fill",
+     "prompt": "Let's bring ____ to children every day.",
+     "hint": "HAPPY",
+     "answer": [
+      "happiness"
+     ],
+     "explanation": "(HAPPY) → happiness"
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "chip": "B · Động từ (verbs)",
+   "heading": "B. Động từ – verbs",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Động từ là những từ chỉ **hành động** hoặc chỉ **trạng thái** của một người hay sự vật nào đó."
+    },
+    {
+     "t": "p",
+     "text": "Ví dụ:"
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "en": "drive",
+       "vi": "lái xe"
+      },
+      {
+       "en": "cook",
+       "vi": "nấu ăn"
+      },
+      {
+       "en": "run",
+       "vi": "chạy"
+      },
+      {
+       "en": "feel",
+       "vi": "cảm thấy"
+      },
+      {
+       "en": "hope",
+       "vi": "hy vọng"
+      }
+     ]
+    }
+   ],
+   "narration": [
+    {
+     "lang": "vi",
+     "text": "Phần B. Động từ, trong tiếng Anh gọi là verbs."
+    },
+    {
+     "lang": "vi",
+     "text": "Động từ là những từ chỉ hành động hoặc chỉ trạng thái của một người hay sự vật nào đó.",
+     "hl": "p0"
+    },
+    {
+     "lang": "vi",
+     "text": "Ví dụ:",
+     "hl": "p1"
+    },
+    {
+     "lang": "en",
+     "text": "drive",
+     "hl": "l0"
+    },
+    {
+     "lang": "vi",
+     "text": "là lái xe.",
+     "hl": "l0"
+    },
+    {
+     "lang": "en",
+     "text": "cook",
+     "hl": "l1"
+    },
+    {
+     "lang": "vi",
+     "text": "là nấu ăn.",
+     "hl": "l1"
+    },
+    {
+     "lang": "en",
+     "text": "run",
+     "hl": "l2"
+    },
+    {
+     "lang": "vi",
+     "text": "là chạy.",
+     "hl": "l2"
+    },
+    {
+     "lang": "en",
+     "text": "feel",
+     "hl": "l3"
+    },
+    {
+     "lang": "vi",
+     "text": "là cảm thấy.",
+     "hl": "l3"
+    },
+    {
+     "lang": "en",
+     "text": "hope",
+     "hl": "l4"
+    },
+    {
+     "lang": "vi",
+     "text": "là hy vọng.",
+     "hl": "l4"
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "chip": "B · Động từ (verbs)",
+   "heading": "Dấu hiệu nhận biết động từ",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Hậu tố động từ",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "−ate",
+       "demonstr**ate** / illustr**ate**",
+       null
+      ],
+      [
+       "−en",
+       "length**en** / soft**en** / short**en**",
+       null
+      ],
+      [
+       "−ify",
+       "clar**ify** / ident**ify** / beaut**ify**",
+       null
+      ],
+      [
+       "−ise/ize",
+       "minim**ize** / maxim**ize** / real**ize** / industrial**ize**",
+       null
+      ]
+     ]
+    }
+   ],
+   "narration": [
+    {
+     "lang": "vi",
+     "text": "Dấu hiệu nhận biết động từ: động từ tiếng Anh thường có các đuôi sau."
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r0"
+    },
+    {
+     "lang": "en",
+     "text": "ate, as in: demonstrate, illustrate.",
+     "hl": "r0"
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r1"
+    },
+    {
+     "lang": "en",
+     "text": "e n, as in: lengthen, soften, shorten.",
+     "hl": "r1"
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r2"
+    },
+    {
+     "lang": "en",
+     "text": "ify, as in: clarify, identify, beautify.",
+     "hl": "r2"
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r3"
+    },
+    {
+     "lang": "en",
+     "text": "i s e, or i z e, as in: minimize, maximize, realize, industrialize.",
+     "hl": "r3"
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "chip": "B · Động từ (verbs)",
+   "heading": "Bài tập 1: Odd-One-Out",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "I. Odd-One-Out: Khoanh tròn **động từ** trong các câu sau."
+    },
+    {
+     "t": "p",
+     "text": "Mỗi câu có 4 từ, chỉ một từ là động từ. Hãy chọn từ đó."
+    }
+   ],
+   "narration": [
+    {
+     "lang": "vi",
+     "text": "Bây giờ chúng ta làm bài tập. Bài tập một, Odd-One-Out.",
+     "hl": "p0"
+    },
+    {
+     "lang": "vi",
+     "text": "Trong mỗi câu có bốn từ, nhưng chỉ có một từ là động từ. Hãy chọn từ đó.",
+     "hl": "p1"
+    },
+    {
+     "lang": "vi",
+     "text": "Bạn cần làm đúng từ tám mươi phần trăm để được xem tiếp. Nếu chưa đạt, bạn sẽ phải xem lại phần lý thuyết."
+    }
+   ]
+  },
+  {
+   "type": "cp",
+   "id": "v-ooo",
+   "tag": "3",
+   "rewindTo": 7,
+   "title": "Odd-One-Out – động từ",
+   "intro": "Chọn từ là động từ trong mỗi câu.",
+   "questions": [
+    {
+     "id": "c1",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Collector",
+      "Widen",
+      "Wide",
+      "Widely"
+     ],
+     "answer": 1,
+     "explanation": "Widen là động từ. Các từ còn lại: Collector (n), Wide (adj), Widely (adv)."
+    },
+    {
+     "id": "c2",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Painful",
+      "Pain",
+      "Painfully",
+      "Hurt"
+     ],
+     "answer": 3,
+     "explanation": "Hurt là động từ. Các từ còn lại: Painful (adj), Pain (n), Painfully (adv)."
+    },
+    {
+     "id": "c3",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Sickness",
+      "Sick",
+      "Sickly",
+      "Sneeze"
+     ],
+     "answer": 3,
+     "explanation": "Sneeze là động từ. Các từ còn lại: Sickness (n), Sick (adj), Sickly (adj)."
+    },
+    {
+     "id": "c4",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Decorate",
+      "Decorative",
+      "Decoratively",
+      "Decoration"
+     ],
+     "answer": 0,
+     "explanation": "Decorate là động từ. Các từ còn lại: Decorative (adj), Decoratively (adv), Decoration (n)."
+    },
+    {
+     "id": "c5",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Careful",
+      "Collect",
+      "Collection",
+      "Carefully"
+     ],
+     "answer": 1,
+     "explanation": "Collect là động từ. Các từ còn lại: Careful (adj), Collection (n), Carefully (adv)."
+    },
+    {
+     "id": "c6",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Imagination",
+      "Imaginative",
+      "Imagine",
+      "Imaginary"
+     ],
+     "answer": 2,
+     "explanation": "Imagine là động từ. Các từ còn lại: Imagination (n), Imaginative (adj), Imaginary (adj)."
+    },
+    {
+     "id": "c7",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Please",
+      "Pleasant",
+      "Pleasantly",
+      "Pleasure"
+     ],
+     "answer": 0,
+     "explanation": "Please là động từ. Các từ còn lại: Pleasant (adj), Pleasantly (adv), Pleasure (n)."
+    },
+    {
+     "id": "c8",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Invitation",
+      "Invited",
+      "Invitingly",
+      "Invite"
+     ],
+     "answer": 3,
+     "explanation": "Invite là động từ. Các từ còn lại: Invitation (n), Invited (V-ed), Invitingly (adv)."
+    },
+    {
+     "id": "c9",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Concentration",
+      "Concentrated",
+      "Concentrating",
+      "Concentrate"
+     ],
+     "answer": 3,
+     "explanation": "Concentrate là động từ. Các từ còn lại: Concentration (n), Concentrated (V-ed), Concentrating (V-ing)."
+    },
+    {
+     "id": "c10",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Competition",
+      "Competitive",
+      "Competitively",
+      "Compete"
+     ],
+     "answer": 3,
+     "explanation": "Compete là động từ. Các từ còn lại: Competition (n), Competitive (adj), Competitively (adv)."
+    },
+    {
+     "id": "c11",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Actor",
+      "Active",
+      "Act",
+      "Action"
+     ],
+     "answer": 2,
+     "explanation": "Act là động từ. Các từ còn lại: Actor (n), Active (adj), Action (n)."
+    },
+    {
+     "id": "c12",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Donation",
+      "Donor",
+      "Donate",
+      "Donation"
+     ],
+     "answer": 2,
+     "explanation": "Donate là động từ. Các từ còn lại: Donation (n), Donor (n), Donation (n)."
+    },
+    {
+     "id": "c13",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Employ",
+      "Employment",
+      "Employable",
+      "Employee"
+     ],
+     "answer": 0,
+     "explanation": "Employ là động từ. Các từ còn lại: Employment (n), Employable (adj), Employee (n)."
+    },
+    {
+     "id": "c14",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Difference",
+      "Different",
+      "Differently",
+      "Differ"
+     ],
+     "answer": 3,
+     "explanation": "Differ là động từ. Các từ còn lại: Difference (n), Different (adj), Differently (adv)."
+    },
+    {
+     "id": "c15",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Provider",
+      "Provide",
+      "Provided",
+      "Provision"
+     ],
+     "answer": 1,
+     "explanation": "Provide là động từ. Các từ còn lại: Provider (n), Provided (V-ed), Provision (n)."
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "chip": "B · Động từ (verbs)",
+   "heading": "Bài tập 2: Điền từ",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "II. Điền vào chỗ trống **động từ** của các từ đã cho."
+    },
+    {
+     "t": "p",
+     "text": "VD: I like reading books because it **widens** my knowledge. (WIDE)"
+    }
+   ],
+   "narration": [
+    {
+     "lang": "vi",
+     "text": "Bài tập hai. Điền vào chỗ trống động từ của các từ đã cho.",
+     "hl": "p0"
+    },
+    {
+     "lang": "vi",
+     "text": "Ví dụ:",
+     "hl": "p1"
+    },
+    {
+     "lang": "en",
+     "text": "I like reading books because it widens my knowledge. The given word is: wide.",
+     "hl": "p1"
+    },
+    {
+     "lang": "vi",
+     "text": "Từ wide biến thành widens, là động từ chia ở ngôi thứ ba số ít. Bạn hãy làm các câu tiếp theo nhé.",
+     "hl": "p1"
+    },
+    {
+     "lang": "vi",
+     "text": "Bạn cần làm đúng từ tám mươi phần trăm để được xem tiếp."
+    }
+   ]
+  },
+  {
+   "type": "cp",
+   "id": "v-fill",
+   "tag": "4",
+   "rewindTo": 7,
+   "title": "Điền động từ",
+   "intro": "Điền động từ của từ trong ngoặc vào chỗ trống.",
+   "questions": [
+    {
+     "id": "c1",
+     "type": "fill",
+     "prompt": "My arm ____ after the table tennis match.",
+     "hint": "HURT",
+     "answer": [
+      "hurts",
+      "hurt"
+     ],
+     "explanation": "(HURT) → hurts"
+    },
+    {
+     "id": "c2",
+     "type": "fill",
+     "prompt": "He continues ____ because he is catching a flu.",
+     "hint": "SNEEZE",
+     "answer": [
+      "sneezing",
+      "to sneeze"
+     ],
+     "explanation": "(SNEEZE) → sneezing"
+    },
+    {
+     "id": "c3",
+     "type": "fill",
+     "prompt": "Governments should properly ____ the public on renewable energy sources.",
+     "hint": "EDUCATE",
+     "answer": [
+      "educate"
+     ],
+     "explanation": "(EDUCATE) → educate"
+    },
+    {
+     "id": "c4",
+     "type": "fill",
+     "prompt": "We plan to ____ the school hall with colorful lanterns for the festival.",
+     "hint": "DECORATE",
+     "answer": [
+      "decorate"
+     ],
+     "explanation": "(DECORATE) → decorate"
+    },
+    {
+     "id": "c5",
+     "type": "fill",
+     "prompt": "The council decided to ____ the entrance to the park last year.",
+     "hint": "WIDE",
+     "answer": [
+      "widen"
+     ],
+     "explanation": "(WIDE) → widen"
+    },
+    {
+     "id": "c6",
+     "type": "fill",
+     "prompt": "She proudly ____ all her classmates to her upcoming birthday party every year.",
+     "hint": "INVITE",
+     "answer": [
+      "invites"
+     ],
+     "explanation": "(INVITE) → invites"
+    },
+    {
+     "id": "c7",
+     "type": "fill",
+     "prompt": "Pollution and habitat loss ____ many species in the rainforest.",
+     "hint": "DANGER",
+     "answer": [
+      "endanger"
+     ],
+     "explanation": "(DANGER) → endanger"
+    },
+    {
+     "id": "c8",
+     "type": "fill",
+     "prompt": "The loud thunder unexpectedly ____ the little children, making them cry.",
+     "hint": "SCARY",
+     "answer": [
+      "scared",
+      "scares"
+     ],
+     "explanation": "(SCARY) → scared"
+    },
+    {
+     "id": "c9",
+     "type": "fill",
+     "prompt": "If you touch that hot plate, you might seriously ____ your hand.",
+     "hint": "BURNING",
+     "answer": [
+      "burn"
+     ],
+     "explanation": "(BURNING) → burn"
+    },
+    {
+     "id": "c10",
+     "type": "fill",
+     "prompt": "The manager will ____ a new team leader next Monday.",
+     "hint": "APPOINT",
+     "answer": [
+      "appoint"
+     ],
+     "explanation": "(APPOINT) → appoint"
+    },
+    {
+     "id": "c11",
+     "type": "fill",
+     "prompt": "Please ____ fully on your test if you want to pass it easily.",
+     "hint": "CONCENTRATE",
+     "answer": [
+      "concentrate"
+     ],
+     "explanation": "(CONCENTRATE) → concentrate"
+    },
+    {
+     "id": "c12",
+     "type": "fill",
+     "prompt": "My mother usually ____ cookies every weekend when she has free time.",
+     "hint": "BAKE",
+     "answer": [
+      "bakes"
+     ],
+     "explanation": "(BAKE) → bakes"
+    },
+    {
+     "id": "c13",
+     "type": "fill",
+     "prompt": "They hope to ____ their new song live at the music festival this summer.",
+     "hint": "SING",
+     "answer": [
+      "sing"
+     ],
+     "explanation": "(SING) → sing"
+    },
+    {
+     "id": "c14",
+     "type": "fill",
+     "prompt": "The local factory decided to ____ 50 new workers this quarter.",
+     "hint": "EMPLOY",
+     "answer": [
+      "employ"
+     ],
+     "explanation": "(EMPLOY) → employ"
+    },
+    {
+     "id": "c15",
+     "type": "fill",
+     "prompt": "Last week, students actively ____ books and clothes to the charity fund.",
+     "hint": "DONATE",
+     "answer": [
+      "donated"
+     ],
+     "explanation": "(DONATE) → donated"
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "chip": "C · Tính từ (adjectives)",
+   "heading": "C. Tính từ – adjectives (adj)",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Tính từ là những từ **miêu tả tính chất** của sự vật, sự việc, hiện tượng."
+    },
+    {
+     "t": "p",
+     "text": "Ví dụ:"
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "en": "hot",
+       "vi": "nóng"
+      },
+      {
+       "en": "beautiful",
+       "vi": "đẹp"
+      },
+      {
+       "en": "kind",
+       "vi": "tốt bụng"
+      }
+     ]
+    }
+   ],
+   "narration": [
+    {
+     "lang": "vi",
+     "text": "Phần C. Tính từ, trong tiếng Anh gọi là adjectives, viết tắt là a d j."
+    },
+    {
+     "lang": "vi",
+     "text": "Tính từ là những từ miêu tả tính chất của sự vật, sự việc, hiện tượng.",
+     "hl": "p0"
+    },
+    {
+     "lang": "vi",
+     "text": "Ví dụ:",
+     "hl": "p1"
+    },
+    {
+     "lang": "en",
+     "text": "hot",
+     "hl": "l0"
+    },
+    {
+     "lang": "vi",
+     "text": "là nóng.",
+     "hl": "l0"
+    },
+    {
+     "lang": "en",
+     "text": "beautiful",
+     "hl": "l1"
+    },
+    {
+     "lang": "vi",
+     "text": "là đẹp.",
+     "hl": "l1"
+    },
+    {
+     "lang": "en",
+     "text": "kind",
+     "hl": "l2"
+    },
+    {
+     "lang": "vi",
+     "text": "là tốt bụng.",
+     "hl": "l2"
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "chip": "C · Tính từ (adjectives)",
+   "heading": "Dấu hiệu nhận biết tính từ (1/2)",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Hậu tố tính từ",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "−al",
+       "nation**al** / roy**al** / glob**al**",
+       null
+      ],
+      [
+       "−ful",
+       "beauti**ful** / aw**ful** / care**ful** / peace**ful**",
+       null
+      ],
+      [
+       "−less",
+       "home**less** / care**less** / use**less** / hope**less**",
+       null
+      ],
+      [
+       "−ive",
+       "act**ive** / imaginat**ive** / creat**ive** / impress**ive**",
+       null
+      ],
+      [
+       "−able",
+       "forgett**able** / unbeliev**able** / reli**able**",
+       null
+      ]
+     ]
+    }
+   ],
+   "narration": [
+    {
+     "lang": "vi",
+     "text": "Dấu hiệu nhận biết tính từ: tính từ tiếng Anh thường có các đuôi sau."
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r0"
+    },
+    {
+     "lang": "en",
+     "text": "a l, as in: national, royal, global.",
+     "hl": "r0"
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r1"
+    },
+    {
+     "lang": "en",
+     "text": "ful, as in: beautiful, awful, careful, peaceful.",
+     "hl": "r1"
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r2"
+    },
+    {
+     "lang": "en",
+     "text": "less, as in: homeless, careless, useless, hopeless.",
+     "hl": "r2"
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r3"
+    },
+    {
+     "lang": "en",
+     "text": "ive, as in: active, imaginative, creative, impressive.",
+     "hl": "r3"
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r4"
+    },
+    {
+     "lang": "en",
+     "text": "able, as in: forgettable, unbelievable, reliable.",
+     "hl": "r4"
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "chip": "C · Tính từ (adjectives)",
+   "heading": "Dấu hiệu nhận biết tính từ (2/2)",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Hậu tố tính từ",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "−ous",
+       "danger**ous** / mysteri**ous** / humor**ous** / fam**ous**",
+       null
+      ],
+      [
+       "−ish",
+       "self**ish** / child**ish** / fool**ish**",
+       null
+      ],
+      [
+       "−ed",
+       "bor**ed** / excit**ed**",
+       null
+      ],
+      [
+       "−ese",
+       "Chin**ese** / Vietnam**ese** / Japan**ese**",
+       null
+      ],
+      [
+       "−ic",
+       "class**ic** / iron**ic** / poet**ic** / icon**ic**",
+       null
+      ]
+     ]
+    }
+   ],
+   "narration": [
+    {
+     "lang": "vi",
+     "text": "Chúng ta tiếp tục với các đuôi còn lại."
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r0"
+    },
+    {
+     "lang": "en",
+     "text": "o u s, as in: dangerous, mysterious, humorous, famous.",
+     "hl": "r0"
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r1"
+    },
+    {
+     "lang": "en",
+     "text": "ish, as in: selfish, childish, foolish.",
+     "hl": "r1"
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r2"
+    },
+    {
+     "lang": "en",
+     "text": "e d, as in: bored, excited.",
+     "hl": "r2"
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r3"
+    },
+    {
+     "lang": "en",
+     "text": "ese, as in: Chinese, Vietnamese, Japanese.",
+     "hl": "r3"
+    },
+    {
+     "lang": "vi",
+     "text": "Đuôi",
+     "hl": "r4"
+    },
+    {
+     "lang": "en",
+     "text": "i c, as in: classic, ironic, poetic, iconic.",
+     "hl": "r4"
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "chip": "C · Tính từ (adjectives)",
+   "heading": "Bài tập 1: Odd-One-Out",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "I. Odd-One-Out: Khoanh tròn **tính từ** trong các câu sau."
+    },
+    {
+     "t": "p",
+     "text": "Mỗi câu có 4 từ, chỉ một từ là tính từ. Hãy chọn từ đó."
+    }
+   ],
+   "narration": [
+    {
+     "lang": "vi",
+     "text": "Bây giờ chúng ta làm bài tập. Bài tập một, Odd-One-Out.",
+     "hl": "p0"
+    },
+    {
+     "lang": "vi",
+     "text": "Trong mỗi câu có bốn từ, nhưng chỉ có một từ là tính từ. Hãy chọn từ đó.",
+     "hl": "p1"
+    },
+    {
+     "lang": "vi",
+     "text": "Bạn cần làm đúng từ tám mươi phần trăm để được xem tiếp. Nếu chưa đạt, bạn sẽ phải xem lại phần lý thuyết."
+    }
+   ]
+  },
+  {
+   "type": "cp",
+   "id": "a-ooo",
+   "tag": "5",
+   "rewindTo": 13,
+   "title": "Odd-One-Out – tính từ",
+   "intro": "Chọn từ là tính từ trong mỗi câu.",
+   "questions": [
+    {
+     "id": "c1",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Noise",
+      "Noisily",
+      "Annoy",
+      "Funny"
+     ],
+     "answer": 3,
+     "explanation": "Funny là tính từ. Các từ còn lại: Noise (n), Noisily (adv), Annoy (v)."
+    },
+    {
+     "id": "c2",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Education",
+      "Educational",
+      "Educationally",
+      "Educate"
+     ],
+     "answer": 1,
+     "explanation": "Educational là tính từ. Các từ còn lại: Education (n), Educationally (adv), Educate (v)."
+    },
+    {
+     "id": "c3",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Creative",
+      "Creativity",
+      "Creatively",
+      "Creation"
+     ],
+     "answer": 0,
+     "explanation": "Creative là tính từ. Các từ còn lại: Creativity (n), Creatively (adv), Creation (n)."
+    },
+    {
+     "id": "c4",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Beauty",
+      "Beautify",
+      "Beautifully",
+      "Beautiful"
+     ],
+     "answer": 3,
+     "explanation": "Beautiful là tính từ. Các từ còn lại: Beauty (n), Beautify (v), Beautifully (adv)."
+    },
+    {
+     "id": "c5",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Wonder",
+      "Wonderfully",
+      "Widen",
+      "Wonderful"
+     ],
+     "answer": 3,
+     "explanation": "Wonderful là tính từ. Các từ còn lại: Wonder (n), Wonderfully (adv), Widen (v)."
+    },
+    {
+     "id": "c6",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Excitement",
+      "Exciting",
+      "Excitedly",
+      "Exercise"
+     ],
+     "answer": 1,
+     "explanation": "Exciting là tính từ. Các từ còn lại: Excitement (n), Excitedly (adv), Exercise (n)."
+    },
+    {
+     "id": "c7",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Scared",
+      "Safety",
+      "Save",
+      "Scare"
+     ],
+     "answer": 0,
+     "explanation": "Scared là tính từ. Các từ còn lại: Safety (n), Save (v), Scare (v)."
+    },
+    {
+     "id": "c8",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Danger",
+      "Endanger",
+      "Dangerous",
+      "Dangerously"
+     ],
+     "answer": 2,
+     "explanation": "Dangerous là tính từ. Các từ còn lại: Danger (n), Endanger (v), Dangerously (adv)."
+    },
+    {
+     "id": "c9",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Medicine",
+      "Medical",
+      "Treat",
+      "Treatment"
+     ],
+     "answer": 1,
+     "explanation": "Medical là tính từ. Các từ còn lại: Medicine (n), Treat (v), Treatment (n)."
+    },
+    {
+     "id": "c10",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Allergy",
+      "Reaction",
+      "React",
+      "Allergic"
+     ],
+     "answer": 3,
+     "explanation": "Allergic là tính từ. Các từ còn lại: Allergy (n), Reaction (n), React (v)."
+    },
+    {
+     "id": "c11",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Happiness",
+      "Happy",
+      "Happily",
+      "Unhappily"
+     ],
+     "answer": 1,
+     "explanation": "Happy là tính từ. Các từ còn lại: Happiness (n), Happily (adv), Unhappily (adv)."
+    },
+    {
+     "id": "c12",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Talk",
+      "Talking",
+      "Talkative",
+      "Talkatively"
+     ],
+     "answer": 2,
+     "explanation": "Talkative là tính từ. Các từ còn lại: Talk (v), Talking (V-ing), Talkatively (adv)."
+    },
+    {
+     "id": "c13",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Sunshine",
+      "Sunny",
+      "Sunlight",
+      "Sun"
+     ],
+     "answer": 1,
+     "explanation": "Sunny là tính từ. Các từ còn lại: Sunshine (n), Sunlight (n), Sun (n)."
+    },
+    {
+     "id": "c14",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Friend",
+      "Friendship",
+      "Friendliness",
+      "Friendly"
+     ],
+     "answer": 3,
+     "explanation": "Friendly là tính từ. Các từ còn lại: Friend (n), Friendship (n), Friendliness (n)."
+    },
+    {
+     "id": "c15",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Homeless",
+      "Homeownership",
+      "House",
+      "Home"
+     ],
+     "answer": 0,
+     "explanation": "Homeless là tính từ. Các từ còn lại: Homeownership (n), House (n), Home (n)."
+    },
+    {
+     "id": "c16",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Health",
+      "Healthy",
+      "Heal",
+      "Healthily"
+     ],
+     "answer": 1,
+     "explanation": "Healthy là tính từ. Các từ còn lại: Health (n), Heal (v), Healthily (adv)."
+    },
+    {
+     "id": "c17",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Famous",
+      "Famously",
+      "Farmer",
+      "Fame"
+     ],
+     "answer": 0,
+     "explanation": "Famous là tính từ. Các từ còn lại: Famously (adv), Farmer (n), Fame (n)."
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "chip": "C · Tính từ (adjectives)",
+   "heading": "Bài tập 2: Điền từ",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "II. Điền vào chỗ trống **tính từ** của các từ đã cho."
+    }
+   ],
+   "narration": [
+    {
+     "lang": "vi",
+     "text": "Bài tập hai. Điền vào chỗ trống tính từ của các từ đã cho.",
+     "hl": "p0"
+    },
+    {
+     "lang": "vi",
+     "text": "Bạn cần làm đúng từ tám mươi phần trăm để được xem tiếp."
+    }
+   ]
+  },
+  {
+   "type": "cp",
+   "id": "a-fill",
+   "tag": "6",
+   "rewindTo": 13,
+   "title": "Điền tính từ",
+   "intro": "Điền tính từ của từ trong ngoặc vào chỗ trống.",
+   "questions": [
+    {
+     "id": "c1",
+     "type": "fill",
+     "prompt": "Sports help ____ children with different moral values.",
+     "hint": "EDUCATION",
+     "answer": [
+      "educate"
+     ],
+     "explanation": "(EDUCATION) → educate"
+    },
+    {
+     "id": "c2",
+     "type": "fill",
+     "prompt": "Jack always makes his friends laugh. He is very ____.",
+     "hint": "FUN",
+     "answer": [
+      "funny"
+     ],
+     "explanation": "(FUN) → funny"
+    },
+    {
+     "id": "c3",
+     "type": "fill",
+     "prompt": "The ____ shopping mall has put off various shoppers on weekends.",
+     "hint": "CROWD",
+     "answer": [
+      "crowded"
+     ],
+     "explanation": "(CROWD) → crowded"
+    },
+    {
+     "id": "c4",
+     "type": "fill",
+     "prompt": "Hoa is very ____ and she paints very well.",
+     "hint": "CREATE",
+     "answer": [
+      "creative"
+     ],
+     "explanation": "(CREATE) → creative"
+    },
+    {
+     "id": "c5",
+     "type": "fill",
+     "prompt": "My uncle usually takes a lot of ____ photos.",
+     "hint": "BEAUTY",
+     "answer": [
+      "beautiful"
+     ],
+     "explanation": "(BEAUTY) → beautiful"
+    },
+    {
+     "id": "c6",
+     "type": "fill",
+     "prompt": "I think collecting old bowls is a very ____ hobby.",
+     "hint": "BORE",
+     "answer": [
+      "boring"
+     ],
+     "explanation": "(BORE) → boring"
+    },
+    {
+     "id": "c7",
+     "type": "fill",
+     "prompt": "Model making is a ____ way of spending time.",
+     "hint": "WONDER",
+     "answer": [
+      "wonderful"
+     ],
+     "explanation": "(WONDER) → wonderful"
+    },
+    {
+     "id": "c8",
+     "type": "fill",
+     "prompt": "Scuba diving looks ____. I think I will try it.",
+     "hint": "EXCITE",
+     "answer": [
+      "exciting"
+     ],
+     "explanation": "(EXCITE) → exciting"
+    },
+    {
+     "id": "c9",
+     "type": "fill",
+     "prompt": "The first time I went rock climbing, I was really ____.",
+     "hint": "SCARY",
+     "answer": [
+      "scared"
+     ],
+     "explanation": "(SCARY) → scared"
+    },
+    {
+     "id": "c10",
+     "type": "fill",
+     "prompt": "My brother is really into extreme sports like rock climbing or zorbing, but my mum thinks they're too ____.",
+     "hint": "DANGER",
+     "answer": [
+      "dangerous"
+     ],
+     "explanation": "(DANGER) → dangerous"
+    },
+    {
+     "id": "c11",
+     "type": "fill",
+     "prompt": "She is still receiving a ____ treatment in a hospital.",
+     "hint": "MEDICINE",
+     "answer": [
+      "medical"
+     ],
+     "explanation": "(MEDICINE) → medical"
+    },
+    {
+     "id": "c12",
+     "type": "fill",
+     "prompt": "She's ____ to seafood. So when she eats them, she will have stomachache problems.",
+     "hint": "ALLERGY",
+     "answer": [
+      "allergic"
+     ],
+     "explanation": "(ALLERGY) → allergic"
+    },
+    {
+     "id": "c13",
+     "type": "fill",
+     "prompt": "Today Lien is ____ because she misses her parents.",
+     "hint": "HAPPY",
+     "answer": [
+      "unhappy"
+     ],
+     "explanation": "(HAPPY) → unhappy"
+    },
+    {
+     "id": "c14",
+     "type": "fill",
+     "prompt": "They are ____ students.",
+     "hint": "TALK",
+     "answer": [
+      "talkative"
+     ],
+     "explanation": "(TALK) → talkative"
+    },
+    {
+     "id": "c15",
+     "type": "fill",
+     "prompt": "He feels very ____ because he often helps this town.",
+     "hint": "HELP",
+     "answer": [
+      "helpful"
+     ],
+     "explanation": "(HELP) → helpful"
+    },
+    {
+     "id": "c16",
+     "type": "fill",
+     "prompt": "Do you know the name of the new ____ girl in our class?",
+     "hint": "BEAUTY",
+     "answer": [
+      "beautiful"
+     ],
+     "explanation": "(BEAUTY) → beautiful"
+    },
+    {
+     "id": "c17",
+     "type": "fill",
+     "prompt": "You should be ____ when driving.",
+     "hint": "CARE",
+     "answer": [
+      "careful"
+     ],
+     "explanation": "(CARE) → careful"
+    },
+    {
+     "id": "c18",
+     "type": "fill",
+     "prompt": "You shouldn't eat ____ food.",
+     "hint": "HEALTH",
+     "answer": [
+      "unhealthy"
+     ],
+     "explanation": "(HEALTH) → unhealthy"
+    },
+    {
+     "id": "c19",
+     "type": "fill",
+     "prompt": "My friend and I write to each other ____.",
+     "hint": "REGULAR",
+     "answer": [
+      "regularly"
+     ],
+     "explanation": "(REGULAR) → regularly"
+    },
+    {
+     "id": "c20",
+     "type": "fill",
+     "prompt": "There is an ____ football match this afternoon.",
+     "hint": "EXCITE",
+     "answer": [
+      "exciting"
+     ],
+     "explanation": "(EXCITE) → exciting"
+    },
+    {
+     "id": "c21",
+     "type": "fill",
+     "prompt": "This is the ____ pagoda in Bac Giang.",
+     "hint": "OLD",
+     "answer": [
+      "oldest"
+     ],
+     "explanation": "(OLD) → oldest"
+    },
+    {
+     "id": "c22",
+     "type": "fill",
+     "prompt": "My house is ____ than yours.",
+     "hint": "BIG",
+     "answer": [
+      "bigger"
+     ],
+     "explanation": "(BIG) → bigger"
+    },
+    {
+     "id": "c23",
+     "type": "fill",
+     "prompt": "He greets me in a ____ way.",
+     "hint": "FRIEND",
+     "answer": [
+      "friendly"
+     ],
+     "explanation": "(FRIEND) → friendly"
+    },
+    {
+     "id": "c24",
+     "type": "fill",
+     "prompt": "I think we should help ____ people in our town.",
+     "hint": "HOME",
+     "answer": [
+      "homeless"
+     ],
+     "explanation": "(HOME) → homeless"
+    },
+    {
+     "id": "c25",
+     "type": "fill",
+     "prompt": "Minh looks ____ again. What's the matter with him?",
+     "hint": "WORRY",
+     "answer": [
+      "worried"
+     ],
+     "explanation": "(WORRY) → worried"
+    },
+    {
+     "id": "c26",
+     "type": "fill",
+     "prompt": "My father has a ____ computer. He often brings it with him when he's away on business.",
+     "hint": "PORT",
+     "answer": [
+      "portable"
+     ],
+     "explanation": "(PORT) → portable"
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "chip": "D · Trạng từ (adverbs)",
+   "heading": "D. Trạng từ – adverbs",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Trạng từ là từ loại biểu hiện **trạng thái** hay **tình trạng** của người, sự vật, hiện tượng."
+    },
+    {
+     "t": "p",
+     "text": "Ví dụ:"
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "en": "quickly",
+       "vi": "nhanh chóng"
+      },
+      {
+       "en": "well",
+       "vi": "tốt"
+      }
+     ]
+    }
+   ],
+   "narration": [
+    {
+     "lang": "vi",
+     "text": "Phần D. Trạng từ, trong tiếng Anh gọi là adverbs."
+    },
+    {
+     "lang": "vi",
+     "text": "Trạng từ là từ loại biểu hiện trạng thái hay tình trạng của người, sự vật, hiện tượng.",
+     "hl": "p0"
+    },
+    {
+     "lang": "vi",
+     "text": "Ví dụ:",
+     "hl": "p1"
+    },
+    {
+     "lang": "en",
+     "text": "quickly",
+     "hl": "l0"
+    },
+    {
+     "lang": "vi",
+     "text": "là nhanh chóng.",
+     "hl": "l0"
+    },
+    {
+     "lang": "en",
+     "text": "well",
+     "hl": "l1"
+    },
+    {
+     "lang": "vi",
+     "text": "là tốt.",
+     "hl": "l1"
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "chip": "D · Trạng từ (adverbs)",
+   "heading": "Dấu hiệu nhận biết trạng từ",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Trạng từ thường kết thúc bằng **−ly** (VD: carefully, noisily, …) → trạng từ được tạo bởi **tính từ + −ly**."
+    },
+    {
+     "t": "p",
+     "text": "Một số trường hợp đặc biệt:"
+    },
+    {
+     "t": "list",
+     "items": [
+      {
+       "en": "fast (adj) → fast (adv)"
+      },
+      {
+       "en": "good (adj) → well (adv)"
+      },
+      {
+       "en": "early (adj) → early (adv)"
+      },
+      {
+       "en": "friendly (adj) → friendly (adv)"
+      }
+     ]
+    }
+   ],
+   "narration": [
+    {
+     "lang": "vi",
+     "text": "Dấu hiệu nhận biết trạng từ. Trạng từ thường kết thúc bằng l y, ví dụ:",
+     "hl": "p0"
+    },
+    {
+     "lang": "en",
+     "text": "carefully, noisily",
+     "hl": "p0"
+    },
+    {
+     "lang": "vi",
+     "text": "Trạng từ được tạo bởi tính từ thêm l y.",
+     "hl": "p0"
+    },
+    {
+     "lang": "vi",
+     "text": "Một số trường hợp đặc biệt:",
+     "hl": "p1"
+    },
+    {
+     "lang": "en",
+     "text": "fast",
+     "hl": "l0"
+    },
+    {
+     "lang": "vi",
+     "text": "giữ nguyên là",
+     "hl": "l0"
+    },
+    {
+     "lang": "en",
+     "text": "fast",
+     "hl": "l0"
+    },
+    {
+     "lang": "vi",
+     "text": "khi làm trạng từ.",
+     "hl": "l0"
+    },
+    {
+     "lang": "en",
+     "text": "good",
+     "hl": "l1"
+    },
+    {
+     "lang": "vi",
+     "text": "chuyển thành",
+     "hl": "l1"
+    },
+    {
+     "lang": "en",
+     "text": "well",
+     "hl": "l1"
+    },
+    {
+     "lang": "en",
+     "text": "early",
+     "hl": "l2"
+    },
+    {
+     "lang": "vi",
+     "text": "giữ nguyên là",
+     "hl": "l2"
+    },
+    {
+     "lang": "en",
+     "text": "early",
+     "hl": "l2"
+    },
+    {
+     "lang": "en",
+     "text": "friendly",
+     "hl": "l3"
+    },
+    {
+     "lang": "vi",
+     "text": "giữ nguyên là",
+     "hl": "l3"
+    },
+    {
+     "lang": "en",
+     "text": "friendly",
+     "hl": "l3"
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "chip": "D · Trạng từ (adverbs)",
+   "heading": "Bài tập 1: Odd-One-Out",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "I. Odd-One-Out: Khoanh tròn **trạng từ** trong các câu sau."
+    },
+    {
+     "t": "p",
+     "text": "Mỗi câu có 4 từ, chỉ một từ là trạng từ. Hãy chọn từ đó."
+    }
+   ],
+   "narration": [
+    {
+     "lang": "vi",
+     "text": "Bây giờ chúng ta làm bài tập. Bài tập một, Odd-One-Out.",
+     "hl": "p0"
+    },
+    {
+     "lang": "vi",
+     "text": "Trong mỗi câu có bốn từ, nhưng chỉ có một từ là trạng từ. Hãy chọn từ đó.",
+     "hl": "p1"
+    },
+    {
+     "lang": "vi",
+     "text": "Bạn cần làm đúng từ tám mươi phần trăm để được xem tiếp. Nếu chưa đạt, bạn sẽ phải xem lại phần lý thuyết."
+    }
+   ]
+  },
+  {
+   "type": "cp",
+   "id": "d-ooo",
+   "tag": "7",
+   "rewindTo": 20,
+   "title": "Odd-One-Out – trạng từ",
+   "intro": "Chọn từ là trạng từ trong mỗi câu.",
+   "questions": [
+    {
+     "id": "c1",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Noise",
+      "Noisy",
+      "Annoy",
+      "Noisily"
+     ],
+     "answer": 3,
+     "explanation": "Noisily là trạng từ. Các từ còn lại: Noise (n), Noisy (adj), Annoy (v)."
+    },
+    {
+     "id": "c2",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Good",
+      "Better",
+      "Best",
+      "Well"
+     ],
+     "answer": 3,
+     "explanation": "Well là trạng từ. Các từ còn lại: Good (adj), Better (adj), Best (adj)."
+    },
+    {
+     "id": "c3",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Care",
+      "Carefully",
+      "Carefulness",
+      "Careful"
+     ],
+     "answer": 1,
+     "explanation": "Carefully là trạng từ. Các từ còn lại: Care (n), Carefulness (n), Careful (adj)."
+    },
+    {
+     "id": "c4",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Regularly",
+      "Regulate",
+      "Regulation",
+      "Regular"
+     ],
+     "answer": 0,
+     "explanation": "Regularly là trạng từ. Các từ còn lại: Regulate (v), Regulation (n), Regular (adj)."
+    },
+    {
+     "id": "c5",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Dangerous",
+      "Danger",
+      "Dangerously",
+      "Endanger"
+     ],
+     "answer": 2,
+     "explanation": "Dangerously là trạng từ. Các từ còn lại: Dangerous (adj), Danger (n), Endanger (v)."
+    },
+    {
+     "id": "c6",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Creative",
+      "Creatively",
+      "Create",
+      "Creature"
+     ],
+     "answer": 1,
+     "explanation": "Creatively là trạng từ. Các từ còn lại: Creative (adj), Create (v), Creature (n)."
+    },
+    {
+     "id": "c7",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Beauty",
+      "Beautiful",
+      "Beautify",
+      "Beautifully"
+     ],
+     "answer": 3,
+     "explanation": "Beautifully là trạng từ. Các từ còn lại: Beauty (n), Beautiful (adj), Beautify (v)."
+    },
+    {
+     "id": "c8",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Wonder",
+      "Wonderful",
+      "Wonderfully",
+      "Wondering"
+     ],
+     "answer": 2,
+     "explanation": "Wonderfully là trạng từ. Các từ còn lại: Wonder (n), Wonderful (adj), Wondering (V-ing)."
+    },
+    {
+     "id": "c9",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Excitement",
+      "Exciting",
+      "Excite",
+      "Excitedly"
+     ],
+     "answer": 3,
+     "explanation": "Excitedly là trạng từ. Các từ còn lại: Excitement (n), Exciting (adj), Excite (v)."
+    },
+    {
+     "id": "c10",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Medically",
+      "Medical",
+      "Treat",
+      "Medicinal"
+     ],
+     "answer": 0,
+     "explanation": "Medically là trạng từ. Các từ còn lại: Medical (adj), Treat (v), Medicinal (adj)."
+    },
+    {
+     "id": "c11",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Happy",
+      "Happiness",
+      "Unhappy",
+      "Happily"
+     ],
+     "answer": 3,
+     "explanation": "Happily là trạng từ. Các từ còn lại: Happy (adj), Happiness (n), Unhappy (adj)."
+    },
+    {
+     "id": "c12",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Competition",
+      "Competitively",
+      "Compete",
+      "Competitor"
+     ],
+     "answer": 1,
+     "explanation": "Competitively là trạng từ. Các từ còn lại: Competition (n), Compete (v), Competitor (n)."
+    },
+    {
+     "id": "c13",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Active",
+      "Activity",
+      "Act",
+      "Actively"
+     ],
+     "answer": 3,
+     "explanation": "Actively là trạng từ. Các từ còn lại: Active (adj), Activity (n), Act (v)."
+    },
+    {
+     "id": "c14",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Difference",
+      "Differently",
+      "Differ",
+      "Different"
+     ],
+     "answer": 1,
+     "explanation": "Differently là trạng từ. Các từ còn lại: Difference (n), Differ (v), Different (adj)."
+    },
+    {
+     "id": "c15",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Finally",
+      "Finalize",
+      "Finality",
+      "Final"
+     ],
+     "answer": 0,
+     "explanation": "Finally là trạng từ. Các từ còn lại: Finalize (v), Finality (n), Final (adj)."
+    },
+    {
+     "id": "c16",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Easy",
+      "Ease",
+      "Easygoing",
+      "Easily"
+     ],
+     "answer": 3,
+     "explanation": "Easily là trạng từ. Các từ còn lại: Easy (adj), Ease (n), Easygoing (adj)."
+    },
+    {
+     "id": "c17",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Clear",
+      "Clarity",
+      "Clearly",
+      "Clarify"
+     ],
+     "answer": 2,
+     "explanation": "Clearly là trạng từ. Các từ còn lại: Clear (adj), Clarity (n), Clarify (v)."
+    },
+    {
+     "id": "c18",
+     "type": "mcq",
+     "layout": "inline",
+     "prompt": "",
+     "options": [
+      "Strict",
+      "Strictness",
+      "Structure",
+      "Strictly"
+     ],
+     "answer": 3,
+     "explanation": "Strictly là trạng từ. Các từ còn lại: Strict (adj), Strictness (n), Structure (n)."
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "chip": "D · Trạng từ (adverbs)",
+   "heading": "Bài tập 2: Điền từ",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "II. Điền vào chỗ trống **trạng từ** của các từ đã cho."
+    }
+   ],
+   "narration": [
+    {
+     "lang": "vi",
+     "text": "Bài tập hai. Điền vào chỗ trống trạng từ của các từ đã cho.",
+     "hl": "p0"
+    },
+    {
+     "lang": "vi",
+     "text": "Bạn cần làm đúng từ tám mươi phần trăm để được xem tiếp."
+    }
+   ]
+  },
+  {
+   "type": "cp",
+   "id": "d-fill",
+   "tag": "8",
+   "rewindTo": 20,
+   "title": "Điền trạng từ",
+   "intro": "Điền trạng từ của từ trong ngoặc vào chỗ trống.",
+   "questions": [
+    {
+     "id": "c1",
+     "type": "fill",
+     "prompt": "The children are playing ____ in the garden now.",
+     "hint": "NOISE",
+     "answer": [
+      "noisily"
+     ],
+     "explanation": "(NOISE) → noisily"
+    },
+    {
+     "id": "c2",
+     "type": "fill",
+     "prompt": "Is she enough to run one kilometer ____?",
+     "hint": "GOOD",
+     "answer": [
+      "well"
+     ],
+     "explanation": "(GOOD) → well"
+    },
+    {
+     "id": "c3",
+     "type": "fill",
+     "prompt": "You should choose foods and drinks ____ to prevent some dangerous diseases.",
+     "hint": "CARE",
+     "answer": [
+      "carefully"
+     ],
+     "explanation": "(CARE) → carefully"
+    },
+    {
+     "id": "c4",
+     "type": "fill",
+     "prompt": "My friend and I write to each other ____.",
+     "hint": "REGULAR",
+     "answer": [
+      "regularly"
+     ],
+     "explanation": "(REGULAR) → regularly"
+    }
+   ]
+  },
+  {
+   "type": "theory",
+   "chip": "Tổng kết",
+   "heading": "Tổng kết: nhận biết từ loại qua đuôi từ",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Từ loại",
+      "Dấu hiệu thường gặp"
+     ],
+     "rows": [
+      [
+       "Danh từ (n)",
+       "−tion, −sion, −ment, −ness, −ity, −er/or, −ship, −dom, −ture …"
+      ],
+      [
+       "Động từ (v)",
+       "−ate, −en, −ify, −ise/ize"
+      ],
+      [
+       "Tính từ (adj)",
+       "−al, −ful, −less, −ive, −able, −ous, −ish, −ed, −ic"
+      ],
+      [
+       "Trạng từ (adv)",
+       "−ly (và một số trường hợp đặc biệt: fast, well, early …)"
+      ]
+     ]
+    }
+   ],
+   "narration": [
+    {
+     "lang": "vi",
+     "text": "Chúc mừng bạn đã hoàn thành bài giảng. Chúng ta cùng tổng kết lại."
+    },
+    {
+     "lang": "vi",
+     "text": "Danh từ thường có các đuôi như tion, ment, ness, ity.",
+     "hl": "r0"
+    },
+    {
+     "lang": "vi",
+     "text": "Động từ thường có các đuôi ate, en, ify, ize.",
+     "hl": "r1"
+    },
+    {
+     "lang": "vi",
+     "text": "Tính từ thường có các đuôi al, ful, less, ive, able, ous.",
+     "hl": "r2"
+    },
+    {
+     "lang": "vi",
+     "text": "Trạng từ thường kết thúc bằng l y.",
+     "hl": "r3"
+    },
+    {
+     "lang": "vi",
+     "text": "Hãy nhớ nhìn vào đuôi từ và vị trí của từ trong câu để chọn đúng loại từ nhé."
+    }
+   ]
+  }
+ ]
+}
