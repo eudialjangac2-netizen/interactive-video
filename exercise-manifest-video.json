@@ -1,0 +1,24 @@
+{
+  "exercises": [
+    {
+      "id": "wf-bai-giang",
+      "player": "bai-giang-video.html",
+      "title": "Phân biệt từ loại (Word formation) – Bài giảng video",
+      "description": "Nghe giảng lý thuyết có giọng đọc, rồi làm 8 bài tập ở các mốc dừng (danh từ, động từ, tính từ, trạng từ).",
+      "duration": "~25 phút",
+      "tags": [
+        "Word formation",
+        "Có giọng đọc"
+      ]
+    },
+    {
+      "id": "video-demo",
+      "title": "Bài mẫu: kiểm tra kỹ thuật",
+      "description": "Bài thử để kiểm tra mốc dừng, khoá tua, xem lại và ghi kết quả. Thay bằng video thật khi dùng.",
+      "duration": "10 phút",
+      "tags": [
+        "Demo"
+      ]
+    }
+  ]
+}
