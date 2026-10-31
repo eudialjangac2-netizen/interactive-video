@@ -1,0 +1,45 @@
+{
+  "id": "video-demo",
+  "title": "Bài mẫu: kiểm tra kỹ thuật",
+  "description": "Xem video. Đến mỗi mốc dừng, hãy trả lời câu hỏi để xem tiếp. Trả lời sai thì phải tua lại xem lại.",
+  "videoId": "aqz-KE-bpKQ",
+  "scoring": { "fullMarkMax": 5, "passRatio": 0.8 },
+  "theme": { "accent": "#e08a3c", "bg": "#faf6ef" },
+  "checkpoints": [
+    {
+      "id": "m1",
+      "time": 12,
+      "rewindTo": 0,
+      "intro": "[DEMO] Mốc 1: 2 câu, phải đúng cả 2.",
+      "questions": [
+        { "id": "c1", "type": "mcq", "prompt": "[DEMO] Chọn đáp án B.", "options": ["Đáp án A", "Đáp án B", "Đáp án C"], "answer": 1, "explanation": "Câu thử: đáp án đúng là B." },
+        { "id": "c2", "type": "fill", "prompt": "[DEMO] Gõ từ: apple", "answer": ["apple", "Apple"], "explanation": "Câu thử điền từ, chấp nhận nhiều đáp án." }
+      ]
+    },
+    {
+      "id": "m2",
+      "time": 24,
+      "rewindTo": 12,
+      "intro": "[DEMO] Mốc 2: 3 câu, nhiều dạng.",
+      "questions": [
+        { "id": "c1", "type": "tf", "prompt": "[DEMO] Chọn True.", "answer": "True" },
+        { "id": "c2", "type": "tfng", "prompt": "[DEMO] Chọn Not Given.", "answer": "Not Given" },
+        { "id": "c3", "type": "fill", "prompt": "[DEMO] Gõ từ: banana", "answer": "banana" }
+      ]
+    },
+    {
+      "id": "m3",
+      "time": 40,
+      "rewindTo": 24,
+      "intro": "[DEMO] Mốc 3: 6 câu, chỉ cần đúng 5/6 (80%) để qua mốc.",
+      "questions": [
+        { "id": "c1", "type": "mcq", "prompt": "[DEMO] Chọn A.", "options": ["A", "B", "C"], "answer": 0 },
+        { "id": "c2", "type": "mcq", "prompt": "[DEMO] Chọn B.", "options": ["A", "B", "C"], "answer": 1 },
+        { "id": "c3", "type": "mcq", "prompt": "[DEMO] Chọn C.", "options": ["A", "B", "C"], "answer": 2 },
+        { "id": "c4", "type": "mcq", "prompt": "[DEMO] Chọn A.", "options": ["A", "B", "C"], "answer": 0 },
+        { "id": "c5", "type": "mcq", "prompt": "[DEMO] Chọn B.", "options": ["A", "B", "C"], "answer": 1 },
+        { "id": "c6", "type": "mcq", "prompt": "[DEMO] Chọn C.", "options": ["A", "B", "C"], "answer": 2 }
+      ]
+    }
+  ]
+}
