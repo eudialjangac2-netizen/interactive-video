@@ -132,6 +132,42 @@
     }
   ],
   "focusQ": 11,
+  "summary": {
+    "title": {
+      "vi": "Cần ghi nhớ khi làm PET Reading Part 3",
+      "en": "Remember for PET Reading Part 3"
+    },
+    "items": [
+      {
+        "vi": "Trước khi đọc bài, gạch từ khoá trong câu hỏi: ai nói, nói về chủ đề gì.",
+        "en": "Before reading, underline the key words in the question: who is speaking and what the topic is."
+      },
+      {
+        "vi": "Đọc cả 4 lựa chọn và xác định mỗi lựa chọn đang nói về điều gì, rồi mới tìm trong bài.",
+        "en": "Read all 4 options and decide what each one is about, then look in the text."
+      },
+      {
+        "vi": "Đáp án thường là cách diễn đạt khác (paraphrase) của ý trong bài, không phải lặp lại đúng từ.",
+        "en": "The answer is usually a paraphrase of an idea in the text, not the exact same words."
+      },
+      {
+        "vi": "Gặp từ mang ý tuyệt đối như all, always, never, only: kiểm tra phạm vi và ngoại lệ trước khi chọn.",
+        "en": "When you see an absolute word such as all, always, never or only, check the scope and the exceptions before you choose."
+      },
+      {
+        "vi": "Đối chiếu từng lựa chọn với bằng chứng trong bài. Loại lựa chọn bài không nhắc tới hoặc nói khác.",
+        "en": "Compare each option with the evidence in the text. Reject options the text does not mention or says differently."
+      },
+      {
+        "vi": "Chọn đáp án xong phải chỉ ra được cụm bằng chứng trong bài. Không có bằng chứng thì chưa chốt.",
+        "en": "After choosing, point to the evidence in the text. No evidence means you are not ready to decide."
+      },
+      {
+        "vi": "Câu hỏi về ý chung hoặc câu giới thiệu cả bài: chọn đáp án bao quát toàn bài, không chọn một chi tiết nhỏ.",
+        "en": "For a question about the main idea or an introduction to the whole text, choose the option that covers the whole text, not one small detail."
+      }
+    ]
+  },
   "scenes": [
     {
       "id": 1,
