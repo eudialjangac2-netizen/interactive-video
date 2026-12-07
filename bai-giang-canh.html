@@ -98,6 +98,15 @@ body.nosel input{-webkit-user-select:text;user-select:text}
 .warnbox{border:5px solid var(--cane);animation:alarm .9s ease-in-out infinite}
 .warnbox h2{color:var(--cane);font-size:24px}
 .warnbox p{font-size:17px;line-height:1.55;font-weight:600;margin:6px 0 14px}
+#qtrans{position:absolute;inset:0;background:rgba(159,2,22,.97);display:flex;align-items:center;justify-content:center;z-index:4;padding:20px}
+.qtbox{background:var(--paper);border-radius:16px;padding:22px 26px;max-width:560px;width:100%;text-align:center;border:3px solid var(--sugar)}
+.qtbox .prev{display:inline-block;background:var(--okbg);color:#07793f;font-weight:700;border-radius:99px;padding:4px 14px;font-size:14px;margin-bottom:10px}
+.qtbox .big{font-size:34px;font-weight:800;color:var(--xmas);line-height:1.1}
+.qtbox .of{font-size:14px;color:var(--mute);margin:4px 0 10px}
+.qtbox .dots{display:flex;justify-content:center;gap:8px;margin-bottom:12px}
+.qtbox .dots i{width:14px;height:14px;border-radius:50%;background:var(--line);display:block}
+.qtbox .dots i.dn{background:var(--ribbon)}.qtbox .dots i.cu{background:var(--cane);box-shadow:0 0 0 4px var(--candybg)}
+.qtbox .stem{font-size:17px;font-weight:700;color:var(--ink);margin:0 0 16px;line-height:1.45}
 @keyframes alarm{0%,100%{box-shadow:0 0 0 0 rgba(216,46,48,.75)}50%{box-shadow:0 0 0 16px rgba(216,46,48,0)}}
 @media (max-width:760px){#panes{grid-template-columns:1fr;height:auto}.card{max-height:300px}#say{font-size:17px}}
 </style>
@@ -119,6 +128,7 @@ body.nosel input{-webkit-user-select:text;user-select:text}
   </div>
   <svg id="arrows" xmlns="http://www.w3.org/2000/svg"><defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#D82E30"/></marker></defs><g id="ag"></g></svg>
   <div id="start"><div class="box"><h2 id="st_t"></h2><ul id="st_l"></ul><button class="btn go" id="st_b"></button></div></div>
+  <div id="qtrans" hidden><div class="qtbox" id="qtbox"></div></div>
   <div id="end" hidden><div class="box" id="resbox"><div id="en_alert"></div><h2 id="en_t"></h2><div id="en_meta"></div>
     <div id="en_who"></div>
     <div id="en_b"></div><div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn" id="en_r"></button><button class="btn" id="en_c"></button></div></div>
@@ -147,21 +157,26 @@ var FAST=1, LID=P.get('id')||'pet-r3-q11', CFG=window.VIDEO_CONFIG||{};
 var UI={
  vi:{question:'Câu hỏi',start:'Bắt đầu',back:'Quay lại',next:'Tiếp',pause:'Tạm dừng',play:'Tiếp tục',
   rules:['Chữ giảng chạy trên màn hình. Nút Tiếp sáng dần, bấm được khi đã chạy 3/4.','Đến chỗ có câu hỏi, em phải làm đúng mới đi tiếp.','Làm sai thì màn hình hiện lại chỗ cần xem, em làm lại.','Em tua lại được phần đã xem. Làm xong cả bài thì tua tự do.'],
-  intro:'Cách học bài này',done:'Hoàn thành bài giảng',redo:'Xem lại từ đầu',close:'Đóng',wrongs:'Số lần làm sai',none:'Không sai lần nào',
+  intro:'Cách học bài này',qdone:'Xong câu',qgo:'Làm câu',qof:'Câu',qwr:'số lần sai',qsay:'Em chuẩn bị sang câu mới. Bấm nút trên màn hình để bắt đầu.',done:'Hoàn thành bài giảng',redo:'Xem lại từ đầu',close:'Đóng',wrongs:'Số lần làm sai',none:'Không sai lần nào',
   guess:'Em đã đoán trước',final:'Đáp án cuối',same:'Đoán trước đúng',diff:'Đoán trước chưa đúng, nhưng em đã tự sửa bằng cách đọc bài',scene:'Cảnh',review:'Đang xem lại',typebad:'Chữ màu đỏ chưa đúng',typeph:'Gõ ở đây',load:'Không tải được bài giảng.',alert:'📸 Chụp màn hình kết quả này và gửi cho giáo viên',who:'Học sinh',lgs:'Đăng nhập để bắt đầu',lgn:'Họ và tên',lgc:'Mã học sinh',lgb:'Vào học',lge1:'Hãy nhập họ và tên.',lge2:'Mã chưa đúng, hãy thử lại.',lge3:'Thiếu tệp video-config.js trong thư mục gốc.',tbar:'Chế độ giáo viên (không khoá tua, kết quả gắn [TEST])',tshow:'Hiện đáp án',tspeed:'Tốc độ chữ',when:'Thời gian',wt:'Khoan đã! Em đã gửi kết quả cho giáo viên chưa?',wp:'Chụp lại màn hình kết quả và gửi cho giáo viên. Màn hình kết quả chỉ đóng khi em bấm xác nhận đã chụp và đã gửi.',wok:'Em đã chụp màn hình và gửi giáo viên',wback:'Quay lại màn hình kết quả'},
  en:{question:'Question',start:'Start',back:'Back',next:'Next',pause:'Pause',play:'Resume',
   rules:['Lesson text plays on screen. The Next button fills up and works after three quarters.','At a question you must answer correctly to continue.','If you are wrong, the screen shows what to look at again, then you try again.','You can go back to anything you have seen. When you finish, you can move freely.'],
-  intro:'How this lesson works',done:'Lesson complete',redo:'Watch again',close:'Close',wrongs:'Wrong tries',none:'No wrong tries',
+  intro:'How this lesson works',qdone:'Finished question',qgo:'Start question',qof:'Question',qwr:'wrong tries',qsay:'Get ready for the next question. Press the button on the screen to start.',done:'Lesson complete',redo:'Watch again',close:'Close',wrongs:'Wrong tries',none:'No wrong tries',
   guess:'Your first guess',final:'Final answer',same:'Your guess was right',diff:'Your guess was off, but you fixed it by reading the text',scene:'Scene',review:'Reviewing',typebad:'The red letters are not right',typeph:'Type here',load:'Could not load the lesson.',alert:'📸 Take a screenshot of this result and send it to your teacher',who:'Student',lgs:'Log in to start',lgn:'Full name',lgc:'Student code',lgb:'Start',lge1:'Please type your full name.',lge2:'Wrong code, please try again.',lge3:'video-config.js is missing from the root folder.',tbar:'Teacher mode (no locks, results tagged [TEST])',tshow:'Show answer',tspeed:'Text speed',when:'Time',wt:'Wait! Have you sent your result to your teacher?',wp:'Take a screenshot of the result screen and send it to your teacher. The result screen only closes when you confirm you have taken it and sent it.',wok:'I have taken the screenshot and sent it to my teacher',wback:'Back to the result screen'}
 };
 var S={teacher:false,user:'',lang:'vi',lesson:null,i:0,max:0,done:false,phase:'say',elapsed:0,est:3,paused:false,solved:{},wrong:{},guess:null,
-  extra:[],okChunks:[],tp:0,tbad:false,timer:null,last:0,auto:0,log:[],q:null};
+  extra:[],okChunks:[],tp:0,tbad:false,timer:null,last:0,auto:0,log:[],q:null,guessQ:null};
 try{var sv=localStorage.getItem('lang');if(sv==='en'||sv==='vi')S.lang=sv}catch(e){}
 function ui(k){return UI[S.lang][k]}
 function tr(x){if(x==null)return '';if(typeof x==='string')return x;return x[S.lang]||x.vi||''}
 function el(t,c,txt){var e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e}
 function sc(){return S.lesson.scenes[S.i]}
 function review(){return S.done||S.i<S.max}
+function qnOf(s){return s.focusQ||S.lesson.focusQ}
+function qOf(s){var n=qnOf(s);return S.lesson.questions.filter(function(q){return q.n===n})[0]||S.lesson.questions[0]}
+function qIndex(n){var r=0;S.lesson.questions.forEach(function(q,k){if(q.n===n)r=k});return r}
+function cntText(){var L=S.lesson,t=ui('scene')+' '+(S.i+1)+'/'+L.scenes.length;if(L.questions.length>1)t=ui('question')+' '+qnOf(sc())+' · '+t;return t+(review()?' · '+ui('review'):'')}
+function wrongOfQ(n){var t=0;S.lesson.scenes.forEach(function(s,k){if(qnOf(s)===n)t+=S.wrong[k]||0});return t}
 
 /* ---------- text wrapping ---------- */
 function rootOf(k){
@@ -192,7 +207,7 @@ function wrap(root,phrase,cls,nth){
 /* ---------- painting ---------- */
 var ARROWS=[];
 function paint(){
-  var L=S.lesson,q=S.q,s=sc(),r=review();
+  var L=S.lesson,s=sc(),q=qOf(s),r=review();
   var pe=$('#passage');pe.innerHTML='';
   pe.appendChild(el('h3','',L.passage.title));
   L.passage.paras.forEach(function(t){pe.appendChild(el('p','',t))});
@@ -310,9 +325,32 @@ function startScene(){
   $('#feed').textContent='';$('#feed').className='';
   paint();
   renderBar();renderSay();
-  $('#cnt').textContent=ui('scene')+' '+(S.i+1)+'/'+S.lesson.scenes.length+(review()?' · '+ui('review'):'');
+  $('#cnt').textContent=cntText();
   $('#back').disabled=S.i===0;
+  $('#qtrans').hidden=true;
   if(review()){S.phase='review';showAct(true);setNext('ready',1,ui('next'));return}
+  if(S.i>0&&qnOf(S.lesson.scenes[S.i-1])!==qnOf(s)){
+    S.phase='trans';$('#act').hidden=true;setNext('',0,ui('next'));
+    $('#say').textContent=ui('qsay');renderTrans();$('#qtrans').hidden=false;
+    var gb=$('#qt_go');if(gb)gb.focus();
+    return;
+  }
+  beginSay();
+}
+function renderTrans(){
+  var L=S.lesson,s=sc(),n=qnOf(s),q=qOf(s),pn=qnOf(L.scenes[S.i-1]),box=$('#qtbox');box.innerHTML='';
+  var w=wrongOfQ(pn);
+  box.appendChild(el('div','prev','✓ '+ui('qdone')+' '+pn+' · '+ui('qwr')+': '+w));
+  box.appendChild(el('div','big',ui('question')+' '+n));
+  box.appendChild(el('div','of',ui('qof')+' '+(qIndex(n)+1)+'/'+L.questions.length));
+  var dots=el('div','dots');L.questions.forEach(function(x,k){dots.appendChild(el('i',k<qIndex(n)?'dn':k===qIndex(n)?'cu':''))});box.appendChild(dots);
+  box.appendChild(el('div','stem',q.stem));
+  var b=el('button','btn go',ui('qgo')+' '+n+' →');b.id='qt_go';
+  b.onclick=function(){$('#qtrans').hidden=true;beginSay()};
+  box.appendChild(b);
+}
+function beginSay(){
+  var s=sc();renderSay();
   S.phase='say';S.elapsed=0;
   var txt=tr(s.say);S.est=s.sec||Math.max(3,txt.length/10);
   $('#act').hidden=true;
@@ -464,7 +502,7 @@ document.addEventListener('click',function(e){
   if(it.type==='options'){
     var o=e.target.closest('.opt');if(!o)return;
     var k=o.getAttribute('data-k');
-    if(it.mode==='guess'){S.guess=k;document.querySelectorAll('.opt').forEach(function(x){x.classList.remove('picked')});o.classList.add('picked');onSolved()}
+    if(it.mode==='guess'){S.guess=k;S.guessQ=qnOf(s);document.querySelectorAll('.opt').forEach(function(x){x.classList.remove('picked')});o.classList.add('picked');onSolved()}
     else if(k===it.correct){o.classList.add('good');onSolved()}
     else{o.classList.add('bad');var w=it.wrong[k]||{};wrongHit(w.hint,w.fx);
       setTimeout(function(){if(sc()===s&&S.phase==='act'){paint();$('#feed').textContent='✗ '+tr(w.hint);$('#feed').className='bad'}},600)}
@@ -499,9 +537,10 @@ function setLang(l){
   if(S.lesson){$('#ttl').textContent=tr(S.lesson.title);fillStatic();if($('#start').hidden===false){}
     var keepP=S.phase;var fe=$('#feed').textContent;
     paint();renderSay();
+    if(S.phase==='trans'){renderTrans();$('#say').textContent=ui('qsay')}
     if(S.phase==='act'||S.phase==='ok'||S.phase==='review'){showAct(S.phase!=='act',false)}
     $('#next').querySelector('span').textContent=ui('next');
-    $('#cnt').textContent=ui('scene')+' '+(S.i+1)+'/'+S.lesson.scenes.length+(review()?' · '+ui('review'):'');
+    $('#cnt').textContent=cntText();
   }
 }
 $('#lvi').onclick=function(){setLang('vi')};$('#len').onclick=function(){setLang('en')};
@@ -518,12 +557,14 @@ function fillStatic(){
 function finish(){
   clearInterval(S.timer);S.done=true;S.max=S.lesson.scenes.length-1;
   var tot=0,rows=[];
-  S.lesson.scenes.forEach(function(s,k){var w=S.wrong[k]||0;tot+=w;if(w)rows.push(ui('scene')+' '+(k+1)+': '+w)});
+  S.lesson.scenes.forEach(function(s,k){var w=S.wrong[k]||0;tot+=w});
+  if(S.lesson.questions.length>1)S.lesson.questions.forEach(function(q){rows.push(ui('question')+' '+q.n+': '+wrongOfQ(q.n))});
+  else S.lesson.scenes.forEach(function(s,k){var w=S.wrong[k]||0;if(w)rows.push(ui('scene')+' '+(k+1)+': '+w)});
   $('#en_meta').textContent=tr(S.lesson.title)+' · '+ui('when')+': '+new Date().toLocaleString(S.lang==='vi'?'vi-VN':'en-GB');
   var b=$('#en_b');b.innerHTML='';
   b.appendChild(el('p','',tot?ui('wrongs')+': '+tot:ui('none')));
   if(rows.length){var u=el('div','');u.style.fontSize='14px';u.style.color='#555';u.textContent=rows.join(' · ');b.appendChild(u)}
-  var fin=S.lesson.scenes.filter(function(s){return s.interact&&s.interact.mode==='final'})[0];
+  var fin=S.lesson.scenes.filter(function(s){return s.interact&&s.interact.mode==='final'&&qnOf(s)===(S.guessQ||qnOf(s))})[0];
   if(fin&&S.guess){b.appendChild(el('p','',ui('guess')+': '+S.guess+' → '+ui('final')+': '+fin.interact.correct+'. '+(S.guess===fin.interact.correct?ui('same'):ui('diff'))))}
   $('#en_who').textContent=ui('who')+': '+S.user;$('#warn').hidden=true;
   $('#end').hidden=false;
@@ -559,6 +600,7 @@ function buildTest(){
   window.__solve=solveNow;
 }
 function solveNow(){
+  if(S.phase==='trans'){var g=$('#qt_go');if(g)g.click()}
   if(S.phase==='say'){endSay()}
   var s=sc(),it=s.interact;if(!it||S.phase!=='act')return;
   if(it.type==='pick'){it.correct.forEach(function(t){var ci=it.chunks.indexOf(t);var c=document.querySelector('.chunk[data-ci="'+ci+'"]');if(c)c.click()})}
@@ -587,11 +629,11 @@ $('#inName').addEventListener('keydown',function(e){if(e.key==='Enter')$('#inCod
 
 /* ---------- load ---------- */
 fetch('exercises/'+encodeURIComponent(LID)+'.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(L){
-  S.lesson=L;S.q=L.questions.filter(function(q){return q.n===L.focusQ})[0];
+  S.lesson=L;
   document.title=tr(L.title);$('#ttl').textContent=tr(L.title);
   setLang(S.lang);fillStatic();
   S.i=0;paint();renderBar();renderSay();
-  $('#cnt').textContent=ui('scene')+' 1/'+L.scenes.length;
+  $('#cnt').textContent=cntText();
   $('#act').hidden=true;setNext('',0,ui('next'));
   $('#lg_t').textContent=tr(L.title);
 }).catch(function(){$('#ttl').textContent=ui('load');$('#lg_btn').disabled=true;$('#lg_msg').textContent=ui('load')});
