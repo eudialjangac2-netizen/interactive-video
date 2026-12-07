@@ -81,6 +81,20 @@ header h1{font-size:18px;margin:0;flex:1;color:var(--xmas);letter-spacing:.2px}
 .box h2{margin:0 0 8px;font-size:21px;color:var(--xmas)}.box ul{margin:8px 0 14px;padding-left:20px;line-height:1.7}
 .go{background:var(--cane)!important;color:#fff!important}
 #test{background:var(--sugar);border:1.5px dashed var(--xmas);border-radius:10px;padding:8px 12px;margin-bottom:10px;font-size:13px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+
+#en_alert{background:var(--cane);color:#fff;border-radius:10px;padding:10px 14px;font-weight:800;font-size:16px;margin-bottom:12px;text-align:center}
+#en_meta{font-size:14px;color:var(--mute);margin-bottom:8px}
+#en_lab{display:block;font-weight:700;font-size:14px;margin:6px 0 4px;color:var(--xmas)}
+#en_name{width:100%;font-size:17px;padding:8px 12px;border:2px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+#en_name:focus{outline:none;border-color:var(--cane)}
+#en_name.err{border-color:var(--cane);background:var(--badbg)}
+#en_nerr{color:var(--cane);font-weight:700;font-size:14px;margin-top:4px}
+#en_b{margin-top:10px;line-height:1.55}
+#warn{position:absolute;inset:0;z-index:7;background:rgba(58,10,16,.88);display:flex;align-items:center;justify-content:center;padding:20px}
+.warnbox{border:5px solid var(--cane);animation:alarm .9s ease-in-out infinite}
+.warnbox h2{color:var(--cane);font-size:24px}
+.warnbox p{font-size:17px;line-height:1.55;font-weight:600;margin:6px 0 14px}
+@keyframes alarm{0%,100%{box-shadow:0 0 0 0 rgba(216,46,48,.75)}50%{box-shadow:0 0 0 16px rgba(216,46,48,0)}}
 @media (max-width:760px){#panes{grid-template-columns:1fr;height:auto}.card{max-height:300px}#say{font-size:17px}}
 </style>
 </head>
@@ -96,7 +110,11 @@ header h1{font-size:18px;margin:0;flex:1;color:var(--xmas);letter-spacing:.2px}
   </div>
   <svg id="arrows" xmlns="http://www.w3.org/2000/svg"><defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#D82E30"/></marker></defs><g id="ag"></g></svg>
   <div id="start"><div class="box"><h2 id="st_t"></h2><ul id="st_l"></ul><button class="btn go" id="st_b"></button></div></div>
-  <div id="end" hidden><div class="box"><h2 id="en_t"></h2><div id="en_b"></div><div style="margin-top:14px;display:flex;gap:8px"><button class="btn" id="en_r"></button><button class="btn" id="en_c"></button></div></div></div>
+  <div id="end" hidden><div class="box" id="resbox"><div id="en_alert"></div><h2 id="en_t"></h2><div id="en_meta"></div>
+    <label id="en_lab" for="en_name"></label><input id="en_name" autocomplete="off"><div id="en_nerr" hidden></div>
+    <div id="en_b"></div><div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn" id="en_r"></button><button class="btn" id="en_c"></button></div></div>
+   <div id="warn" hidden><div class="box warnbox"><h2 id="wn_t"></h2><p id="wn_p"></p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn go" id="wn_ok"></button><button class="btn" id="wn_back"></button></div></div></div></div>
+  </div>
  </div>
  <div id="dock">
   <div id="say"></div>
@@ -120,11 +138,11 @@ var UI={
  vi:{question:'Câu hỏi',start:'Bắt đầu',back:'Quay lại',next:'Tiếp',pause:'Tạm dừng',play:'Tiếp tục',
   rules:['Chữ giảng chạy trên màn hình. Nút Tiếp sáng dần, bấm được khi đã chạy 3/4.','Đến chỗ có câu hỏi, em phải làm đúng mới đi tiếp.','Làm sai thì màn hình hiện lại chỗ cần xem, em làm lại.','Em tua lại được phần đã xem. Làm xong cả bài thì tua tự do.'],
   intro:'Cách học bài này',done:'Hoàn thành bài giảng',redo:'Xem lại từ đầu',close:'Đóng',wrongs:'Số lần làm sai',none:'Không sai lần nào',
-  guess:'Em đã đoán trước',final:'Đáp án cuối',same:'Đoán trước đúng',diff:'Đoán trước chưa đúng, nhưng em đã tự sửa bằng cách đọc bài',scene:'Cảnh',review:'Đang xem lại',typebad:'Chữ màu đỏ chưa đúng',typeph:'Gõ ở đây',load:'Không tải được bài giảng.'},
+  guess:'Em đã đoán trước',final:'Đáp án cuối',same:'Đoán trước đúng',diff:'Đoán trước chưa đúng, nhưng em đã tự sửa bằng cách đọc bài',scene:'Cảnh',review:'Đang xem lại',typebad:'Chữ màu đỏ chưa đúng',typeph:'Gõ ở đây',load:'Không tải được bài giảng.',alert:'📸 Chụp màn hình kết quả này và gửi cho giáo viên',name:'Họ tên và lớp của em',nameerr:'Em hãy nhập họ tên và lớp trước khi chụp màn hình.',when:'Thời gian',wt:'Khoan đã! Em đã gửi kết quả cho giáo viên chưa?',wp:'Chụp lại màn hình kết quả và gửi cho giáo viên. Màn hình kết quả chỉ đóng khi em bấm xác nhận đã chụp và đã gửi.',wok:'Em đã chụp màn hình và gửi giáo viên',wback:'Quay lại màn hình kết quả'},
  en:{question:'Question',start:'Start',back:'Back',next:'Next',pause:'Pause',play:'Resume',
   rules:['Lesson text plays on screen. The Next button fills up and works after three quarters.','At a question you must answer correctly to continue.','If you are wrong, the screen shows what to look at again, then you try again.','You can go back to anything you have seen. When you finish, you can move freely.'],
   intro:'How this lesson works',done:'Lesson complete',redo:'Watch again',close:'Close',wrongs:'Wrong tries',none:'No wrong tries',
-  guess:'Your first guess',final:'Final answer',same:'Your guess was right',diff:'Your guess was off, but you fixed it by reading the text',scene:'Scene',review:'Reviewing',typebad:'The red letters are not right',typeph:'Type here',load:'Could not load the lesson.'}
+  guess:'Your first guess',final:'Final answer',same:'Your guess was right',diff:'Your guess was off, but you fixed it by reading the text',scene:'Scene',review:'Reviewing',typebad:'The red letters are not right',typeph:'Type here',load:'Could not load the lesson.',alert:'📸 Take a screenshot of this result and send it to your teacher',name:'Your name and class',nameerr:'Please type your name and class before taking the screenshot.',when:'Time',wt:'Wait! Have you sent your result to your teacher?',wp:'Take a screenshot of the result screen and send it to your teacher. The result screen only closes when you confirm you have taken it and sent it.',wok:'I have taken the screenshot and sent it to my teacher',wback:'Back to the result screen'}
 };
 var S={lang:'vi',lesson:null,i:0,max:0,done:false,phase:'say',elapsed:0,est:3,paused:false,solved:{},wrong:{},guess:null,
   extra:[],okChunks:[],tp:0,tbad:false,timer:null,last:0,auto:0,log:[],q:null};
@@ -482,22 +500,40 @@ function fillStatic(){
   var ul=$('#st_l');ul.innerHTML='';UI[S.lang].rules.forEach(function(r){ul.appendChild(el('li','',r))});
   $('#st_b').textContent=ui('start');
   $('#en_t').textContent=ui('done');$('#en_r').textContent=ui('redo');$('#en_c').textContent=ui('close');
+  $('#en_alert').textContent=ui('alert');$('#en_lab').textContent=ui('name');$('#en_nerr').textContent=ui('nameerr');
+  $('#wn_t').textContent=ui('wt');$('#wn_p').textContent=ui('wp');$('#wn_ok').textContent=ui('wok');$('#wn_back').textContent=ui('wback');
   $('#back').title=ui('back');
 }
 function finish(){
   clearInterval(S.timer);S.done=true;S.max=S.lesson.scenes.length-1;
   var tot=0,rows=[];
   S.lesson.scenes.forEach(function(s,k){var w=S.wrong[k]||0;tot+=w;if(w)rows.push(ui('scene')+' '+(k+1)+': '+w)});
+  $('#en_meta').textContent=tr(S.lesson.title)+' · '+ui('when')+': '+new Date().toLocaleString(S.lang==='vi'?'vi-VN':'en-GB');
   var b=$('#en_b');b.innerHTML='';
   b.appendChild(el('p','',tot?ui('wrongs')+': '+tot:ui('none')));
   if(rows.length){var u=el('div','');u.style.fontSize='14px';u.style.color='#555';u.textContent=rows.join(' · ');b.appendChild(u)}
   var fin=S.lesson.scenes.filter(function(s){return s.interact&&s.interact.mode==='final'})[0];
   if(fin&&S.guess){b.appendChild(el('p','',ui('guess')+': '+S.guess+' → '+ui('final')+': '+fin.interact.correct+'. '+(S.guess===fin.interact.correct?ui('same'):ui('diff'))))}
+  $('#warn').hidden=true;$('#en_name').classList.remove('err');$('#en_nerr').hidden=true;
   $('#end').hidden=false;
   window.__LESSON_LOG={guess:S.guess,wrong:S.wrong,log:S.log};
 }
-$('#en_r').onclick=function(){$('#end').hidden=true;go(0)};
-$('#en_c').onclick=function(){$('#end').hidden=true;renderBar()};
+var pendingExit=null;
+function tryExit(kind){
+  var nm=$('#en_name');
+  if(!nm.value.trim()){nm.classList.add('err');$('#en_nerr').hidden=false;nm.focus();return}
+  nm.classList.remove('err');$('#en_nerr').hidden=true;
+  pendingExit=kind;$('#warn').hidden=false;
+}
+$('#en_r').onclick=function(){tryExit('redo')};
+$('#en_c').onclick=function(){tryExit('close')};
+$('#en_name').oninput=function(){if(this.value.trim()){this.classList.remove('err');$('#en_nerr').hidden=true}};
+$('#wn_back').onclick=function(){$('#warn').hidden=true;pendingExit=null};
+$('#wn_ok').onclick=function(){
+  $('#warn').hidden=true;$('#end').hidden=true;
+  var k=pendingExit;pendingExit=null;
+  if(k==='redo')go(0);else renderBar();
+};
 $('#st_b').onclick=function(){$('#start').hidden=true;startScene()};
 window.addEventListener('resize',drawArrows);
 $('#passage').addEventListener('scroll',drawArrows);
