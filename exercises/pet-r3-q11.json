@@ -1,1049 +1,2355 @@
 {
- "id": "pet-r3-q11",
- "title": {
-  "vi": "Georgina và chiếc điện thoại di động: câu 11",
-  "en": "Georgina and the mobile phone: question 11"
- },
- "passage": {
-  "title": "Georgina Johnson writes about the mobile phone",
-  "paras": [
-   "Looking back to when I was younger in the 1980s, I can remember dreaming of two inventions I thought would change my world but were probably not likely to happen in my lifetime. One was a tiny video camera that I could carry around in my pocket and film moments whenever I had the opportunity. The other was something I could use to see and speak to people miles away. I often saw them in science fiction films, and they didn't even need to be plugged in!",
-   "I find it incredible that during my adult life these two dreams have become a reality. And not even two separate inventions. Just one phone, small enough to keep in my pocket so that I hardly know it's there. I can video call or chat to friends and relatives, catch up with the latest news, watch videos of my favourite bands, check the weather forecast or send messages. Thanks to satnav I never have to worry if I get lost when I make a journey somewhere I have never been before. I can shop as much as I want and even take a course in any subject I want ... the list goes on.",
-   "Along with the internet, the mobile phone must be the biggest change in technology ever. So why do many of us feel slightly worried about how much time we spend on the phone in our lives? It's strange that the opportunities it has offered us for communication seem to have limited the time we actually spend talking to each other. We are all used to seeing friends and families who are always looking at their screens and taking very little notice of those around them.",
-   "The mobile phone is here to stay and we have to find a way of dealing with the problems it might create. I believe these are challenges we have to solve individually rather than expecting something or someone else to come to our rescue. It's up to us to be careful about the time we spend online and remember that it's good to talk with those sitting nearby. We can still feel amazed to have such a powerful piece of technology available when we need it."
+  "id": "reading part 3.1",
+  "title": {
+    "vi": "Get focused! – PET Reading Part 3 (câu 11–15)",
+    "en": "Get focused! – PET Reading Part 3 (questions 11–15)"
+  },
+  "passage": {
+    "title": "Get focused!\nKerry Allen offers tips on getting a study space organised",
+    "paras": [
+      "We sometimes get letters from teenagers asking how best to organise their study time at home. Of course, we all work better if we have a space where we feel comfortable and are able to concentrate. In this article we'll focus on using your bedroom to study. It's the most obvious place, especially if you don't have to share. If you're lucky enough to have your own room, here are our top suggestions.",
+      "So, our most important tip is keep it tidy! Teenagers are well-known for having untidy bedrooms. This really won't help you to concentrate, so get yourself a basket and put clothes for washing in there and hang up those you plan to wear again. Your room will look great and you'll feel ready to work!",
+      "If possible, create a study space away from your bed, in the opposite corner or on the other side of your room, or it may disturb your sleep. Of course it's best to have a study desk to work at. This should be big enough for a laptop if you have one and a book and notepaper. Apart from items like these, keep the desk free of things you don't need as, again, an untidy desk won't help you work.",
+      "Have a space nearby for all your study materials, such as course books, pens and pencils. Keep these organised so you can find what you want easily. Avoid having things nearby that don't help you focus. For example, is it a good idea to have your mobile phone close by? Unless you're using it for your studies it might actually stop you concentrating.",
+      "Also, remember that this is also the room you use to sleep. It's really important that this isn't disturbed so, at the end of every work session, switch off all devices such as laptops or PCs. Even better, clear your desk of everything to do with work so you are able to return the room to what looks like a bedroom rather than a study. This will help you get a good night's sleep and get you ready for another day."
+    ]
+  },
+  "questions": [
+    {
+      "n": 11,
+      "stem": "What does Kerry say about the bedroom?",
+      "options": [
+        {
+          "k": "A",
+          "t": "It usually has more space than other rooms."
+        },
+        {
+          "k": "B",
+          "t": "It's the room most people would think of using."
+        },
+        {
+          "k": "C",
+          "t": "People don't like to share one."
+        },
+        {
+          "k": "D",
+          "t": "It needs to have comfortable furniture."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "n": 12,
+      "stem": "Kerry says teenagers",
+      "options": [
+        {
+          "k": "A",
+          "t": "should put all the clothes they've worn in a basket."
+        },
+        {
+          "k": "B",
+          "t": "find it hard to concentrate."
+        },
+        {
+          "k": "C",
+          "t": "often have messy bedrooms."
+        },
+        {
+          "k": "D",
+          "t": "should do their own washing."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "n": 13,
+      "stem": "How should the space be organised?",
+      "options": [
+        {
+          "k": "A",
+          "t": "Create a place to study by the bed."
+        },
+        {
+          "k": "B",
+          "t": "Get a second-hand desk for free."
+        },
+        {
+          "k": "C",
+          "t": "Keep a limited number of items on the desk."
+        },
+        {
+          "k": "D",
+          "t": "Make the bedroom feel big."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "n": 14,
+      "stem": "What does Kerry say about your study area?",
+      "options": [
+        {
+          "k": "A",
+          "t": "Never have your mobile phone close to you."
+        },
+        {
+          "k": "B",
+          "t": "Some items might disturb you while you're studying."
+        },
+        {
+          "k": "C",
+          "t": "Ask for help if you can't focus."
+        },
+        {
+          "k": "D",
+          "t": "Organising the space is easy."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "n": 15,
+      "stem": "What would be a good introduction to this article?",
+      "options": [
+        {
+          "k": "A",
+          "t": "Organise your room for study and sleep."
+        },
+        {
+          "k": "B",
+          "t": "The bedroom isn't really the best place to focus."
+        },
+        {
+          "k": "C",
+          "t": "Keep technology out of your bedroom."
+        },
+        {
+          "k": "D",
+          "t": "Why students use bedrooms to study."
+        }
+      ],
+      "correct": "A"
+    }
+  ],
+  "focusQ": 11,
+  "summary": {
+    "title": {
+      "vi": "Cần ghi nhớ khi làm PET Reading Part 3",
+      "en": "Remember for PET Reading Part 3"
+    },
+    "items": [
+      {
+        "vi": "Trước khi đọc bài, gạch từ khoá trong câu hỏi: ai nói, nói về chủ đề gì.",
+        "en": "Before reading, underline the key words in the question: who is speaking and what the topic is."
+      },
+      {
+        "vi": "Đọc cả 4 lựa chọn và xác định mỗi lựa chọn đang nói về điều gì, rồi mới tìm trong bài.",
+        "en": "Read all 4 options and decide what each one is about, then look in the text."
+      },
+      {
+        "vi": "Đáp án thường là cách diễn đạt khác (paraphrase) của ý trong bài, không phải lặp lại đúng từ.",
+        "en": "The answer is usually a paraphrase of an idea in the text, not the exact same words."
+      },
+      {
+        "vi": "Gặp từ mang ý tuyệt đối như all, always, never, only: kiểm tra phạm vi và ngoại lệ trước khi chọn.",
+        "en": "When you see an absolute word such as all, always, never or only, check the scope and the exceptions before you choose."
+      },
+      {
+        "vi": "Đối chiếu từng lựa chọn với bằng chứng trong bài. Loại lựa chọn bài không nhắc tới hoặc nói khác.",
+        "en": "Compare each option with the evidence in the text. Reject options the text does not mention or says differently."
+      },
+      {
+        "vi": "Chọn đáp án xong phải chỉ ra được cụm bằng chứng trong bài. Không có bằng chứng thì chưa chốt.",
+        "en": "After choosing, point to the evidence in the text. No evidence means you are not ready to decide."
+      },
+      {
+        "vi": "Câu hỏi về ý chung hoặc câu giới thiệu cả bài: chọn đáp án bao quát toàn bài, không chọn một chi tiết nhỏ.",
+        "en": "For a question about the main idea or an introduction to the whole text, choose the option that covers the whole text, not one small detail."
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "focusQ": 11,
+      "focus": "q",
+      "say": {
+        "vi": "Kerry nói gì về phòng ngủ? Bấm tên người viết và chủ đề.",
+        "en": "What does Kerry say about the bedroom? Click the writer's name and the topic."
+      },
+      "fx": [],
+      "interact": {
+        "type": "pick",
+        "scope": "q",
+        "chunks": [
+          "What does",
+          "Kerry",
+          "say about",
+          "the bedroom"
+        ],
+        "correct": [
+          "Kerry",
+          "the bedroom"
+        ],
+        "prompt": {
+          "vi": "Bấm hai từ khóa.",
+          "en": "Click the two keywords."
+        },
+        "hint": {
+          "vi": "Tìm tên người viết và tên căn phòng.",
+          "en": "Look for the writer's name and the name of the room."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "focusQ": 11,
+      "focus": "q",
+      "say": {
+        "vi": "A so sánh diện tích. Bấm cụm cho biết phòng ngủ được so với các phòng khác.",
+        "en": "A compares the size of two spaces. Click the words that make the comparison."
+      },
+      "fx": [
+        {
+          "k": "dim",
+          "what": [
+            "o:B",
+            "o:C",
+            "o:D"
+          ]
+        }
+      ],
+      "interact": {
+        "type": "pick",
+        "scope": "o:A",
+        "chunks": [
+          "It usually has",
+          "more space than other rooms"
+        ],
+        "correct": [
+          "more space than other rooms"
+        ],
+        "prompt": {
+          "vi": "Bấm cụm so sánh.",
+          "en": "Click the comparison."
+        },
+        "hint": {
+          "vi": "Tìm cụm có \"than\".",
+          "en": "Look for the phrase with \"than\"."
+        },
+        "wrongFx": [
+          {
+            "k": "ul",
+            "in": "o:A",
+            "t": "more space"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "focusQ": 11,
+      "focus": "q",
+      "say": {
+        "vi": "B nói đến căn phòng mà đa số sẽ nghĩ tới để sử dụng. Bấm cụm mang ý đó.",
+        "en": "B is about the room that most people would think of using. Click the phrase that gives this idea."
+      },
+      "fx": [
+        {
+          "k": "dim",
+          "what": [
+            "o:A",
+            "o:C",
+            "o:D"
+          ]
+        }
+      ],
+      "interact": {
+        "type": "pick",
+        "scope": "o:B",
+        "chunks": [
+          "It's the room",
+          "most people would think of using"
+        ],
+        "correct": [
+          "most people would think of using"
+        ],
+        "prompt": {
+          "vi": "Bấm cụm nói đa số sẽ nghĩ đến việc gì.",
+          "en": "Click the words that say what most people would think of doing."
+        },
+        "hint": {
+          "vi": "Đọc tiếp sau \"most people\".",
+          "en": "Read on after \"most people\"."
+        },
+        "wrongFx": [
+          {
+            "k": "ul",
+            "in": "o:B",
+            "t": "most people"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "focusQ": 11,
+      "focus": "q",
+      "say": {
+        "vi": "C nói về thái độ đối với việc dùng chung phòng. Bấm cụm thể hiện thái độ.",
+        "en": "C is about how people feel about sharing a room. Click the words that give their opinion."
+      },
+      "fx": [
+        {
+          "k": "dim",
+          "what": [
+            "o:A",
+            "o:B",
+            "o:D"
+          ]
+        }
+      ],
+      "interact": {
+        "type": "pick",
+        "scope": "o:C",
+        "chunks": [
+          "People",
+          "don't like to share",
+          "one"
+        ],
+        "correct": [
+          "don't like to share"
+        ],
+        "prompt": {
+          "vi": "Bấm cụm nói về thái độ.",
+          "en": "Click the words that show how people feel."
+        },
+        "hint": {
+          "vi": "Đọc từ \"don't like\" đến động từ nói về việc dùng chung.",
+          "en": "Read from \"don't like\" to the verb about sharing."
+        },
+        "wrongFx": [
+          {
+            "k": "hl",
+            "in": "o:C",
+            "t": "don't like"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "focusQ": 11,
+      "focus": "q",
+      "say": {
+        "vi": "D đặt ra một yêu cầu về đồ đạc. Đồ đạc cần có đặc điểm gì?",
+        "en": "D says the furniture needs a certain quality. What quality does it mention?"
+      },
+      "fx": [
+        {
+          "k": "dim",
+          "what": [
+            "o:A",
+            "o:B",
+            "o:C"
+          ]
+        }
+      ],
+      "interact": {
+        "type": "pick",
+        "scope": "o:D",
+        "chunks": [
+          "It needs to have",
+          "comfortable furniture"
+        ],
+        "correct": [
+          "comfortable furniture"
+        ],
+        "prompt": {
+          "vi": "Bấm danh từ và từ miêu tả đứng trước.",
+          "en": "Click the noun and the word that describes it."
+        },
+        "hint": {
+          "vi": "Tìm từ miêu tả đồ đạc.",
+          "en": "Find the word that describes the furniture."
+        },
+        "wrongFx": [
+          {
+            "k": "ul",
+            "in": "o:D",
+            "t": "furniture"
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "focusQ": 11,
+      "focus": "q",
+      "say": {
+        "vi": "Sau khi đọc các lựa chọn, em thử dự đoán Kerry sẽ nói ý nào.",
+        "en": "Now that you have read the options, guess which idea Kerry will mention."
+      },
+      "fx": [],
+      "interact": {
+        "type": "options",
+        "mode": "guess"
+      }
+    },
+    {
+      "id": 7,
+      "focusQ": 11,
+      "focus": "p",
+      "say": {
+        "vi": "Tìm câu đổi từ chuyện học ở nhà nói chung sang việc dùng phòng ngủ để học.",
+        "en": "Find the line where the article moves from studying at home to studying in the bedroom."
+      },
+      "fx": [],
+      "interact": {
+        "type": "pick",
+        "scope": "p",
+        "chunks": [
+          "organise their study time at home",
+          "we feel comfortable and are able to concentrate",
+          "In this article we'll focus on using your bedroom to study.",
+          "here are our top suggestions"
+        ],
+        "correct": [
+          "In this article we'll focus on using your bedroom to study."
+        ],
+        "prompt": {
+          "vi": "Bấm câu chuyển sang ý dùng phòng ngủ để học.",
+          "en": "Click the sentence that introduces using your bedroom to study."
+        },
+        "hint": {
+          "vi": "Đọc đoạn 1. Tìm câu báo trước nội dung chính của bài.",
+          "en": "Read paragraph 1. Find the sentence that tells you what the article will focus on."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "focusQ": 11,
+      "focus": "p",
+      "say": {
+        "vi": "Trong câu tiếp theo, từ \"It\" chỉ nơi nào vừa được nhắc đến?",
+        "en": "In the next sentence, what place does \"It\" refer to?"
+      },
+      "fx": [
+        {
+          "k": "hl",
+          "in": "p",
+          "t": "It's the most obvious place"
+        }
+      ],
+      "interact": {
+        "type": "pick",
+        "scope": "p",
+        "chunks": [
+          "at home",
+          "a space where we feel comfortable",
+          "your bedroom"
+        ],
+        "correct": [
+          "your bedroom"
+        ],
+        "prompt": {
+          "vi": "Bấm cụm mà \"It\" chỉ tới.",
+          "en": "Click the place that \"It\" refers to."
+        },
+        "hint": {
+          "vi": "Tìm tên căn phòng trong câu trước.",
+          "en": "Look for the name of the room in the previous sentence."
+        },
+        "wrongFx": [
+          {
+            "k": "hl",
+            "in": "p",
+            "t": "using your bedroom to study"
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "focusQ": 11,
+      "focus": "p",
+      "say": {
+        "vi": "Cụm \"the most obvious place\" có nghĩa gì trong đoạn này?",
+        "en": "What does \"the most obvious place\" mean here?"
+      },
+      "fx": [
+        {
+          "k": "arrow",
+          "from": {
+            "in": "p",
+            "t": "It's the most obvious place"
+          },
+          "to": {
+            "in": "p",
+            "t": "your bedroom"
+          }
+        },
+        {
+          "k": "ul",
+          "in": "p",
+          "t": "the most obvious place"
+        }
+      ],
+      "interact": {
+        "type": "choice",
+        "prompt": {
+          "vi": "Cụm đó có nghĩa gì?",
+          "en": "What does the phrase mean?"
+        },
+        "options": [
+          {
+            "vi": "Nơi dễ nghĩ tới nhất khi chọn chỗ học",
+            "en": "The first place most people would think of for studying"
+          },
+          {
+            "vi": "Nơi rộng nhất",
+            "en": "The largest place"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "vi": "Kerry đang nói đến lựa chọn dễ nghĩ tới.",
+          "en": "Kerry is talking about the choice people can easily think of."
+        },
+        "wrongFx": [
+          {
+            "k": "hl",
+            "in": "p",
+            "t": "the most obvious place"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "focusQ": 11,
+      "focus": "p",
+      "say": {
+        "vi": "Khi nào phòng ngủ đặc biệt dễ được nghĩ tới làm chỗ học?",
+        "en": "When are people especially likely to think of the bedroom as a place to study?"
+      },
+      "fx": [
+        {
+          "k": "ul",
+          "in": "p",
+          "t": "especially"
+        }
+      ],
+      "interact": {
+        "type": "pick",
+        "scope": "p",
+        "chunks": [
+          "we feel comfortable",
+          "the most obvious place",
+          "if you don't have to share",
+          "here are our top suggestions"
+        ],
+        "correct": [
+          "if you don't have to share"
+        ],
+        "prompt": {
+          "vi": "Bấm cụm cho biết điều kiện.",
+          "en": "Click the words that give the condition."
+        },
+        "hint": {
+          "vi": "Tìm cụm bắt đầu bằng \"if\".",
+          "en": "Look for the phrase that begins with \"if\"."
+        },
+        "wrongFx": [
+          {
+            "k": "hl",
+            "in": "p",
+            "t": "especially"
+          }
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "focusQ": 11,
+      "focus": "both",
+      "say": {
+        "vi": "Đối chiếu A với câu vừa tìm. Kerry đang nói về kích thước hay về lựa chọn chỗ học?",
+        "en": "Compare A with the text. Is Kerry talking about room size or about where to study?"
+      },
+      "fx": [
+        {
+          "k": "hl",
+          "in": "o:A",
+          "t": "more space than other rooms"
+        },
+        {
+          "k": "hl",
+          "in": "p",
+          "t": "the most obvious place"
+        }
+      ],
+      "interact": {
+        "type": "choice",
+        "prompt": {
+          "vi": "Kerry nói về điều gì?",
+          "en": "What is Kerry talking about?"
+        },
+        "options": [
+          {
+            "vi": "Kích thước phòng",
+            "en": "Room size"
+          },
+          {
+            "vi": "Lựa chọn chỗ học",
+            "en": "Choosing a place to study"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "vi": "Nhớ lại cách hiểu ở cảnh trước.",
+          "en": "Remember how you understood the phrase earlier."
+        },
+        "wrongFx": [
+          {
+            "k": "ul",
+            "in": "p",
+            "t": "the most obvious place"
+          }
+        ]
+      },
+      "afterFx": [
+        {
+          "k": "mark",
+          "o": "A",
+          "v": "x"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "focusQ": 11,
+      "focus": "both",
+      "say": {
+        "vi": "Đối chiếu B. Cụm nào trong B diễn đạt lại ý nơi dễ nghĩ tới nhất?",
+        "en": "Look at B. Which words express the idea of the first place people would think of?"
+      },
+      "fx": [
+        {
+          "k": "hl",
+          "in": "p",
+          "t": "the most obvious place"
+        },
+        {
+          "k": "dim",
+          "what": [
+            "o:A",
+            "o:C",
+            "o:D"
+          ]
+        }
+      ],
+      "interact": {
+        "type": "pick",
+        "scope": "o:B",
+        "chunks": [
+          "It's the room",
+          "most people would think of using"
+        ],
+        "correct": [
+          "most people would think of using"
+        ],
+        "prompt": {
+          "vi": "Bấm cụm diễn đạt lại cùng ý.",
+          "en": "Click the words with the same meaning."
+        },
+        "hint": {
+          "vi": "Đọc cụm \"the most obvious place\" rồi tìm ý tương ứng ở B.",
+          "en": "Read \"the most obvious place\" and find the same idea in B."
+        }
+      }
+    },
+    {
+      "id": 13,
+      "focusQ": 11,
+      "focus": "both",
+      "say": {
+        "vi": "Đối chiếu C. Bài mô tả điều kiện dùng phòng. C lại đưa thêm ý gì?",
+        "en": "Compare C with the text. The text gives a condition. What extra idea does C add?"
+      },
+      "fx": [
+        {
+          "k": "hl",
+          "in": "p",
+          "t": "if you don't have to share"
+        },
+        {
+          "k": "hl",
+          "in": "o:C",
+          "t": "don't like to share"
+        }
+      ],
+      "interact": {
+        "type": "choice",
+        "prompt": {
+          "vi": "C thêm ý nào?",
+          "en": "What idea does C add?"
+        },
+        "options": [
+          {
+            "vi": "Cảm nhận của mọi người về việc dùng chung",
+            "en": "How people feel about sharing"
+          },
+          {
+            "vi": "Tên căn phòng",
+            "en": "The name of the room"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "vi": "Từ nào nói đến sở thích?",
+          "en": "Which word shows a preference?"
+        },
+        "wrongFx": [
+          {
+            "k": "ul",
+            "in": "o:C",
+            "t": "like"
+          },
+          {
+            "k": "ul",
+            "in": "p",
+            "t": "if you don't have to share"
+          }
+        ],
+        "ok": {
+          "vi": "Kerry nêu điều kiện về việc dùng chung phòng. C nói thêm về sở thích.",
+          "en": "Kerry gives a condition about sharing a room. C adds a preference."
+        }
+      },
+      "afterFx": [
+        {
+          "k": "mark",
+          "o": "C",
+          "v": "x"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "focusQ": 11,
+      "focus": "both",
+      "say": {
+        "vi": "Đối chiếu D. Trong bài, người cảm thấy thoải mái là ai?",
+        "en": "Compare D with the text. Who feels comfortable in the article?"
+      },
+      "fx": [
+        {
+          "k": "hl",
+          "in": "p",
+          "t": "we feel comfortable"
+        },
+        {
+          "k": "hl",
+          "in": "o:D",
+          "t": "comfortable furniture"
+        }
+      ],
+      "interact": {
+        "type": "choice",
+        "prompt": {
+          "vi": "Ai cảm thấy thoải mái?",
+          "en": "Who feels comfortable?"
+        },
+        "options": [
+          {
+            "vi": "Người học",
+            "en": "The people studying"
+          },
+          {
+            "vi": "Người chọn mua đồ đạc",
+            "en": "The people choosing furniture"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "vi": "Xem ai đứng trước \"feel\".",
+          "en": "Look at who comes before \"feel\"."
+        },
+        "wrongFx": [
+          {
+            "k": "hl",
+            "in": "p",
+            "t": "we feel comfortable"
+          },
+          {
+            "k": "hl",
+            "in": "o:D",
+            "t": "comfortable furniture"
+          }
+        ],
+        "ok": {
+          "vi": "Người học cảm thấy thoải mái trong không gian đó. D đưa thêm yêu cầu về đồ đạc.",
+          "en": "The people studying feel comfortable in that space. D adds a requirement about furniture."
+        }
+      },
+      "afterFx": [
+        {
+          "k": "mark",
+          "o": "D",
+          "v": "x"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "focusQ": 11,
+      "focus": "both",
+      "say": {
+        "vi": "Chọn đáp án khớp nhất với nhận xét của Kerry về phòng ngủ.",
+        "en": "Choose the best answer for what Kerry says about the bedroom."
+      },
+      "fx": [],
+      "interact": {
+        "type": "options",
+        "mode": "final",
+        "correct": "B",
+        "wrong": {
+          "A": {
+            "fx": [
+              {
+                "k": "hl",
+                "in": "o:A",
+                "t": "more space than other rooms"
+              },
+              {
+                "k": "hl",
+                "in": "p",
+                "t": "the most obvious place"
+              }
+            ],
+            "hint": {
+              "vi": "So sánh ý về kích thước với ý về lựa chọn chỗ học.",
+              "en": "Compare the idea about size with the idea about choosing a place to study."
+            }
+          },
+          "C": {
+            "fx": [
+              {
+                "k": "ul",
+                "in": "o:C",
+                "t": "like"
+              },
+              {
+                "k": "hl",
+                "in": "p",
+                "t": "if you don't have to share"
+              }
+            ],
+            "hint": {
+              "vi": "Đọc lại điều kiện về việc dùng chung phòng và xem C đang nói đến điều gì.",
+              "en": "Read the condition about sharing a room and check what C is about."
+            }
+          },
+          "D": {
+            "fx": [
+              {
+                "k": "hl",
+                "in": "p",
+                "t": "we feel comfortable"
+              },
+              {
+                "k": "hl",
+                "in": "o:D",
+                "t": "comfortable furniture"
+              }
+            ],
+            "hint": {
+              "vi": "Xem từ chỉ cảm giác thoải mái đang miêu tả ai hoặc cái gì.",
+              "en": "Check who or what the word about feeling comfortable describes."
+            }
+          }
+        },
+        "guessNote": true
+      }
+    },
+    {
+      "id": 16,
+      "focusQ": 11,
+      "focus": "both",
+      "say": {
+        "vi": "B đúng. Bấm cụm trong bài làm bằng chứng cho ý phòng ngủ là lựa chọn nhiều người sẽ nghĩ tới.",
+        "en": "B is correct. Click the words in the article that show the bedroom is the first choice many people would think of."
+      },
+      "fx": [
+        {
+          "k": "mark",
+          "o": "B",
+          "v": "ok"
+        },
+        {
+          "k": "hl",
+          "in": "o:B",
+          "t": "most people would think of using"
+        }
+      ],
+      "interact": {
+        "type": "pick",
+        "scope": "p",
+        "chunks": [
+          "using your bedroom to study",
+          "the most obvious place",
+          "if you don't have to share"
+        ],
+        "correct": [
+          "the most obvious place"
+        ],
+        "prompt": {
+          "vi": "Bấm cụm làm bằng chứng cho B.",
+          "en": "Click the words that support B."
+        },
+        "hint": {
+          "vi": "Tìm cụm nghĩa là nơi dễ nghĩ tới nhất ở đoạn 1.",
+          "en": "In paragraph 1, look for the phrase that means the first place that comes to mind."
+        }
+      },
+      "afterFx": [
+        {
+          "k": "hl",
+          "in": "p",
+          "t": "the most obvious place"
+        },
+        {
+          "k": "arrow",
+          "from": {
+            "in": "p",
+            "t": "the most obvious place"
+          },
+          "to": {
+            "in": "o:B",
+            "t": "most people would think of using"
+          }
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "focusQ": 12,
+      "focus": "q",
+      "say": {
+        "vi": "Câu này hỏi Kerry nói gì về nhóm người nào?",
+        "en": "Which group of people is this question about?"
+      },
+      "fx": [],
+      "interact": {
+        "type": "pick",
+        "scope": "q",
+        "chunks": [
+          "Kerry says",
+          "teenagers"
+        ],
+        "correct": [
+          "teenagers"
+        ],
+        "prompt": {
+          "vi": "Bấm từ chỉ nhóm người.",
+          "en": "Click the word for the group of people."
+        },
+        "hint": {
+          "vi": "Tìm nhóm người Kerry nhắc đến.",
+          "en": "Find the group Kerry mentions."
+        }
+      }
+    },
+    {
+      "id": 18,
+      "focusQ": 12,
+      "focus": "q",
+      "say": {
+        "vi": "Đọc A. Bấm từ cho thấy lời khuyên này áp dụng cho toàn bộ quần áo đã mặc.",
+        "en": "Read A. Click the word that shows the advice applies to every item of clothing they have worn."
+      },
+      "fx": [
+        {
+          "k": "dim",
+          "what": [
+            "o:B",
+            "o:C",
+            "o:D"
+          ]
+        }
+      ],
+      "interact": {
+        "type": "pick",
+        "scope": "o:A",
+        "chunks": [
+          "should put",
+          "all",
+          "the clothes they've worn",
+          "in a basket"
+        ],
+        "correct": [
+          "all"
+        ],
+        "prompt": {
+          "vi": "Bấm từ cho biết phạm vi.",
+          "en": "Click the word that shows how many items are included."
+        },
+        "hint": {
+          "vi": "Tìm từ có nghĩa là tất cả.",
+          "en": "Find the word that means every item."
+        },
+        "wrongFx": [
+          {
+            "k": "ul",
+            "in": "o:A",
+            "t": "all the clothes"
+          }
+        ]
+      }
+    },
+    {
+      "id": 19,
+      "focusQ": 12,
+      "focus": "q",
+      "say": {
+        "vi": "Khi thấy một từ mang ý tuyệt đối, hãy kiểm tra phạm vi và ngoại lệ.",
+        "en": "When you see a word like all or never, check what it covers and look for exceptions."
+      },
+      "fx": [
+        {
+          "k": "hl",
+          "in": "o:A",
+          "t": "all the clothes"
+        }
+      ],
+      "interact": {
+        "type": "type",
+        "prefix": "",
+        "parts": [
+          {
+            "vi": "Kiểm tra phạm vi",
+            "en": "Check the scope"
+          },
+          {
+            "vi": "và ngoại lệ",
+            "en": "and exceptions"
+          }
+        ],
+        "suffix": ""
+      }
+    },
+    {
+      "id": 20,
+      "focusQ": 12,
+      "focus": "q",
+      "say": {
+        "vi": "Em hãy xác định B, C và D nói về việc gì trước khi tìm đoạn liên quan.",
+        "en": "Identify what B, C and D are about before you look for the relevant paragraph."
+      },
+      "fx": [
+        {
+          "k": "dim",
+          "what": [
+            "o:A"
+          ]
+        }
+      ],
+      "interact": {
+        "type": "choice",
+        "prompt": {
+          "vi": "Cách ghép nào đúng?",
+          "en": "Which set of matches is right?"
+        },
+        "options": [
+          {
+            "vi": "B – tập trung, C – tự giặt đồ, D – tình trạng phòng ngủ",
+            "en": "B – focusing, C – doing your own washing, D – how tidy the bedroom is"
+          },
+          {
+            "vi": "B – tập trung, C – tình trạng phòng ngủ, D – tự giặt đồ",
+            "en": "B – focusing, C – how tidy the bedroom is, D – doing your own washing"
+          },
+          {
+            "vi": "B – tình trạng phòng ngủ, C – tập trung, D – tự giặt đồ",
+            "en": "B – how tidy the bedroom is, C – focusing, D – doing your own washing"
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "vi": "Đọc động từ hoặc danh từ chính trong từng lựa chọn.",
+          "en": "Read the main verb or noun in each option."
+        },
+        "wrongFx": [
+          {
+            "k": "hl",
+            "in": "o:B",
+            "t": "concentrate"
+          },
+          {
+            "k": "hl",
+            "in": "o:C",
+            "t": "messy bedrooms"
+          },
+          {
+            "k": "hl",
+            "in": "o:D",
+            "t": "own washing"
+          }
+        ]
+      }
+    },
+    {
+      "id": 21,
+      "focusQ": 12,
+      "focus": "p",
+      "say": {
+        "vi": "Tìm nơi tác giả nói trực tiếp về phòng ngủ của các bạn tuổi teen.",
+        "en": "Find the paragraph where Kerry talks directly about teenagers' bedrooms."
+      },
+      "fx": [],
+      "interact": {
+        "type": "pick",
+        "scope": "p",
+        "chunks": [
+          "We sometimes get letters from teenagers",
+          "So, our most important tip is keep it tidy!",
+          "If possible, create a study space away from your bed",
+          "Have a space nearby for all your study materials",
+          "Also, remember that this is also the room you use to sleep"
+        ],
+        "correct": [
+          "So, our most important tip is keep it tidy!"
+        ],
+        "prompt": {
+          "vi": "Bấm phần mở đầu của đoạn có nhận xét đó.",
+          "en": "Click the opening of the paragraph with that comment."
+        },
+        "hint": {
+          "vi": "Tìm đoạn nhắc lại nhóm người ở câu hỏi và nói về phòng của họ.",
+          "en": "Look for the paragraph that mentions the group again and describes their rooms."
+        }
+      }
+    },
+    {
+      "id": 22,
+      "focusQ": 12,
+      "focus": "both",
+      "say": {
+        "vi": "Kiểm tra chữ 'tất cả' trong A. Những bộ đồ định mặc lại được xử lý thế nào?",
+        "en": "Check the word all in A. What should you do with clothes you plan to wear again?"
+      },
+      "fx": [
+        {
+          "k": "hl",
+          "in": "o:A",
+          "t": "all the clothes"
+        }
+      ],
+      "interact": {
+        "type": "pick",
+        "scope": "p",
+        "chunks": [
+          "clothes for washing",
+          "a basket",
+          "hang up those you plan to wear again"
+        ],
+        "correct": [
+          "hang up those you plan to wear again"
+        ],
+        "prompt": {
+          "vi": "Bấm lời khuyên về đồ định mặc lại.",
+          "en": "Click the advice about the clothes you plan to wear again."
+        },
+        "hint": {
+          "vi": "Đoạn 2 chia quần áo thành hai nhóm. Tìm cụm chỉ nhóm đồ định mặc lại.",
+          "en": "Paragraph 2 gives two groups of clothes. Look for the clothes you plan to wear again."
+        },
+        "wrongFx": [
+          {
+            "k": "hl",
+            "in": "p",
+            "t": "clothes for washing"
+          },
+          {
+            "k": "ul",
+            "in": "p",
+            "t": "those you plan to wear again"
+          }
+        ]
+      },
+      "afterFx": [
+        {
+          "k": "hl",
+          "in": "p",
+          "t": "hang up those you plan to wear again"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "focusQ": 12,
+      "focus": "p",
+      "say": {
+        "vi": "Đọc \"This really won't help you to concentrate\". Từ \"This\" đang nhắc lại tình trạng nào?",
+        "en": "Read \"This really won't help you to concentrate\". What situation does \"This\" refer to?"
+      },
+      "fx": [
+        {
+          "k": "ul",
+          "in": "p",
+          "t": "This really won't help you to concentrate"
+        }
+      ],
+      "interact": {
+        "type": "pick",
+        "scope": "p",
+        "chunks": [
+          "our most important tip",
+          "having untidy bedrooms",
+          "you'll feel ready to work"
+        ],
+        "correct": [
+          "having untidy bedrooms"
+        ],
+        "prompt": {
+          "vi": "Bấm cụm mà \"This\" nhắc lại.",
+          "en": "Click the words that \"This\" refers back to."
+        },
+        "hint": {
+          "vi": "Đọc câu ngay trước đó và tìm cụm tả phòng ngủ.",
+          "en": "Read the previous sentence and find the words that describe the bedrooms."
+        },
+        "wrongFx": [
+          {
+            "k": "ul",
+            "in": "p",
+            "t": "Teenagers are well-known for having untidy bedrooms."
+          }
+        ]
+      }
+    },
+    {
+      "id": 24,
+      "focusQ": 12,
+      "focus": "both",
+      "say": {
+        "vi": "Kiểm tra D. Kerry dùng cụm nào để nói đồ nào cần cho vào giỏ?",
+        "en": "Check D. Which words say which clothes should go in the basket?"
+      },
+      "fx": [
+        {
+          "k": "hl",
+          "in": "o:D",
+          "t": "own washing"
+        }
+      ],
+      "interact": {
+        "type": "pick",
+        "scope": "p",
+        "chunks": [
+          "get yourself a basket",
+          "clothes for washing",
+          "hang up those you plan to wear again"
+        ],
+        "correct": [
+          "clothes for washing"
+        ],
+        "prompt": {
+          "vi": "Bấm cụm nói loại quần áo cho vào giỏ.",
+          "en": "Click the words that describe the clothes to put in the basket."
+        },
+        "hint": {
+          "vi": "Tìm cụm đứng ngay sau \"put\" trong đoạn 2.",
+          "en": "Look for the words right after \"put\" in paragraph 2."
+        },
+        "wrongFx": [
+          {
+            "k": "ul",
+            "in": "p",
+            "t": "put clothes for washing"
+          }
+        ]
+      },
+      "afterFx": [
+        {
+          "k": "note",
+          "in": "p",
+          "t": "clothes for washing",
+          "say": {
+            "vi": "Quần áo cần giặt.",
+            "en": "Clothes that need washing."
+          }
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "focusQ": 12,
+      "focus": "both",
+      "say": {
+        "vi": "Tìm trong đoạn 2 cụm diễn đạt cùng ý với phòng ngủ bừa bộn ở C.",
+        "en": "In paragraph 2, find the words that have the same meaning as messy bedrooms in C."
+      },
+      "fx": [
+        {
+          "k": "hl",
+          "in": "o:C",
+          "t": "messy bedrooms"
+        },
+        {
+          "k": "dim",
+          "what": [
+            "o:A",
+            "o:B",
+            "o:D"
+          ]
+        }
+      ],
+      "interact": {
+        "type": "pick",
+        "scope": "p",
+        "chunks": [
+          "untidy bedrooms",
+          "clothes for washing",
+          "Your room will look great"
+        ],
+        "correct": [
+          "untidy bedrooms"
+        ],
+        "prompt": {
+          "vi": "Bấm cụm tương đương trong đoạn 2.",
+          "en": "Click the matching phrase in paragraph 2."
+        },
+        "hint": {
+          "vi": "Tìm cụm mô tả phòng ngủ bừa bộn.",
+          "en": "Find the phrase that describes bedrooms that are not tidy."
+        }
+      }
+    },
+    {
+      "id": 26,
+      "focusQ": 12,
+      "focus": "both",
+      "say": {
+        "vi": "Hãy chọn nhận xét của Kerry về các bạn tuổi teen.",
+        "en": "Choose Kerry's comment about teenagers."
+      },
+      "fx": [],
+      "interact": {
+        "type": "options",
+        "mode": "final",
+        "correct": "C",
+        "wrong": {
+          "A": {
+            "fx": [
+              {
+                "k": "hl",
+                "in": "o:A",
+                "t": "all the clothes"
+              },
+              {
+                "k": "hl",
+                "in": "p",
+                "t": "clothes for washing"
+              },
+              {
+                "k": "hl",
+                "in": "p",
+                "t": "hang up those you plan to wear again"
+              }
+            ],
+            "hint": {
+              "vi": "Kiểm tra \"all\". Bài đề cập hai nhóm quần áo.",
+              "en": "Check \"all\". The text mentions two groups of clothes."
+            }
+          },
+          "B": {
+            "fx": [
+              {
+                "k": "hl",
+                "in": "o:B",
+                "t": "find it hard to concentrate"
+              },
+              {
+                "k": "ul",
+                "in": "p",
+                "t": "This really won't help you to concentrate"
+              }
+            ],
+            "hint": {
+              "vi": "Đọc phần trước \"This\" để thấy nguyên nhân của việc khó tập trung.",
+              "en": "Read what comes before \"This\" to see the cause of the problem."
+            }
+          },
+          "D": {
+            "fx": [
+              {
+                "k": "hl",
+                "in": "o:D",
+                "t": "own washing"
+              },
+              {
+                "k": "hl",
+                "in": "p",
+                "t": "put clothes for washing in there"
+              }
+            ],
+            "hint": {
+              "vi": "Quay lại lời dặn về giỏ đồ và kiểm tra hành động được đề xuất.",
+              "en": "Go back to the advice about the basket and check what teenagers are told to do."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 27,
+      "focusQ": 12,
+      "focus": "both",
+      "say": {
+        "vi": "C đúng. Hãy chỉ ra nhận xét đầy đủ mà Kerry đưa ra về phòng ngủ của các bạn tuổi teen.",
+        "en": "C is correct. Click Kerry's full description of teenagers' bedrooms."
+      },
+      "fx": [
+        {
+          "k": "mark",
+          "o": "C",
+          "v": "ok"
+        },
+        {
+          "k": "hl",
+          "in": "o:C",
+          "t": "often have messy bedrooms"
+        }
+      ],
+      "interact": {
+        "type": "pick",
+        "scope": "p",
+        "chunks": [
+          "well-known for having untidy bedrooms",
+          "This really won't help you to concentrate",
+          "Your room will look great"
+        ],
+        "correct": [
+          "well-known for having untidy bedrooms"
+        ],
+        "prompt": {
+          "vi": "Bấm nhận xét của Kerry.",
+          "en": "Click Kerry's comment."
+        },
+        "hint": {
+          "vi": "Tìm nhận xét nêu đặc điểm thường được nhắc đến về phòng của các bạn tuổi teen.",
+          "en": "Look for the comment about what teenagers' bedrooms are known for."
+        }
+      },
+      "afterFx": [
+        {
+          "k": "arrow",
+          "from": {
+            "in": "p",
+            "t": "untidy bedrooms"
+          },
+          "to": {
+            "in": "o:C",
+            "t": "messy bedrooms"
+          }
+        },
+        {
+          "k": "note",
+          "in": "p",
+          "t": "well-known for having untidy bedrooms",
+          "say": {
+            "vi": "Đây là đặc điểm thường được nhắc đến của phòng ngủ tuổi teen.",
+            "en": "This is a feature that people often mention about teenagers' bedrooms."
+          }
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "focusQ": 13,
+      "focus": "q",
+      "say": {
+        "vi": "Câu hỏi yêu cầu tìm cách sắp xếp khu vực. Bấm cụm gọi tên khu vực và từ nói về việc sắp xếp.",
+        "en": "The question asks how to set up an area. Click its name and the word about setting it up."
+      },
+      "fx": [],
+      "interact": {
+        "type": "pick",
+        "scope": "q",
+        "chunks": [
+          "How should",
+          "the space",
+          "be",
+          "organised"
+        ],
+        "correct": [
+          "the space",
+          "organised"
+        ],
+        "prompt": {
+          "vi": "Bấm hai từ khóa.",
+          "en": "Click the two keywords."
+        },
+        "hint": {
+          "vi": "Tìm nơi được nhắc tới và việc cần làm với nơi đó.",
+          "en": "Find the place and the word that says what to do with it."
+        }
+      }
+    },
+    {
+      "id": 29,
+      "focusQ": 13,
+      "focus": "both",
+      "say": {
+        "vi": "Đọc các lựa chọn và bài đọc. Chọn lời khuyên khớp nhất.",
+        "en": "Read the options and the text. Choose the advice that matches best."
+      },
+      "fx": [],
+      "interact": {
+        "type": "options",
+        "mode": "final",
+        "correct": "C",
+        "wrong": {
+          "A": {
+            "fx": [
+              {
+                "k": "hl",
+                "in": "o:A",
+                "t": "by the bed"
+              }
+            ],
+            "hint": {
+              "vi": "Kiểm tra tác giả khuyên đặt chỗ học ở đâu so với giường.",
+              "en": "Check where Kerry suggests putting the study space in relation to the bed."
+            }
+          },
+          "B": {
+            "fx": [
+              {
+                "k": "hl",
+                "in": "o:B",
+                "t": "second-hand"
+              },
+              {
+                "k": "hl",
+                "in": "o:B",
+                "t": "for free"
+              }
+            ],
+            "hint": {
+              "vi": "Tìm xem tác giả thực sự nói gì về chiếc bàn.",
+              "en": "Find what Kerry actually says about the desk."
+            }
+          },
+          "D": {
+            "fx": [
+              {
+                "k": "hl",
+                "in": "o:D",
+                "t": "feel big"
+              }
+            ],
+            "hint": {
+              "vi": "Xem kích thước được nhắc đến là của vật gì.",
+              "en": "Check what Kerry is describing the size of."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 30,
+      "focusQ": 13,
+      "focus": "both",
+      "say": {
+        "vi": "Bấm phần câu cho biết nên để những gì trên bàn.",
+        "en": "Click the words that say what to keep on the desk."
+      },
+      "fx": [
+        {
+          "k": "dim",
+          "what": [
+            "o:A",
+            "o:B",
+            "o:D"
+          ]
+        }
+      ],
+      "interact": {
+        "type": "pick",
+        "scope": "p",
+        "chunks": [
+          "create a study space away from your bed",
+          "it's best to have a study desk to work at",
+          "keep the desk free of things you don't need",
+          "Have a space nearby for all your study materials"
+        ],
+        "correct": [
+          "keep the desk free of things you don't need"
+        ],
+        "prompt": {
+          "vi": "Bấm cụm làm bằng chứng.",
+          "en": "Click the words that support the answer."
+        },
+        "hint": {
+          "vi": "Ở đoạn 3, đọc lời khuyên đứng sau phần kể tên đồ dùng học tập.",
+          "en": "In paragraph 3, read the advice just after the list of study items."
+        }
+      }
+    },
+    {
+      "id": 31,
+      "focusQ": 13,
+      "focus": "both",
+      "say": {
+        "vi": "Đối chiếu hai cách diễn đạt về đồ trên bàn.",
+        "en": "Compare the two ways of saying what to keep on the desk."
+      },
+      "fx": [
+        {
+          "k": "hl",
+          "in": "p",
+          "t": "keep the desk free of things you don't need"
+        },
+        {
+          "k": "hl",
+          "in": "o:C",
+          "t": "a limited number of items on the desk"
+        },
+        {
+          "k": "arrow",
+          "from": {
+            "in": "p",
+            "t": "keep the desk free of things you don't need"
+          },
+          "to": {
+            "in": "o:C",
+            "t": "a limited number of items on the desk"
+          }
+        },
+        {
+          "k": "hl",
+          "in": "p",
+          "t": "a book and notepaper"
+        }
+      ],
+      "interact": {
+        "type": "choice",
+        "prompt": {
+          "vi": "Bấm khi em đã đọc xong.",
+          "en": "Click when you have finished reading."
+        },
+        "options": [
+          {
+            "vi": "Tiếp",
+            "en": "Next"
+          }
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": 32,
+      "focusQ": 13,
+      "focus": "both",
+      "say": {
+        "vi": "C đúng vì tác giả khuyên chỉ để những vật cần dùng trên bàn.",
+        "en": "C is correct. Kerry suggests keeping only the things you need on the desk."
+      },
+      "fx": [
+        {
+          "k": "mark",
+          "o": "C",
+          "v": "ok"
+        },
+        {
+          "k": "arrow",
+          "from": {
+            "in": "p",
+            "t": "keep the desk free of things you don't need"
+          },
+          "to": {
+            "in": "o:C",
+            "t": "a limited number of items on the desk"
+          }
+        }
+      ],
+      "interact": {
+        "type": "choice",
+        "prompt": {
+          "vi": "Tác giả khuyên em giữ gì trên bàn lúc học?",
+          "en": "What does Kerry suggest keeping on the desk while you study?"
+        },
+        "options": [
+          {
+            "vi": "Đồ cần cho việc học",
+            "en": "Things you need for studying"
+          },
+          {
+            "vi": "Để bàn trống hoàn toàn",
+            "en": "Leave the desk completely empty"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "vi": "Kerry nêu sách và giấy để ghi chép làm ví dụ.",
+          "en": "Kerry gives a book and notepaper as examples."
+        },
+        "wrongFx": [
+          {
+            "k": "hl",
+            "in": "p",
+            "t": "a book and notepaper"
+          }
+        ]
+      }
+    },
+    {
+      "id": 33,
+      "focusQ": 13,
+      "focus": "both",
+      "say": {
+        "vi": "A. Chỗ học được đặt xa giường.\nB. Tác giả chỉ nói bàn nên đủ chỗ cho đồ học.\nD. Kích thước được nhắc tới là của bàn.",
+        "en": "A. Kerry suggests putting the study area away from the bed.\nB. Kerry says there should be room for study materials on the desk.\nD. Kerry is talking about the size of the desk."
+      },
+      "fx": [
+        {
+          "k": "mark",
+          "o": "A",
+          "v": "x"
+        },
+        {
+          "k": "mark",
+          "o": "B",
+          "v": "x"
+        },
+        {
+          "k": "mark",
+          "o": "D",
+          "v": "x"
+        },
+        {
+          "k": "hl",
+          "in": "p",
+          "t": "away from your bed"
+        },
+        {
+          "k": "hl",
+          "in": "p",
+          "t": "a study desk to work at"
+        },
+        {
+          "k": "hl",
+          "in": "p",
+          "t": "big enough"
+        }
+      ],
+      "interact": {
+        "type": "choice",
+        "prompt": {
+          "vi": "Bấm khi em đã đọc xong.",
+          "en": "Click when you have finished reading."
+        },
+        "options": [
+          {
+            "vi": "Tiếp",
+            "en": "Next"
+          }
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": 34,
+      "focusQ": 14,
+      "focus": "q",
+      "say": {
+        "vi": "Bấm cụm cho biết Kerry đang nói về khu vực nào.",
+        "en": "Click the words that name the area Kerry is talking about."
+      },
+      "fx": [],
+      "interact": {
+        "type": "pick",
+        "scope": "q",
+        "chunks": [
+          "What does",
+          "Kerry say about",
+          "your study area"
+        ],
+        "correct": [
+          "your study area"
+        ],
+        "prompt": {
+          "vi": "Bấm tên khu vực.",
+          "en": "Click the name of the area."
+        },
+        "hint": {
+          "vi": "Tìm cụm đứng sau \"about\".",
+          "en": "Look for the words after \"about\"."
+        }
+      }
+    },
+    {
+      "id": 35,
+      "focusQ": 14,
+      "focus": "both",
+      "say": {
+        "vi": "Đọc các lựa chọn và bài đọc. Chọn nhận xét khớp nhất.",
+        "en": "Read the options and the text. Choose the comment that matches best."
+      },
+      "fx": [],
+      "interact": {
+        "type": "options",
+        "mode": "final",
+        "correct": "B",
+        "wrong": {
+          "A": {
+            "fx": [
+              {
+                "k": "ul",
+                "in": "o:A",
+                "t": "Never"
+              }
+            ],
+            "hint": {
+              "vi": "Để ý \"Never\" và tìm ngoại lệ trong bài.",
+              "en": "Look at \"Never\" and find the exception in the text."
+            }
+          },
+          "C": {
+            "fx": [
+              {
+                "k": "hl",
+                "in": "o:C",
+                "t": "Ask for help"
+              }
+            ],
+            "hint": {
+              "vi": "Tìm hành động Kerry thực sự khuyên em làm.",
+              "en": "Find what Kerry actually suggests doing."
+            }
+          },
+          "D": {
+            "fx": [
+              {
+                "k": "hl",
+                "in": "o:D",
+                "t": "Organising the space is easy"
+              }
+            ],
+            "hint": {
+              "vi": "Kiểm tra việc gì được tác giả mô tả là dễ.",
+              "en": "Check what Kerry says will become easy."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 36,
+      "focusQ": 14,
+      "focus": "both",
+      "say": {
+        "vi": "Tìm lời khuyên chung về những đồ vật có thể làm em mất tập trung.",
+        "en": "Find Kerry's general advice about things that can stop you from focusing."
+      },
+      "fx": [
+        {
+          "k": "dim",
+          "what": [
+            "o:A",
+            "o:C",
+            "o:D"
+          ]
+        }
+      ],
+      "interact": {
+        "type": "pick",
+        "scope": "p",
+        "chunks": [
+          "Have a space nearby for all your study materials",
+          "Keep these organised so you can find what you want easily.",
+          "Avoid having things nearby that don't help you focus.",
+          "switch off all devices such as laptops or PCs"
+        ],
+        "correct": [
+          "Avoid having things nearby that don't help you focus."
+        ],
+        "prompt": {
+          "vi": "Bấm câu nêu lời khuyên chung.",
+          "en": "Click the sentence that gives the general advice."
+        },
+        "hint": {
+          "vi": "Đọc đoạn 4. Tìm lời khuyên chung ngay trước ví dụ về điện thoại.",
+          "en": "Read paragraph 4. Find the general advice just before the example about the phone."
+        }
+      }
+    },
+    {
+      "id": 37,
+      "focusQ": 14,
+      "focus": "both",
+      "say": {
+        "vi": "Kiểm tra ý chung bằng ví dụ chiếc điện thoại.",
+        "en": "Check the general advice against Kerry's example about a mobile phone."
+      },
+      "fx": [
+        {
+          "k": "hl",
+          "in": "p",
+          "t": "things nearby that don't help you focus"
+        },
+        {
+          "k": "hl",
+          "in": "p",
+          "t": "it might actually stop you concentrating"
+        },
+        {
+          "k": "arrow",
+          "from": {
+            "in": "p",
+            "t": "it might actually stop you concentrating"
+          },
+          "to": {
+            "in": "p",
+            "t": "your mobile phone"
+          }
+        }
+      ],
+      "interact": {
+        "type": "choice",
+        "prompt": {
+          "vi": "Bấm khi em đã đọc xong.",
+          "en": "Click when you have finished reading."
+        },
+        "options": [
+          {
+            "vi": "Tiếp",
+            "en": "Next"
+          }
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": 38,
+      "focusQ": 14,
+      "focus": "both",
+      "say": {
+        "vi": "B đúng. Một số vật, chẳng hạn điện thoại, có thể làm ta mất tập trung.",
+        "en": "B is correct. Some things, such as a mobile phone, can make it harder to focus."
+      },
+      "fx": [
+        {
+          "k": "mark",
+          "o": "B",
+          "v": "ok"
+        },
+        {
+          "k": "arrow",
+          "from": {
+            "in": "o:B",
+            "t": "might disturb you"
+          },
+          "to": {
+            "in": "p",
+            "t": "it might actually stop you concentrating"
+          }
+        }
+      ],
+      "interact": {
+        "type": "choice",
+        "prompt": {
+          "vi": "Kerry nhận xét gì về điện thoại ở gần chỗ học?",
+          "en": "What does Kerry say about having a phone near your study area?"
+        },
+        "options": [
+          {
+            "vi": "Điện thoại luôn làm ta mất tập trung.",
+            "en": "A phone always makes it harder to focus."
+          },
+          {
+            "vi": "Điện thoại có thể làm ta mất tập trung.",
+            "en": "A phone can make it harder to focus."
+          }
+        ],
+        "correct": 1,
+        "hint": {
+          "vi": "\"Might\" nói đến khả năng xảy ra.",
+          "en": "\"Might\" shows that something is possible."
+        },
+        "wrongFx": [
+          {
+            "k": "ul",
+            "in": "o:B",
+            "t": "might"
+          },
+          {
+            "k": "ul",
+            "in": "p",
+            "t": "it might actually stop you concentrating"
+          }
+        ]
+      }
+    },
+    {
+      "id": 39,
+      "focusQ": 14,
+      "focus": "both",
+      "say": {
+        "vi": "A. Điện thoại có thể dùng để học.\nC. Kerry khuyên để xa đồ gây xao nhãng.\nD. Sắp xếp gọn giúp dễ tìm đồ.",
+        "en": "A. You may need the phone to study.\nC. Kerry tells you to move things that distract you.\nD. Organising your materials helps you find things easily."
+      },
+      "fx": [
+        {
+          "k": "mark",
+          "o": "A",
+          "v": "x"
+        },
+        {
+          "k": "mark",
+          "o": "C",
+          "v": "x"
+        },
+        {
+          "k": "mark",
+          "o": "D",
+          "v": "x"
+        },
+        {
+          "k": "hl",
+          "in": "p",
+          "t": "Unless you're using it for your studies"
+        },
+        {
+          "k": "hl",
+          "in": "p",
+          "t": "Avoid having things nearby that don't help you focus."
+        },
+        {
+          "k": "hl",
+          "in": "p",
+          "t": "find what you want easily"
+        }
+      ],
+      "interact": {
+        "type": "choice",
+        "prompt": {
+          "vi": "Bấm khi em đã đọc xong.",
+          "en": "Click when you have finished reading."
+        },
+        "options": [
+          {
+            "vi": "Tiếp",
+            "en": "Next"
+          }
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": 40,
+      "focusQ": 15,
+      "focus": "q",
+      "say": {
+        "vi": "Câu hỏi yêu cầu chọn câu giới thiệu cho cả bài. Bấm hai cụm cho biết điều đó.",
+        "en": "Choose an introduction for the whole article. Click the two parts of the question that tell you this."
+      },
+      "fx": [],
+      "interact": {
+        "type": "pick",
+        "scope": "q",
+        "chunks": [
+          "What would be",
+          "a good introduction",
+          "to",
+          "this article"
+        ],
+        "correct": [
+          "a good introduction",
+          "this article"
+        ],
+        "prompt": {
+          "vi": "Bấm hai cụm từ khóa.",
+          "en": "Click the two key phrases."
+        },
+        "hint": {
+          "vi": "Tìm cụm chỉ phần mở đầu và cụm chỉ nội dung được giới thiệu.",
+          "en": "Find the words for the opening and the words that say what it introduces."
+        }
+      }
+    },
+    {
+      "id": 41,
+      "focusQ": 15,
+      "focus": "both",
+      "say": {
+        "vi": "Đọc cả bài. Chọn lời giới thiệu bao quát lời khuyên của Kerry.",
+        "en": "Read the whole article. Choose the introduction that covers Kerry's advice best."
+      },
+      "fx": [],
+      "interact": {
+        "type": "options",
+        "mode": "final",
+        "correct": "A",
+        "wrong": {
+          "B": {
+            "fx": [
+              {
+                "k": "hl",
+                "in": "o:B",
+                "t": "isn't really the best"
+              }
+            ],
+            "hint": {
+              "vi": "Đọc lại ý kiến về phòng ngủ ở đoạn đầu.",
+              "en": "Read the opinion about the bedroom in the first paragraph again."
+            }
+          },
+          "C": {
+            "fx": [
+              {
+                "k": "hl",
+                "in": "o:C",
+                "t": "technology"
+              }
+            ],
+            "hint": {
+              "vi": "Xem lời giới thiệu này bao quát được bao nhiêu lời khuyên trong bài.",
+              "en": "Check how much of the advice in the article this introduction covers."
+            }
+          },
+          "D": {
+            "fx": [
+              {
+                "k": "hl",
+                "in": "o:D",
+                "t": "Why"
+              }
+            ],
+            "hint": {
+              "vi": "Xác định mục đích của bài. Kerry đưa lời khuyên hay giải thích vì sao học sinh chọn phòng ngủ?",
+              "en": "Check the purpose of the article. Is Kerry giving advice or explaining why students choose the bedroom?"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 42,
+      "focusQ": 15,
+      "focus": "both",
+      "say": {
+        "vi": "Tìm hai chỗ nói đến hai mục đích của căn phòng.",
+        "en": "Find two places in the article that show the two uses of the room."
+      },
+      "fx": [
+        {
+          "k": "dim",
+          "what": [
+            "o:B",
+            "o:C",
+            "o:D"
+          ]
+        }
+      ],
+      "interact": {
+        "type": "pick",
+        "scope": "p",
+        "chunks": [
+          "using your bedroom to study",
+          "keep it tidy",
+          "your mobile phone close by",
+          "the room you use to sleep"
+        ],
+        "correct": [
+          "using your bedroom to study",
+          "the room you use to sleep"
+        ],
+        "prompt": {
+          "vi": "Bấm hai cụm làm bằng chứng, mỗi cụm cho một mục đích của căn phòng.",
+          "en": "Click two phrases as evidence, one for each use of the room."
+        },
+        "hint": {
+          "vi": "Đoạn 1 nói về mục đích học. Đoạn 5 nhắc mục đích còn lại.",
+          "en": "Paragraph 1 is about studying. Paragraph 5 also mentions another use of the room."
+        }
+      }
+    },
+    {
+      "id": 43,
+      "focusQ": 15,
+      "focus": "both",
+      "say": {
+        "vi": "Đọc lại các lời khuyên về chỗ học và việc cần làm sau giờ học.",
+        "en": "Read Kerry's advice about your study space and what to do after you finish studying."
+      },
+      "fx": [
+        {
+          "k": "hl",
+          "in": "p",
+          "t": "using your bedroom to study"
+        },
+        {
+          "k": "hl",
+          "in": "p",
+          "t": "the room you use to sleep"
+        },
+        {
+          "k": "hl",
+          "in": "p",
+          "t": "keep it tidy"
+        },
+        {
+          "k": "hl",
+          "in": "p",
+          "t": "clear your desk of everything to do with work"
+        }
+      ],
+      "interact": {
+        "type": "choice",
+        "prompt": {
+          "vi": "Bấm khi em đã đọc xong.",
+          "en": "Click when you have finished reading."
+        },
+        "options": [
+          {
+            "vi": "Tiếp",
+            "en": "Next"
+          }
+        ],
+        "correct": 0
+      }
+    },
+    {
+      "id": 44,
+      "focusQ": 15,
+      "focus": "both",
+      "say": {
+        "vi": "A đúng vì bao quát cả việc sắp xếp phòng để học và việc giữ phòng thích hợp để ngủ.",
+        "en": "A is correct. It covers setting up the room for studying and keeping it suitable for sleep."
+      },
+      "fx": [
+        {
+          "k": "mark",
+          "o": "A",
+          "v": "ok"
+        },
+        {
+          "k": "arrow",
+          "from": {
+            "in": "o:A",
+            "t": "study"
+          },
+          "to": {
+            "in": "p",
+            "t": "using your bedroom to study"
+          }
+        },
+        {
+          "k": "arrow",
+          "from": {
+            "in": "o:A",
+            "t": "sleep"
+          },
+          "to": {
+            "in": "p",
+            "t": "the room you use to sleep"
+          }
+        }
+      ],
+      "interact": {
+        "type": "choice",
+        "prompt": {
+          "vi": "A bao quát những mục đích nào?",
+          "en": "Which uses does A cover?"
+        },
+        "options": [
+          {
+            "vi": "Cả việc học và việc ngủ",
+            "en": "Both studying and sleeping"
+          },
+          {
+            "vi": "Riêng cách dùng thiết bị",
+            "en": "Only how to use devices"
+          }
+        ],
+        "correct": 0,
+        "hint": {
+          "vi": "Đối chiếu từng mục đích ở A với hai chỗ trong bài.",
+          "en": "Match each use in A to its place in the article."
+        },
+        "wrongFx": [
+          {
+            "k": "hl",
+            "in": "p",
+            "t": "using your bedroom to study"
+          },
+          {
+            "k": "hl",
+            "in": "p",
+            "t": "the room you use to sleep"
+          }
+        ]
+      }
+    },
+    {
+      "id": 45,
+      "focusQ": 15,
+      "focus": "both",
+      "say": {
+        "vi": "B. Kerry xem phòng ngủ là lựa chọn dễ nghĩ tới.\nC. Thiết bị là một phần trong các lời khuyên.\nD. Bài chủ yếu hướng dẫn cách sắp xếp phòng.",
+        "en": "B. Kerry sees the bedroom as an obvious choice.\nC. Technology is one part of the advice.\nD. The article mainly gives tips on how to organise the room."
+      },
+      "fx": [
+        {
+          "k": "mark",
+          "o": "B",
+          "v": "x"
+        },
+        {
+          "k": "mark",
+          "o": "C",
+          "v": "x"
+        },
+        {
+          "k": "mark",
+          "o": "D",
+          "v": "x"
+        },
+        {
+          "k": "hl",
+          "in": "p",
+          "t": "the most obvious place"
+        },
+        {
+          "k": "hl",
+          "in": "p",
+          "t": "switch off all devices"
+        },
+        {
+          "k": "hl",
+          "in": "p",
+          "t": "here are our top suggestions"
+        }
+      ],
+      "interact": {
+        "type": "choice",
+        "prompt": {
+          "vi": "Bấm khi em đã đọc xong.",
+          "en": "Click when you have finished reading."
+        },
+        "options": [
+          {
+            "vi": "Kết thúc",
+            "en": "Finish"
+          }
+        ],
+        "correct": 0
+      }
+    }
   ]
- },
- "questions": [
-  {
-   "n": 11,
-   "stem": "What does Georgina say about the 1980s?",
-   "options": [
-    {
-     "k": "A",
-     "t": "She didn't have a TV."
-    },
-    {
-     "k": "B",
-     "t": "Some inventions seemed a long way in the future."
-    },
-    {
-     "k": "C",
-     "t": "People were always watching science fiction films."
-    },
-    {
-     "k": "D",
-     "t": "She had friends who lived a long way away."
-    }
-   ],
-   "correct": "B"
-  },
-  {
-   "n": 12,
-   "stem": "Georgina says that a mobile phone",
-   "options": [
-    {
-     "k": "A",
-     "t": "is easy to carry."
-    },
-    {
-     "k": "B",
-     "t": "can be hard to know how to use."
-    },
-    {
-     "k": "C",
-     "t": "is easy to lose."
-    },
-    {
-     "k": "D",
-     "t": "is helping her with her studies."
-    }
-   ],
-   "correct": "A"
-  },
-  {
-   "n": 13,
-   "stem": "What changes does Georgina say the mobile phone has created?",
-   "options": [
-    {
-     "k": "A",
-     "t": "We now depend on the internet."
-    },
-    {
-     "k": "B",
-     "t": "It stops us seeing friends and relatives as often."
-    },
-    {
-     "k": "C",
-     "t": "We communicate with people in a different way."
-    },
-    {
-     "k": "D",
-     "t": "We spend more time communicating with people."
-    }
-   ],
-   "correct": "C"
-  },
-  {
-   "n": 14,
-   "stem": "Georgina thinks that people who use a mobile phone",
-   "options": [
-    {
-     "k": "A",
-     "t": "don't realise how powerful it can be."
-    },
-    {
-     "k": "B",
-     "t": "should speak to others for help."
-    },
-    {
-     "k": "C",
-     "t": "are beginning to wish it hadn't been invented."
-    },
-    {
-     "k": "D",
-     "t": "are responsible for using it sensibly."
-    }
-   ],
-   "correct": "D"
-  },
-  {
-   "n": 15,
-   "stem": "What would be a good introduction to this article?",
-   "options": [
-    {
-     "k": "A",
-     "t": "Georgina Johnson explains how her dreams have come true now the mobile phone has made her life so much easier."
-    },
-    {
-     "k": "B",
-     "t": "Are you spending too long on your mobile phone? Georgina Johnson warns of some of the dangers."
-    },
-    {
-     "k": "C",
-     "t": "One of the greatest inventions of all time or something we should be a little concerned about? Georgina Johnson gives her views on the mobile phone."
-    },
-    {
-     "k": "D",
-     "t": "Do you dream about what the future may be like and what technological inventions will occur? They are unlikely to come true says Georgina Johnson."
-    }
-   ],
-   "correct": "C"
-  }
- ],
- "focusQ": 11,
- "scenes": [
-  {
-   "id": 1,
-   "focus": "q",
-   "say": {
-    "vi": "Đọc câu hỏi: Georgina nói gì về những năm 1980? Hai từ khoá cho biết ai nói và nói về thời nào.",
-    "en": "Read the question: what does Georgina say about the 1980s? Two keywords tell us who is speaking and which time it is about."
-   },
-   "interact": {
-    "type": "pick",
-    "scope": "q",
-    "chunks": [
-     "What does",
-     "Georgina",
-     "say about",
-     "the 1980s"
-    ],
-    "correct": [
-     "Georgina",
-     "the 1980s"
-    ],
-    "prompt": {
-     "vi": "Bấm hai từ khoá.",
-     "en": "Click the two keywords."
-    },
-    "hint": {
-     "vi": "Hỏi: ai nói, và nói về thời nào?",
-     "en": "Ask: who is speaking, and about which time?"
-    }
-   }
-  },
-  {
-   "id": 2,
-   "focus": "q",
-   "say": {
-    "vi": "Đáp án B: \"a long way in the future\".",
-    "en": "Option B: \"a long way in the future\"."
-   },
-   "fx": [
-    {
-     "k": "hl",
-     "in": "o:B",
-     "t": "a long way in the future"
-    }
-   ],
-   "interact": {
-    "type": "choice",
-    "prompt": {
-     "vi": "\"a long way in the future\" là xa về cái gì?",
-     "en": "\"a long way in the future\" is far in what way?"
-    },
-    "options": [
-     {
-      "vi": "thời gian",
-      "en": "time"
-     },
-     {
-      "vi": "nơi chốn",
-      "en": "place"
-     }
-    ],
-    "correct": 0,
-    "hint": {
-     "vi": "in the future = trong tương lai.",
-     "en": "in the future = at a later time."
-    },
-    "wrongFx": [
-     {
-      "k": "ul",
-      "in": "o:B",
-      "t": "in the future"
-     }
-    ],
-    "ok": {
-     "vi": "Đúng: B nói về xa trong thời gian.",
-     "en": "Correct: B is about being far away in time."
-    }
-   }
-  },
-  {
-   "id": 3,
-   "focus": "q",
-   "say": {
-    "vi": "Đáp án D: \"a long way away\". So với B thì xa về cái gì?",
-    "en": "Option D: \"a long way away\". Compared with B, far in what way?"
-   },
-   "fx": [
-    {
-     "k": "hl",
-     "in": "o:B",
-     "t": "a long way"
-    },
-    {
-     "k": "hl",
-     "in": "o:D",
-     "t": "a long way away"
-    },
-    {
-     "k": "arrow",
-     "from": {
-      "in": "o:B",
-      "t": "a long way"
-     },
-     "to": {
-      "in": "o:D",
-      "t": "a long way away"
-     }
-    }
-   ],
-   "interact": {
-    "type": "choice",
-    "prompt": {
-     "vi": "\"a long way away\" là xa về cái gì?",
-     "en": "\"a long way away\" is far in what way?"
-    },
-    "options": [
-     {
-      "vi": "thời gian",
-      "en": "time"
-     },
-     {
-      "vi": "nơi chốn",
-      "en": "place"
-     }
-    ],
-    "correct": 1,
-    "hint": {
-     "vi": "away = ở xa, nói về nơi chốn.",
-     "en": "away = at a distance, about place."
-    },
-    "wrongFx": [
-     {
-      "k": "ul",
-      "in": "o:B",
-      "t": "in the future"
-     },
-     {
-      "k": "ul",
-      "in": "o:D",
-      "t": "away"
-     }
-    ],
-    "ok": {
-     "vi": "Đúng: D nói về xa về nơi chốn, khác với B.",
-     "en": "Correct: D is about distance in place, not like B."
-    }
-   }
-  },
-  {
-   "id": 4,
-   "focus": "q",
-   "say": {
-    "vi": "Đáp án C có \"always\", một trạng từ mang ý tuyệt đối.",
-    "en": "Option C has \"always\", an adverb with an absolute meaning."
-   },
-   "fx": [
-    {
-     "k": "dim",
-     "what": [
-      "o:B",
-      "o:D"
-     ]
-    }
-   ],
-   "interact": {
-    "type": "pick",
-    "scope": "o:C",
-    "chunks": [
-     "People were",
-     "always",
-     "watching science fiction films"
-    ],
-    "correct": [
-     "always"
-    ],
-    "prompt": {
-     "vi": "Bấm trạng từ mang ý tuyệt đối.",
-     "en": "Click the adverb with an absolute meaning."
-    },
-    "hint": {
-     "vi": "Tìm từ nghĩa là \"luôn luôn\".",
-     "en": "Find the word that means \"all the time\"."
-    }
-   }
-  },
-  {
-   "id": 5,
-   "focus": "q",
-   "say": {
-    "vi": "Ghi nhớ quy luật này.",
-    "en": "Remember this rule."
-   },
-   "fx": [
-    {
-     "k": "hl",
-     "in": "o:C",
-     "t": "always"
-    }
-   ],
-   "interact": {
-    "type": "type",
-    "prompt": {
-     "vi": "Gõ lại quy luật theo màn hình.",
-     "en": "Type the rule as shown on the screen."
-    },
-    "prefix": {
-     "vi": "Đáp án có",
-     "en": "Answers with"
-    },
-    "parts": [
-     {
-      "vi": "always, never, only, solely",
-      "en": "always, never, only, solely"
-     },
-     {
-      "vi": "thường sai",
-      "en": "are usually wrong"
-     }
-    ],
-    "suffix": "",
-    "hint": {
-     "vi": "Gõ đúng từng chữ theo mẫu mờ.",
-     "en": "Type each word exactly as the faded text shows."
-    },
-    "ok": {
-     "vi": "Quy luật: đáp án có always, never, only, solely thường sai.",
-     "en": "Rule: answers with always, never, only, solely are usually wrong."
-    }
-   }
-  },
-  {
-   "id": 6,
-   "focus": "q",
-   "say": {
-    "vi": "Đáp án A không có diễn đạt cần lưu ý, mình giữ lại để đối chiếu sau. Trước khi đọc bài, em đoán đáp án nào hợp lý nhất?",
-    "en": "Option A has no expression to note, so we keep it for checking later. Before reading the text, which answer do you guess is the most likely?"
-   },
-   "fx": [
-    {
-     "k": "dim",
-     "what": [
-      "o:A"
-     ]
-    }
-   ],
-   "interact": {
-    "type": "options",
-    "mode": "guess",
-    "prompt": {
-     "vi": "Bấm một đáp án để đoán trước. Không chấm điểm.",
-     "en": "Click an answer to guess. This is not graded."
-    },
-    "ok": {
-     "vi": "Đã ghi lại. Giờ đọc bài để kiểm tra.",
-     "en": "Saved. Now read the text to check."
-    }
-   }
-  },
-  {
-   "id": 7,
-   "focus": "p",
-   "say": {
-    "vi": "Đọc bài. Tác giả nhớ lại những năm 1980.",
-    "en": "Read the text. The writer looks back to the 1980s."
-   },
-   "interact": {
-    "type": "pick",
-    "scope": "p",
-    "chunks": [
-     "I was younger",
-     "the 1980s",
-     "I can remember dreaming"
-    ],
-    "correct": [
-     "the 1980s"
-    ],
-    "prompt": {
-     "vi": "Bấm cụm chỉ thời gian ở câu đầu.",
-     "en": "Click the time phrase in the first sentence."
-    },
-    "hint": {
-     "vi": "Tìm cụm chỉ năm tháng.",
-     "en": "Find the phrase that names a period of years."
-    }
-   }
-  },
-  {
-   "id": 8,
-   "focus": "p",
-   "say": {
-    "vi": "Học quy luật: be likely to + V0 nghĩa là có khả năng xảy ra.",
-    "en": "Learn the rule: be likely to + V0 means it will probably happen."
-   },
-   "fx": [
-    {
-     "k": "note",
-     "in": "p",
-     "t": "likely to",
-     "say": {
-      "vi": "be likely to + V0: có khả năng",
-      "en": "be likely to + V0: will probably"
-     }
-    }
-   ],
-   "interact": {
-    "type": "type",
-    "prompt": {
-     "vi": "Gõ lại quy luật theo màn hình.",
-     "en": "Type the rule as shown on the screen."
-    },
-    "prefix": "",
-    "parts": [
-     {
-      "vi": "be likely to",
-      "en": "be likely to"
-     },
-     {
-      "vi": "+ V0",
-      "en": "+ V0"
-     },
-     {
-      "vi": "= có khả năng",
-      "en": "= will probably"
-     }
-    ],
-    "suffix": " ...",
-    "hint": {
-     "vi": "Gõ đúng từng chữ theo mẫu mờ.",
-     "en": "Type each word exactly as the faded text shows."
-    },
-    "ok": {
-     "vi": "be likely to + V0 = có khả năng.",
-     "en": "be likely to + V0 = will probably."
-    }
-   }
-  },
-  {
-   "id": 9,
-   "focus": "p",
-   "say": {
-    "vi": "Vậy \"not likely to happen\" nghĩa là gì?",
-    "en": "So what does \"not likely to happen\" mean?"
-   },
-   "fx": [
-    {
-     "k": "hl",
-     "in": "p",
-     "t": "probably not likely to happen in my lifetime"
-    }
-   ],
-   "interact": {
-    "type": "choice",
-    "prompt": {
-     "vi": "\"not likely to happen\" nghĩa là:",
-     "en": "\"not likely to happen\" means:"
-    },
-    "options": [
-     {
-      "vi": "rất có thể xảy ra",
-      "en": "very likely to happen"
-     },
-     {
-      "vi": "ít có khả năng xảy ra",
-      "en": "unlikely to happen"
-     }
-    ],
-    "correct": 1,
-    "hint": {
-     "vi": "Quy luật: likely = có khả năng, vậy not likely = ?",
-     "en": "Rule: likely = probable, so not likely = ?"
-    },
-    "wrongFx": [
-     {
-      "k": "ul",
-      "in": "p",
-      "t": "not likely to"
-     }
-    ],
-    "ok": {
-     "vi": "Đúng: not likely to = ít có khả năng.",
-     "en": "Correct: not likely to = unlikely."
-    }
-   }
-  },
-  {
-   "id": 10,
-   "focus": "p",
-   "say": {
-    "vi": "Tác giả mơ về hai phát minh.",
-    "en": "The writer dreamed of two inventions."
-   },
-   "interact": {
-    "type": "pick",
-    "scope": "p",
-    "chunks": [
-     "dreaming of",
-     "two inventions",
-     "I thought would change my world"
-    ],
-    "correct": [
-     "two inventions"
-    ],
-    "prompt": {
-     "vi": "Bấm cụm cho biết số lượng phát minh.",
-     "en": "Click the phrase that tells us how many inventions."
-    },
-    "hint": {
-     "vi": "Tìm cụm có số lượng.",
-     "en": "Find the phrase with a number."
-    }
-   }
-  },
-  {
-   "id": 11,
-   "focus": "p",
-   "say": {
-    "vi": "Các câu sau gọi hai phát minh là \"One\" và \"The other\". \"One\" là gì?",
-    "en": "The next sentences call the two inventions \"One\" and \"The other\". What is \"One\"?"
-   },
-   "fx": [
-    {
-     "k": "hl",
-     "in": "p",
-     "t": "One was"
-    }
-   ],
-   "interact": {
-    "type": "pick",
-    "scope": "p",
-    "chunks": [
-     "One was",
-     "a tiny video camera that I could carry around in my pocket and film moments whenever I had the opportunity",
-     "something I could use to see and speak to people miles away"
-    ],
-    "correct": [
-     "a tiny video camera that I could carry around in my pocket and film moments whenever I had the opportunity"
-    ],
-    "prompt": {
-     "vi": "Bấm cụm miêu tả \"One\".",
-     "en": "Click the phrase that describes \"One\"."
-    },
-    "hint": {
-     "vi": "Cụm miêu tả đứng ngay sau \"was\".",
-     "en": "The description comes right after \"was\"."
-    }
-   }
-  },
-  {
-   "id": 12,
-   "focus": "p",
-   "say": {
-    "vi": "\"The other\" là phát minh còn lại.",
-    "en": "\"The other\" is the second invention."
-   },
-   "fx": [
-    {
-     "k": "hl",
-     "in": "p",
-     "t": "The other was"
-    }
-   ],
-   "interact": {
-    "type": "pick",
-    "scope": "p",
-    "chunks": [
-     "The other was",
-     "something I could use to see and speak to people miles away",
-     "a tiny video camera that I could carry around in my pocket and film moments whenever I had the opportunity"
-    ],
-    "correct": [
-     "something I could use to see and speak to people miles away"
-    ],
-    "prompt": {
-     "vi": "Bấm cụm miêu tả \"The other\".",
-     "en": "Click the phrase that describes \"The other\"."
-    },
-    "hint": {
-     "vi": "Cụm miêu tả đứng ngay sau \"was\", giống câu trước.",
-     "en": "The description comes right after \"was\", like the sentence before."
-    }
-   }
-  },
-  {
-   "id": 13,
-   "focus": "p",
-   "say": {
-    "vi": "One cộng the other chính là two inventions. Hai phát minh đó là gì?",
-    "en": "One plus the other is the two inventions. What are the two inventions?"
-   },
-   "fx": [
-    {
-     "k": "hl",
-     "in": "p",
-     "t": "two inventions"
-    },
-    {
-     "k": "hl",
-     "in": "p",
-     "t": "One was"
-    },
-    {
-     "k": "note",
-     "in": "p",
-     "t": "One was",
-     "say": {
-      "vi": "= phát minh 1",
-      "en": "= invention 1"
-     }
-    },
-    {
-     "k": "hl",
-     "in": "p",
-     "t": "The other was"
-    },
-    {
-     "k": "note",
-     "in": "p",
-     "t": "The other was",
-     "say": {
-      "vi": "= phát minh 2",
-      "en": "= invention 2"
-     }
-    },
-    {
-     "k": "note",
-     "in": "p",
-     "t": "two inventions",
-     "say": {
-      "vi": "= 1 + 2",
-      "en": "= 1 + 2"
-     }
-    }
-   ],
-   "interact": {
-    "type": "choice",
-    "prompt": {
-     "vi": "Hai phát minh là:",
-     "en": "The two inventions are:"
-    },
-    "options": [
-     {
-      "vi": "a tiny video camera và the mobile phone",
-      "en": "a tiny video camera and the mobile phone"
-     },
-     {
-      "vi": "a tiny video camera và science fiction films",
-      "en": "a tiny video camera and science fiction films"
-     },
-     {
-      "vi": "a tiny video camera và the 1980s",
-      "en": "a tiny video camera and the 1980s"
-     }
-    ],
-    "correct": 0,
-    "hint": {
-     "vi": "Xem tiêu đề bài và câu miêu tả \"The other\".",
-     "en": "Look at the title and at the sentence about \"The other\"."
-    },
-    "wrongFx": [
-     {
-      "k": "hl",
-      "in": "p",
-      "t": "the mobile phone"
-     },
-     {
-      "k": "hl",
-      "in": "p",
-      "t": "something I could use to see and speak to people miles away"
-     }
-    ],
-    "ok": {
-     "vi": "Đúng: One + The other = camera + mobile phone.",
-     "en": "Correct: One + The other = camera + mobile phone."
-    }
-   }
-  },
-  {
-   "id": 14,
-   "focus": "p",
-   "say": {
-    "vi": "Câu cuối nói về phim khoa học viễn tưởng. Ai thường xem những thiết bị này?",
-    "en": "The last sentence is about science fiction films. Who often saw these devices?"
-   },
-   "fx": [
-    {
-     "k": "hl",
-     "in": "p",
-     "t": "I often saw them in science fiction films"
-    }
-   ],
-   "interact": {
-    "type": "choice",
-    "prompt": {
-     "vi": "Ai thường xem?",
-     "en": "Who often saw them?"
-    },
-    "options": [
-     {
-      "vi": "mọi người nói chung",
-      "en": "people in general"
-     },
-     {
-      "vi": "chỉ riêng tác giả",
-      "en": "only the writer"
-     }
-    ],
-    "correct": 1,
-    "hint": {
-     "vi": "Chủ ngữ của câu là \"I\".",
-     "en": "The subject of the sentence is \"I\"."
-    },
-    "wrongFx": [
-     {
-      "k": "ul",
-      "in": "p",
-      "t": "I often saw"
-     }
-    ],
-    "ok": {
-     "vi": "Đúng: chỉ riêng tác giả.",
-     "en": "Correct: only the writer."
-    }
-   }
-  },
-  {
-   "id": 15,
-   "focus": "both",
-   "say": {
-    "vi": "Đối chiếu đáp án A: bài có nhắc ý của A không?",
-    "en": "Check option A: does the text mention the idea in A?"
-   },
-   "fx": [
-    {
-     "k": "hl",
-     "in": "o:A",
-     "t": "didn't have a TV"
-    }
-   ],
-   "afterFx": [
-    {
-     "k": "mark",
-     "o": "A",
-     "v": "x"
-    }
-   ],
-   "interact": {
-    "type": "choice",
-    "prompt": {
-     "vi": "Bài có nhắc ý của A không?",
-     "en": "Does the text mention the idea in A?"
-    },
-    "options": [
-     {
-      "vi": "Có",
-      "en": "Yes"
-     },
-     {
-      "vi": "Không",
-      "en": "No"
-     }
-    ],
-    "correct": 1,
-    "hint": {
-     "vi": "Tìm trong bài xem có chỗ nào nói về TV không.",
-     "en": "Look in the text for anything about a TV."
-    },
-    "wrongFx": [
-     {
-      "k": "ul",
-      "in": "o:A",
-      "t": "TV"
-     }
-    ],
-    "ok": {
-     "vi": "Đúng: bài không nhắc đến TV. A sai.",
-     "en": "Correct: the text does not mention a TV. A is wrong."
-    }
-   }
-  },
-  {
-   "id": 16,
-   "focus": "both",
-   "say": {
-    "vi": "Đối chiếu đáp án C: bài chỉ nói về tác giả, và nói \"often\", không phải \"always\".",
-    "en": "Check option C: the text is only about the writer, and says \"often\", not \"always\"."
-   },
-   "fx": [
-    {
-     "k": "hl",
-     "in": "p",
-     "t": "I often saw them in science fiction films"
-    },
-    {
-     "k": "hl",
-     "in": "o:C",
-     "t": "always"
-    },
-    {
-     "k": "arrow",
-     "from": {
-      "in": "p",
-      "t": "often"
-     },
-     "to": {
-      "in": "o:C",
-      "t": "always"
-     }
-    }
-   ],
-   "afterFx": [
-    {
-     "k": "mark",
-     "o": "C",
-     "v": "x"
-    }
-   ],
-   "interact": {
-    "type": "choice",
-    "prompt": {
-     "vi": "\"often\" và \"always\":",
-     "en": "\"often\" and \"always\":"
-    },
-    "options": [
-     {
-      "vi": "giống nhau",
-      "en": "mean the same"
-     },
-     {
-      "vi": "khác nhau",
-      "en": "are different"
-     }
-    ],
-    "correct": 1,
-    "hint": {
-     "vi": "Nhớ quy luật: đáp án có always, never, only, solely thường sai.",
-     "en": "Remember the rule: answers with always, never, only, solely are usually wrong."
-    },
-    "ok": {
-     "vi": "Đúng: often khác always. C sai.",
-     "en": "Correct: often is not always. C is wrong."
-    }
-   }
-  },
-  {
-   "id": 17,
-   "focus": "both",
-   "say": {
-    "vi": "Đối chiếu đáp án D: \"friends who lived a long way away\" tương đương một cụm trong bài.",
-    "en": "Check option D: \"friends who lived a long way away\" matches a phrase in the text."
-   },
-   "fx": [
-    {
-     "k": "hl",
-     "in": "o:D",
-     "t": "friends who lived a long way away"
-    }
-   ],
-   "afterFx": [
-    {
-     "k": "mark",
-     "o": "D",
-     "v": "x"
-    }
-   ],
-   "interact": {
-    "type": "pick",
-    "scope": "p",
-    "chunks": [
-     "people miles away",
-     "science fiction films",
-     "plugged in"
-    ],
-    "correct": [
-     "people miles away"
-    ],
-    "prompt": {
-     "vi": "Bấm cụm tương đương trong bài.",
-     "en": "Click the matching phrase in the text."
-    },
-    "hint": {
-     "vi": "Tìm cụm nghĩa là \"người ở xa\".",
-     "en": "Find the phrase that means \"people far away\"."
-    },
-    "ok": {
-     "vi": "Đúng, cụm này có trong bài, nhưng các ý còn lại của D không liên quan nên D sai.",
-     "en": "Right, this phrase is in the text, but the rest of D is not, so D is wrong."
-    }
-   }
-  },
-  {
-   "id": 18,
-   "focus": "both",
-   "say": {
-    "vi": "Bây giờ hãy chọn đáp án đúng.",
-    "en": "Now choose the correct answer."
-   },
-   "interact": {
-    "type": "options",
-    "mode": "final",
-    "correct": "B",
-    "guessNote": true,
-    "prompt": {
-     "vi": "Bấm đáp án đúng.",
-     "en": "Click the correct answer."
-    },
-    "wrong": {
-     "A": {
-      "fx": [
-       {
-        "k": "hl",
-        "in": "o:A",
-        "t": "didn't have a TV"
-       }
-      ],
-      "hint": {
-       "vi": "A: bài không nhắc ý này.",
-       "en": "A: the text does not mention this."
-      }
-     },
-     "C": {
-      "fx": [
-       {
-        "k": "hl",
-        "in": "p",
-        "t": "often"
-       },
-       {
-        "k": "hl",
-        "in": "o:C",
-        "t": "always"
-       }
-      ],
-      "hint": {
-       "vi": "C: bài nói often, không phải always, và chỉ nói về tác giả.",
-       "en": "C: the text says often, not always, and only about the writer."
-      }
-     },
-     "D": {
-      "fx": [
-       {
-        "k": "hl",
-        "in": "p",
-        "t": "people miles away"
-       }
-      ],
-      "hint": {
-       "vi": "D: chỉ một ý trùng, các ý còn lại không liên quan.",
-       "en": "D: only one idea matches, the rest is not related."
-      }
-     }
-    },
-    "ok": {
-     "vi": "Chính xác, đáp án B.",
-     "en": "Exactly, the answer is B."
-    }
-   }
-  },
-  {
-   "id": 19,
-   "focus": "both",
-   "say": {
-    "vi": "Chính xác. \"a long way in the future\" tương đương một cụm trong bài.",
-    "en": "Exactly. \"a long way in the future\" matches a phrase in the text."
-   },
-   "fx": [
-    {
-     "k": "mark",
-     "o": "B",
-     "v": "ok"
-    },
-    {
-     "k": "hl",
-     "in": "o:B",
-     "t": "a long way in the future"
-    }
-   ],
-   "interact": {
-    "type": "pick",
-    "scope": "p",
-    "chunks": [
-     "probably not likely to happen in my lifetime",
-     "I often saw them in science fiction films",
-     "I can remember dreaming of two inventions"
-    ],
-    "correct": [
-     "probably not likely to happen in my lifetime"
-    ],
-    "prompt": {
-     "vi": "Bấm cụm trong bài làm bằng chứng cho B.",
-     "en": "Click the phrase in the text that is the evidence for B."
-    },
-    "hint": {
-     "vi": "Tìm cụm cùng nghĩa với \"a long way in the future\".",
-     "en": "Find the phrase with the same meaning as \"a long way in the future\"."
-    },
-    "ok": {
-     "vi": "Đúng: \"probably not likely to happen in my lifetime\" tương đương \"a long way in the future\".",
-     "en": "Correct: \"probably not likely to happen in my lifetime\" matches \"a long way in the future\"."
-    }
-   },
-   "afterFx": [
-    {
-     "k": "arrow",
-     "from": {
-      "in": "p",
-      "t": "probably not likely to happen in my lifetime"
-     },
-     "to": {
-      "in": "o:B",
-      "t": "a long way in the future"
-     }
-    }
-   ]
-  }
- ]
 }
