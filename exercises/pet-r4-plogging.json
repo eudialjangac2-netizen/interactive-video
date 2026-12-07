@@ -211,6 +211,42 @@
     }
   ],
   "focusQ": 16,
+  "summary": {
+    "title": {
+      "vi": "Cần ghi nhớ khi làm PET Reading Part 4",
+      "en": "Remember for PET Reading Part 4"
+    },
+    "items": [
+      {
+        "vi": "Đọc tiêu đề và lướt cả bài trước để nắm trình tự: vấn đề ban đầu → cách tổ chức → lợi ích.",
+        "en": "Read the title and skim the whole text first to see the order: first problem → organisation → benefits."
+      },
+      {
+        "vi": "Với mỗi chỗ trống, đọc câu ngay trước và câu ngay sau chỗ trống để tìm manh mối.",
+        "en": "For each gap, read the sentence just before it and the sentence just after it to find clues."
+      },
+      {
+        "vi": "Chú ý đại từ và từ nối (it, she, they, So, However, As well as): chúng cho biết câu cần điền nhắc tới ai, việc gì, và nối ý theo kiểu nào.",
+        "en": "Notice pronouns and linking words (it, she, they, So, However, As well as): they show who or what the missing sentence is about and how the ideas connect."
+      },
+      {
+        "vi": "Từ trùng giữa câu lựa chọn và bài chỉ giúp em tìm vị trí để đọc kỹ. Em vẫn phải đặt thử câu vào chỗ trống.",
+        "en": "A repeated word between an option and the text only helps you find where to look closely. You still have to test the sentence in the gap."
+      },
+      {
+        "vi": "Có 8 câu cho 5 chỗ trống, mỗi câu dùng nhiều nhất một lần. Một số câu là câu gây nhiễu.",
+        "en": "There are 8 sentences for 5 gaps and each sentence is used at most once. Some sentences are distractors."
+      },
+      {
+        "vi": "Câu mở đầu đoạn thường báo trước nội dung cả đoạn (ví dụ câu nói có nhiều hơn một lợi ích).",
+        "en": "The first sentence of a paragraph often announces what the whole paragraph will say (for example, a sentence saying there is more than one benefit)."
+      },
+      {
+        "vi": "Quy trình: đọc quanh chỗ trống → đặt thử câu → kiểm tra mạch ý và bằng chứng.",
+        "en": "Routine: read around the gap → try a sentence → check the flow and the evidence."
+      }
+    ]
+  },
   "scenes": [
     {
       "id": 1,
