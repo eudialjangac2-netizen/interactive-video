@@ -84,11 +84,15 @@ header h1{font-size:18px;margin:0;flex:1;color:var(--xmas);letter-spacing:.2px}
 
 #en_alert{background:var(--cane);color:#fff;border-radius:10px;padding:10px 14px;font-weight:800;font-size:16px;margin-bottom:12px;text-align:center}
 #en_meta{font-size:14px;color:var(--mute);margin-bottom:8px}
-#en_lab{display:block;font-weight:700;font-size:14px;margin:6px 0 4px;color:var(--xmas)}
-#en_name{width:100%;font-size:17px;padding:8px 12px;border:2px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
-#en_name:focus{outline:none;border-color:var(--cane)}
-#en_name.err{border-color:var(--cane);background:var(--badbg)}
-#en_nerr{color:var(--cane);font-weight:700;font-size:14px;margin-top:4px}
+#en_who{font-size:18px;font-weight:800;color:var(--ink);margin:4px 0 6px}
+.login{max-width:420px;margin:30px auto}
+.login .sub{color:var(--mute);margin-bottom:8px}
+.login label{display:block;margin:10px 0 4px;font-weight:700;font-size:14px;color:var(--xmas)}
+.login input{width:100%;font-size:17px;padding:9px 12px;border:2px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+.login input:focus{outline:none;border-color:var(--cane)}
+#lg_msg{color:var(--cane);font-weight:700;font-size:14px;min-height:20px;margin-top:6px}
+body.nosel{-webkit-user-select:none;user-select:none}
+body.nosel input{-webkit-user-select:text;user-select:text}
 #en_b{margin-top:10px;line-height:1.55}
 #warn{position:absolute;inset:0;z-index:7;background:rgba(58,10,16,.88);display:flex;align-items:center;justify-content:center;padding:20px}
 .warnbox{border:5px solid var(--cane);animation:alarm .9s ease-in-out infinite}
@@ -102,6 +106,11 @@ header h1{font-size:18px;margin:0;flex:1;color:var(--xmas);letter-spacing:.2px}
 <div id="app">
  <header><h1 id="ttl">Bài giảng</h1><span id="cnt" style="font-size:13px;color:var(--mute)"></span>
   <button class="pill" id="lvi">VI</button><button class="pill" id="len">EN</button></header>
+ <div id="loginView" class="box login"><h2 id="lg_t"></h2><div class="sub" id="lg_s"></div>
+  <label for="inName" id="lg_ln"></label><input id="inName" autocomplete="off">
+  <label for="inCode" id="lg_lc"></label><input id="inCode" autocomplete="off" autocapitalize="characters">
+  <div id="lg_msg"></div><button class="btn go" id="lg_btn" style="width:100%;margin-top:10px"></button></div>
+ <div id="mainView" hidden>
  <div id="test" hidden></div>
  <div id="screen">
   <div id="panes">
@@ -111,11 +120,10 @@ header h1{font-size:18px;margin:0;flex:1;color:var(--xmas);letter-spacing:.2px}
   <svg id="arrows" xmlns="http://www.w3.org/2000/svg"><defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#D82E30"/></marker></defs><g id="ag"></g></svg>
   <div id="start"><div class="box"><h2 id="st_t"></h2><ul id="st_l"></ul><button class="btn go" id="st_b"></button></div></div>
   <div id="end" hidden><div class="box" id="resbox"><div id="en_alert"></div><h2 id="en_t"></h2><div id="en_meta"></div>
-    <label id="en_lab" for="en_name"></label><input id="en_name" autocomplete="off"><div id="en_nerr" hidden></div>
+    <div id="en_who"></div>
     <div id="en_b"></div><div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn" id="en_r"></button><button class="btn" id="en_c"></button></div></div>
    <div id="warn" hidden><div class="box warnbox"><h2 id="wn_t"></h2><p id="wn_p"></p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn go" id="wn_ok"></button><button class="btn" id="wn_back"></button></div></div></div></div>
   </div>
- </div>
  <div id="dock">
   <div id="say"></div>
   <div id="act" hidden></div>
@@ -127,24 +135,26 @@ header h1{font-size:18px;margin:0;flex:1;color:var(--xmas);letter-spacing:.2px}
    <button class="btn" id="next"><div class="fill"></div><span></span></button>
   </div>
  </div>
+ </div>
 </div>
+<script src="video-config.js"></script>
 <script>
 (function(){
 'use strict';
 var $=function(s){return document.querySelector(s)};
 var P=new URLSearchParams(location.search);
-var FAST=+P.get('fast')||1, TEST=P.get('test')==='1', LID=P.get('id')||'pet-r3-q11';
+var FAST=1, LID=P.get('id')||'pet-r3-q11', CFG=window.VIDEO_CONFIG||{};
 var UI={
  vi:{question:'Câu hỏi',start:'Bắt đầu',back:'Quay lại',next:'Tiếp',pause:'Tạm dừng',play:'Tiếp tục',
   rules:['Chữ giảng chạy trên màn hình. Nút Tiếp sáng dần, bấm được khi đã chạy 3/4.','Đến chỗ có câu hỏi, em phải làm đúng mới đi tiếp.','Làm sai thì màn hình hiện lại chỗ cần xem, em làm lại.','Em tua lại được phần đã xem. Làm xong cả bài thì tua tự do.'],
   intro:'Cách học bài này',done:'Hoàn thành bài giảng',redo:'Xem lại từ đầu',close:'Đóng',wrongs:'Số lần làm sai',none:'Không sai lần nào',
-  guess:'Em đã đoán trước',final:'Đáp án cuối',same:'Đoán trước đúng',diff:'Đoán trước chưa đúng, nhưng em đã tự sửa bằng cách đọc bài',scene:'Cảnh',review:'Đang xem lại',typebad:'Chữ màu đỏ chưa đúng',typeph:'Gõ ở đây',load:'Không tải được bài giảng.',alert:'📸 Chụp màn hình kết quả này và gửi cho giáo viên',name:'Họ tên và lớp của em',nameerr:'Em hãy nhập họ tên và lớp trước khi chụp màn hình.',when:'Thời gian',wt:'Khoan đã! Em đã gửi kết quả cho giáo viên chưa?',wp:'Chụp lại màn hình kết quả và gửi cho giáo viên. Màn hình kết quả chỉ đóng khi em bấm xác nhận đã chụp và đã gửi.',wok:'Em đã chụp màn hình và gửi giáo viên',wback:'Quay lại màn hình kết quả'},
+  guess:'Em đã đoán trước',final:'Đáp án cuối',same:'Đoán trước đúng',diff:'Đoán trước chưa đúng, nhưng em đã tự sửa bằng cách đọc bài',scene:'Cảnh',review:'Đang xem lại',typebad:'Chữ màu đỏ chưa đúng',typeph:'Gõ ở đây',load:'Không tải được bài giảng.',alert:'📸 Chụp màn hình kết quả này và gửi cho giáo viên',who:'Học sinh',lgs:'Đăng nhập để bắt đầu',lgn:'Họ và tên',lgc:'Mã học sinh',lgb:'Vào học',lge1:'Hãy nhập họ và tên.',lge2:'Mã chưa đúng, hãy thử lại.',lge3:'Thiếu tệp video-config.js trong thư mục gốc.',tbar:'Chế độ giáo viên (không khoá tua, kết quả gắn [TEST])',tshow:'Hiện đáp án',tspeed:'Tốc độ chữ',when:'Thời gian',wt:'Khoan đã! Em đã gửi kết quả cho giáo viên chưa?',wp:'Chụp lại màn hình kết quả và gửi cho giáo viên. Màn hình kết quả chỉ đóng khi em bấm xác nhận đã chụp và đã gửi.',wok:'Em đã chụp màn hình và gửi giáo viên',wback:'Quay lại màn hình kết quả'},
  en:{question:'Question',start:'Start',back:'Back',next:'Next',pause:'Pause',play:'Resume',
   rules:['Lesson text plays on screen. The Next button fills up and works after three quarters.','At a question you must answer correctly to continue.','If you are wrong, the screen shows what to look at again, then you try again.','You can go back to anything you have seen. When you finish, you can move freely.'],
   intro:'How this lesson works',done:'Lesson complete',redo:'Watch again',close:'Close',wrongs:'Wrong tries',none:'No wrong tries',
-  guess:'Your first guess',final:'Final answer',same:'Your guess was right',diff:'Your guess was off, but you fixed it by reading the text',scene:'Scene',review:'Reviewing',typebad:'The red letters are not right',typeph:'Type here',load:'Could not load the lesson.',alert:'📸 Take a screenshot of this result and send it to your teacher',name:'Your name and class',nameerr:'Please type your name and class before taking the screenshot.',when:'Time',wt:'Wait! Have you sent your result to your teacher?',wp:'Take a screenshot of the result screen and send it to your teacher. The result screen only closes when you confirm you have taken it and sent it.',wok:'I have taken the screenshot and sent it to my teacher',wback:'Back to the result screen'}
+  guess:'Your first guess',final:'Final answer',same:'Your guess was right',diff:'Your guess was off, but you fixed it by reading the text',scene:'Scene',review:'Reviewing',typebad:'The red letters are not right',typeph:'Type here',load:'Could not load the lesson.',alert:'📸 Take a screenshot of this result and send it to your teacher',who:'Student',lgs:'Log in to start',lgn:'Full name',lgc:'Student code',lgb:'Start',lge1:'Please type your full name.',lge2:'Wrong code, please try again.',lge3:'video-config.js is missing from the root folder.',tbar:'Teacher mode (no locks, results tagged [TEST])',tshow:'Show answer',tspeed:'Text speed',when:'Time',wt:'Wait! Have you sent your result to your teacher?',wp:'Take a screenshot of the result screen and send it to your teacher. The result screen only closes when you confirm you have taken it and sent it.',wok:'I have taken the screenshot and sent it to my teacher',wback:'Back to the result screen'}
 };
-var S={lang:'vi',lesson:null,i:0,max:0,done:false,phase:'say',elapsed:0,est:3,paused:false,solved:{},wrong:{},guess:null,
+var S={teacher:false,user:'',lang:'vi',lesson:null,i:0,max:0,done:false,phase:'say',elapsed:0,est:3,paused:false,solved:{},wrong:{},guess:null,
   extra:[],okChunks:[],tp:0,tbad:false,timer:null,last:0,auto:0,log:[],q:null};
 try{var sv=localStorage.getItem('lang');if(sv==='en'||sv==='vi')S.lang=sv}catch(e){}
 function ui(k){return UI[S.lang][k]}
@@ -470,7 +480,7 @@ function renderBar(){
     else if(k<S.max||S.done)d.classList.add('done');
     else d.classList.add('locked');
     d.title=ui('scene')+' '+(k+1);
-    d.onclick=function(){if(k<=S.max||S.done){go(k)}};
+    d.onclick=function(){if(k<=S.max||S.done||S.teacher){if(S.teacher)S.max=Math.max(S.max,k);go(k)}};
     b.appendChild(d);
   });
 }
@@ -500,7 +510,8 @@ function fillStatic(){
   var ul=$('#st_l');ul.innerHTML='';UI[S.lang].rules.forEach(function(r){ul.appendChild(el('li','',r))});
   $('#st_b').textContent=ui('start');
   $('#en_t').textContent=ui('done');$('#en_r').textContent=ui('redo');$('#en_c').textContent=ui('close');
-  $('#en_alert').textContent=ui('alert');$('#en_lab').textContent=ui('name');$('#en_nerr').textContent=ui('nameerr');
+  $('#en_alert').textContent=ui('alert');
+  $('#lg_t').textContent=$('#ttl').textContent||'';$('#lg_s').textContent=ui('lgs');$('#lg_ln').textContent=ui('lgn');$('#lg_lc').textContent=ui('lgc');$('#lg_btn').textContent=ui('lgb');
   $('#wn_t').textContent=ui('wt');$('#wn_p').textContent=ui('wp');$('#wn_ok').textContent=ui('wok');$('#wn_back').textContent=ui('wback');
   $('#back').title=ui('back');
 }
@@ -514,20 +525,17 @@ function finish(){
   if(rows.length){var u=el('div','');u.style.fontSize='14px';u.style.color='#555';u.textContent=rows.join(' · ');b.appendChild(u)}
   var fin=S.lesson.scenes.filter(function(s){return s.interact&&s.interact.mode==='final'})[0];
   if(fin&&S.guess){b.appendChild(el('p','',ui('guess')+': '+S.guess+' → '+ui('final')+': '+fin.interact.correct+'. '+(S.guess===fin.interact.correct?ui('same'):ui('diff'))))}
-  $('#warn').hidden=true;$('#en_name').classList.remove('err');$('#en_nerr').hidden=true;
+  $('#en_who').textContent=ui('who')+': '+S.user;$('#warn').hidden=true;
   $('#end').hidden=false;
-  window.__LESSON_LOG={guess:S.guess,wrong:S.wrong,log:S.log};
+  window.__LESSON_LOG={user:S.user,guess:S.guess,wrong:S.wrong,log:S.log};
 }
 var pendingExit=null;
 function tryExit(kind){
-  var nm=$('#en_name');
-  if(!nm.value.trim()){nm.classList.add('err');$('#en_nerr').hidden=false;nm.focus();return}
-  nm.classList.remove('err');$('#en_nerr').hidden=true;
+  if(S.teacher){pendingExit=kind;$('#wn_ok').click();return}
   pendingExit=kind;$('#warn').hidden=false;
 }
 $('#en_r').onclick=function(){tryExit('redo')};
 $('#en_c').onclick=function(){tryExit('close')};
-$('#en_name').oninput=function(){if(this.value.trim()){this.classList.remove('err');$('#en_nerr').hidden=true}};
 $('#wn_back').onclick=function(){$('#warn').hidden=true;pendingExit=null};
 $('#wn_ok').onclick=function(){
   $('#warn').hidden=true;$('#end').hidden=true;
@@ -542,11 +550,13 @@ $('#passage').addEventListener('scroll',drawArrows);
 function buildTest(){
   var t=$('#test');t.hidden=false;t.innerHTML='';
   var sel=el('select');S.lesson.scenes.forEach(function(s,k){var o=el('option','',(k+1)+'');o.value=k;sel.appendChild(o)});
-  sel.onchange=function(){S.max=Math.max(S.max,+sel.value);S.i=+sel.value;if(S.i===S.max){}startScene()};
-  var b=el('button','pill','Hiện đáp án');
-  b.onclick=function(){solveNow()};
-  t.appendChild(el('span','','Giáo viên:'));t.appendChild(sel);t.appendChild(b);
-  t.appendChild(el('span','','(?test=1&fast=5 chạy nhanh)'));
+  sel.onchange=function(){S.max=Math.max(S.max,+sel.value);S.i=+sel.value;if($('#start').hidden===false){$('#start').hidden=true}startScene()};
+  var b=el('button','pill',ui('tshow'));b.onclick=function(){solveNow()};
+  var sp=el('select');sp.id='tb_speed';[1,2,5,20,40].forEach(function(v){var o=el('option','','x'+v);o.value=v;sp.appendChild(o)});
+  sp.onchange=function(){FAST=+sp.value};
+  t.appendChild(el('b','',ui('tbar')+': '));t.appendChild(sel);t.appendChild(b);
+  t.appendChild(el('span','',ui('tspeed')+':'));t.appendChild(sp);
+  window.__solve=solveNow;
 }
 function solveNow(){
   if(S.phase==='say'){endSay()}
@@ -556,7 +566,24 @@ function solveNow(){
   else if(it.type==='options'){var o=document.querySelector('.opt[data-k="'+(it.mode==='guess'?'C':it.correct)+'"]');if(o)o.click()}
   else if(it.type==='type'){var inp=$('#tin');var parts=it.parts.map(tr);(function f(){if(S.phase!=='act'||!inp)return;inp.value=parts[S.tp];inp.dispatchEvent(new Event('input'));setTimeout(f,20)})()}
 }
-window.__solve=solveNow;window.__S=S;
+window.__S=S;
+
+/* ---------- đăng nhập ---------- */
+function login(){
+  var name=$('#inName').value.trim(),code=$('#inCode').value.trim(),m=$('#lg_msg');
+  if(!CFG.STUDENT_CODE){m.textContent=ui('lge3');return}
+  if(!name){m.textContent=ui('lge1');return}
+  if(name===CFG.TEACHER_NAME&&code===CFG.TEACHER_CODE){S.teacher=true;S.user='[TEST] '+name}
+  else if(code===CFG.STUDENT_CODE){S.user=name}
+  else{m.textContent=ui('lge2');return}
+  $('#loginView').hidden=true;$('#mainView').hidden=false;
+  if(S.teacher){buildTest()}
+  else{document.body.classList.add('nosel');['copy','cut','contextmenu'].forEach(function(ev){document.addEventListener(ev,function(e){e.preventDefault()})})}
+  paint();drawArrows();
+}
+$('#lg_btn').onclick=login;
+$('#inCode').addEventListener('keydown',function(e){if(e.key==='Enter')login()});
+$('#inName').addEventListener('keydown',function(e){if(e.key==='Enter')$('#inCode').focus()});
 
 /* ---------- load ---------- */
 fetch('exercises/'+encodeURIComponent(LID)+'.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(L){
@@ -566,8 +593,8 @@ fetch('exercises/'+encodeURIComponent(LID)+'.json').then(function(r){if(!r.ok)th
   S.i=0;paint();renderBar();renderSay();
   $('#cnt').textContent=ui('scene')+' 1/'+L.scenes.length;
   $('#act').hidden=true;setNext('',0,ui('next'));
-  if(TEST)buildTest();
-}).catch(function(){$('#ttl').textContent=ui('load')});
+  $('#lg_t').textContent=tr(L.title);
+}).catch(function(){$('#ttl').textContent=ui('load');$('#lg_btn').disabled=true;$('#lg_msg').textContent=ui('load')});
 })();
 </script>
 </body>
