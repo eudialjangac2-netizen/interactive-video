@@ -107,6 +107,10 @@ body.nosel input{-webkit-user-select:text;user-select:text}
 .qtbox .dots i{width:14px;height:14px;border-radius:50%;background:var(--line);display:block}
 .qtbox .dots i.dn{background:var(--ribbon)}.qtbox .dots i.cu{background:var(--cane);box-shadow:0 0 0 4px var(--candybg)}
 .qtbox .stem{font-size:17px;font-weight:700;color:var(--ink);margin:0 0 16px;line-height:1.45}
+#resbox{max-height:100%;overflow-y:auto;box-sizing:border-box;max-width:600px;width:100%}
+#en_sum{margin-top:14px;background:var(--candybg);border:2px solid var(--candy);border-radius:12px;padding:12px 16px;text-align:left}
+#en_sum h3{margin:0 0 8px;font-size:16px;color:var(--xmas)}
+#en_sum ol{margin:0;padding-left:22px;font-size:15px;line-height:1.5}#en_sum li{margin-bottom:5px}
 @keyframes alarm{0%,100%{box-shadow:0 0 0 0 rgba(216,46,48,.75)}50%{box-shadow:0 0 0 16px rgba(216,46,48,0)}}
 @media (max-width:760px){#panes{grid-template-columns:1fr;height:auto}.card{max-height:300px}#say{font-size:17px}}
 </style>
@@ -131,7 +135,7 @@ body.nosel input{-webkit-user-select:text;user-select:text}
   <div id="qtrans" hidden><div class="qtbox" id="qtbox"></div></div>
   <div id="end" hidden><div class="box" id="resbox"><div id="en_alert"></div><h2 id="en_t"></h2><div id="en_meta"></div>
     <div id="en_who"></div>
-    <div id="en_b"></div><div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn" id="en_r"></button><button class="btn" id="en_c"></button></div></div>
+    <div id="en_b"></div><div id="en_sum" hidden></div><div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn go" id="en_a"></button><button class="btn" id="en_r"></button><button class="btn" id="en_c"></button></div></div>
    <div id="warn" hidden><div class="box warnbox"><h2 id="wn_t"></h2><p id="wn_p"></p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn go" id="wn_ok"></button><button class="btn" id="wn_back"></button></div></div></div></div>
   </div>
  <div id="dock">
@@ -157,11 +161,11 @@ var FAST=1, LID=P.get('id')||'pet-r3-q11', CFG=window.VIDEO_CONFIG||{};
 var UI={
  vi:{question:'Câu hỏi',start:'Bắt đầu',back:'Quay lại',next:'Tiếp',pause:'Tạm dừng',play:'Tiếp tục',
   rules:['Chữ giảng chạy trên màn hình. Nút Tiếp sáng dần, bấm được khi đã chạy 3/4.','Đến chỗ có câu hỏi, em phải làm đúng mới đi tiếp.','Làm sai thì màn hình hiện lại chỗ cần xem, em làm lại.','Em tua lại được phần đã xem. Làm xong cả bài thì tua tự do.'],
-  intro:'Cách học bài này',qdone:'Xong câu',qgo:'Làm câu',qof:'Câu',qwr:'số lần sai',qsay:'Em chuẩn bị sang câu mới. Bấm nút trên màn hình để bắt đầu.',done:'Hoàn thành bài giảng',redo:'Xem lại từ đầu',close:'Đóng',wrongs:'Số lần làm sai',none:'Không sai lần nào',
+  intro:'Cách học bài này',again:'Làm lại bài',sumt:'Cần ghi nhớ khi làm dạng bài này',qdone:'Xong câu',qgo:'Làm câu',qof:'Câu',qwr:'số lần sai',qsay:'Em chuẩn bị sang câu mới. Bấm nút trên màn hình để bắt đầu.',done:'Hoàn thành bài giảng',redo:'Xem lại từ đầu',close:'Đóng',wrongs:'Số lần làm sai',none:'Không sai lần nào',
   guess:'Em đã đoán trước',final:'Đáp án cuối',same:'Đoán trước đúng',diff:'Đoán trước chưa đúng, nhưng em đã tự sửa bằng cách đọc bài',scene:'Cảnh',review:'Đang xem lại',typebad:'Chữ màu đỏ chưa đúng',typeph:'Gõ ở đây',load:'Không tải được bài giảng.',alert:'📸 Chụp màn hình kết quả này và gửi cho giáo viên',who:'Học sinh',lgs:'Đăng nhập để bắt đầu',lgn:'Họ và tên',lgc:'Mã học sinh',lgb:'Vào học',lge1:'Hãy nhập họ và tên.',lge2:'Mã chưa đúng, hãy thử lại.',lge3:'Thiếu tệp video-config.js trong thư mục gốc.',tbar:'Chế độ giáo viên (không khoá tua, kết quả gắn [TEST])',tshow:'Hiện đáp án',tspeed:'Tốc độ chữ',when:'Thời gian',wt:'Khoan đã! Em đã gửi kết quả cho giáo viên chưa?',wp:'Chụp lại màn hình kết quả và gửi cho giáo viên. Màn hình kết quả chỉ đóng khi em bấm xác nhận đã chụp và đã gửi.',wok:'Em đã chụp màn hình và gửi giáo viên',wback:'Quay lại màn hình kết quả'},
  en:{question:'Question',start:'Start',back:'Back',next:'Next',pause:'Pause',play:'Resume',
   rules:['Lesson text plays on screen. The Next button fills up and works after three quarters.','At a question you must answer correctly to continue.','If you are wrong, the screen shows what to look at again, then you try again.','You can go back to anything you have seen. When you finish, you can move freely.'],
-  intro:'How this lesson works',qdone:'Finished question',qgo:'Start question',qof:'Question',qwr:'wrong tries',qsay:'Get ready for the next question. Press the button on the screen to start.',done:'Lesson complete',redo:'Watch again',close:'Close',wrongs:'Wrong tries',none:'No wrong tries',
+  intro:'How this lesson works',again:'Do the lesson again',sumt:'Remember for this task type',qdone:'Finished question',qgo:'Start question',qof:'Question',qwr:'wrong tries',qsay:'Get ready for the next question. Press the button on the screen to start.',done:'Lesson complete',redo:'Watch again',close:'Close',wrongs:'Wrong tries',none:'No wrong tries',
   guess:'Your first guess',final:'Final answer',same:'Your guess was right',diff:'Your guess was off, but you fixed it by reading the text',scene:'Scene',review:'Reviewing',typebad:'The red letters are not right',typeph:'Type here',load:'Could not load the lesson.',alert:'📸 Take a screenshot of this result and send it to your teacher',who:'Student',lgs:'Log in to start',lgn:'Full name',lgc:'Student code',lgb:'Start',lge1:'Please type your full name.',lge2:'Wrong code, please try again.',lge3:'video-config.js is missing from the root folder.',tbar:'Teacher mode (no locks, results tagged [TEST])',tshow:'Show answer',tspeed:'Text speed',when:'Time',wt:'Wait! Have you sent your result to your teacher?',wp:'Take a screenshot of the result screen and send it to your teacher. The result screen only closes when you confirm you have taken it and sent it.',wok:'I have taken the screenshot and sent it to my teacher',wback:'Back to the result screen'}
 };
 var S={teacher:false,user:'',lang:'vi',lesson:null,i:0,max:0,done:false,phase:'say',elapsed:0,est:3,paused:false,solved:{},wrong:{},guess:null,
@@ -537,6 +541,7 @@ function setLang(l){
   if(S.lesson){$('#ttl').textContent=tr(S.lesson.title);fillStatic();if($('#start').hidden===false){}
     var keepP=S.phase;var fe=$('#feed').textContent;
     paint();renderSay();
+    if(!$('#end').hidden)renderSum();
     if(S.phase==='trans'){renderTrans();$('#say').textContent=ui('qsay')}
     if(S.phase==='act'||S.phase==='ok'||S.phase==='review'){showAct(S.phase!=='act',false)}
     $('#next').querySelector('span').textContent=ui('next');
@@ -548,11 +553,18 @@ function fillStatic(){
   $('#st_t').textContent=ui('intro');
   var ul=$('#st_l');ul.innerHTML='';UI[S.lang].rules.forEach(function(r){ul.appendChild(el('li','',r))});
   $('#st_b').textContent=ui('start');
-  $('#en_t').textContent=ui('done');$('#en_r').textContent=ui('redo');$('#en_c').textContent=ui('close');
+  $('#en_t').textContent=ui('done');$('#en_r').textContent=ui('redo');$('#en_a').textContent=ui('again');$('#en_c').textContent=ui('close');
   $('#en_alert').textContent=ui('alert');
   $('#lg_t').textContent=$('#ttl').textContent||'';$('#lg_s').textContent=ui('lgs');$('#lg_ln').textContent=ui('lgn');$('#lg_lc').textContent=ui('lgc');$('#lg_btn').textContent=ui('lgb');
   $('#wn_t').textContent=ui('wt');$('#wn_p').textContent=ui('wp');$('#wn_ok').textContent=ui('wok');$('#wn_back').textContent=ui('wback');
   $('#back').title=ui('back');
+}
+function renderSum(){
+  var sm=S.lesson.summary,se=$('#en_sum');se.innerHTML='';
+  if(sm&&sm.items&&sm.items.length){
+    se.appendChild(el('h3','',tr(sm.title)||ui('sumt')));
+    var ol=el('ol','');sm.items.forEach(function(x){ol.appendChild(el('li','',tr(x)))});se.appendChild(ol);se.hidden=false;
+  } else se.hidden=true;
 }
 function finish(){
   clearInterval(S.timer);S.done=true;S.max=S.lesson.scenes.length-1;
@@ -566,9 +578,16 @@ function finish(){
   if(rows.length){var u=el('div','');u.style.fontSize='14px';u.style.color='#555';u.textContent=rows.join(' · ');b.appendChild(u)}
   var fin=S.lesson.scenes.filter(function(s){return s.interact&&s.interact.mode==='final'&&qnOf(s)===(S.guessQ||qnOf(s))})[0];
   if(fin&&S.guess){b.appendChild(el('p','',ui('guess')+': '+S.guess+' → '+ui('final')+': '+fin.interact.correct+'. '+(S.guess===fin.interact.correct?ui('same'):ui('diff'))))}
+  renderSum();
   $('#en_who').textContent=ui('who')+': '+S.user;$('#warn').hidden=true;
   $('#end').hidden=false;
   window.__LESSON_LOG={user:S.user,guess:S.guess,wrong:S.wrong,log:S.log};
+}
+function resetLesson(){
+  clearInterval(S.timer);clearTimeout(S.auto);
+  S.i=0;S.max=0;S.done=false;S.solved={};S.wrong={};S.guess=null;S.guessQ=null;S.log=[];S.extra=[];S.okChunks=[];S.tp=0;
+  window.__LESSON_LOG=null;
+  startScene();
 }
 var pendingExit=null;
 function tryExit(kind){
@@ -576,12 +595,14 @@ function tryExit(kind){
   pendingExit=kind;$('#warn').hidden=false;
 }
 $('#en_r').onclick=function(){tryExit('redo')};
+$('#en_a').onclick=function(){tryExit('again')};
 $('#en_c').onclick=function(){tryExit('close')};
 $('#wn_back').onclick=function(){$('#warn').hidden=true;pendingExit=null};
 $('#wn_ok').onclick=function(){
   $('#warn').hidden=true;$('#end').hidden=true;
   var k=pendingExit;pendingExit=null;
-  if(k==='redo')go(0);else renderBar();
+  if(k==='again'){resetLesson()}
+  else if(k==='redo')go(0);else renderBar();
 };
 $('#st_b').onclick=function(){$('#start').hidden=true;startScene()};
 window.addEventListener('resize',drawArrows);
