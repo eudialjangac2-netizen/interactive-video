@@ -1,0 +1,1049 @@
+{
+ "id": "pet-r3-q11",
+ "title": {
+  "vi": "Georgina và chiếc điện thoại di động: câu 11",
+  "en": "Georgina and the mobile phone: question 11"
+ },
+ "passage": {
+  "title": "Georgina Johnson writes about the mobile phone",
+  "paras": [
+   "Looking back to when I was younger in the 1980s, I can remember dreaming of two inventions I thought would change my world but were probably not likely to happen in my lifetime. One was a tiny video camera that I could carry around in my pocket and film moments whenever I had the opportunity. The other was something I could use to see and speak to people miles away. I often saw them in science fiction films, and they didn't even need to be plugged in!",
+   "I find it incredible that during my adult life these two dreams have become a reality. And not even two separate inventions. Just one phone, small enough to keep in my pocket so that I hardly know it's there. I can video call or chat to friends and relatives, catch up with the latest news, watch videos of my favourite bands, check the weather forecast or send messages. Thanks to satnav I never have to worry if I get lost when I make a journey somewhere I have never been before. I can shop as much as I want and even take a course in any subject I want ... the list goes on.",
+   "Along with the internet, the mobile phone must be the biggest change in technology ever. So why do many of us feel slightly worried about how much time we spend on the phone in our lives? It's strange that the opportunities it has offered us for communication seem to have limited the time we actually spend talking to each other. We are all used to seeing friends and families who are always looking at their screens and taking very little notice of those around them.",
+   "The mobile phone is here to stay and we have to find a way of dealing with the problems it might create. I believe these are challenges we have to solve individually rather than expecting something or someone else to come to our rescue. It's up to us to be careful about the time we spend online and remember that it's good to talk with those sitting nearby. We can still feel amazed to have such a powerful piece of technology available when we need it."
+  ]
+ },
+ "questions": [
+  {
+   "n": 11,
+   "stem": "What does Georgina say about the 1980s?",
+   "options": [
+    {
+     "k": "A",
+     "t": "She didn't have a TV."
+    },
+    {
+     "k": "B",
+     "t": "Some inventions seemed a long way in the future."
+    },
+    {
+     "k": "C",
+     "t": "People were always watching science fiction films."
+    },
+    {
+     "k": "D",
+     "t": "She had friends who lived a long way away."
+    }
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 12,
+   "stem": "Georgina says that a mobile phone",
+   "options": [
+    {
+     "k": "A",
+     "t": "is easy to carry."
+    },
+    {
+     "k": "B",
+     "t": "can be hard to know how to use."
+    },
+    {
+     "k": "C",
+     "t": "is easy to lose."
+    },
+    {
+     "k": "D",
+     "t": "is helping her with her studies."
+    }
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 13,
+   "stem": "What changes does Georgina say the mobile phone has created?",
+   "options": [
+    {
+     "k": "A",
+     "t": "We now depend on the internet."
+    },
+    {
+     "k": "B",
+     "t": "It stops us seeing friends and relatives as often."
+    },
+    {
+     "k": "C",
+     "t": "We communicate with people in a different way."
+    },
+    {
+     "k": "D",
+     "t": "We spend more time communicating with people."
+    }
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 14,
+   "stem": "Georgina thinks that people who use a mobile phone",
+   "options": [
+    {
+     "k": "A",
+     "t": "don't realise how powerful it can be."
+    },
+    {
+     "k": "B",
+     "t": "should speak to others for help."
+    },
+    {
+     "k": "C",
+     "t": "are beginning to wish it hadn't been invented."
+    },
+    {
+     "k": "D",
+     "t": "are responsible for using it sensibly."
+    }
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 15,
+   "stem": "What would be a good introduction to this article?",
+   "options": [
+    {
+     "k": "A",
+     "t": "Georgina Johnson explains how her dreams have come true now the mobile phone has made her life so much easier."
+    },
+    {
+     "k": "B",
+     "t": "Are you spending too long on your mobile phone? Georgina Johnson warns of some of the dangers."
+    },
+    {
+     "k": "C",
+     "t": "One of the greatest inventions of all time or something we should be a little concerned about? Georgina Johnson gives her views on the mobile phone."
+    },
+    {
+     "k": "D",
+     "t": "Do you dream about what the future may be like and what technological inventions will occur? They are unlikely to come true says Georgina Johnson."
+    }
+   ],
+   "correct": "C"
+  }
+ ],
+ "focusQ": 11,
+ "scenes": [
+  {
+   "id": 1,
+   "focus": "q",
+   "say": {
+    "vi": "Đọc câu hỏi: Georgina nói gì về những năm 1980? Hai từ khoá cho biết ai nói và nói về thời nào.",
+    "en": "Read the question: what does Georgina say about the 1980s? Two keywords tell us who is speaking and which time it is about."
+   },
+   "interact": {
+    "type": "pick",
+    "scope": "q",
+    "chunks": [
+     "What does",
+     "Georgina",
+     "say about",
+     "the 1980s"
+    ],
+    "correct": [
+     "Georgina",
+     "the 1980s"
+    ],
+    "prompt": {
+     "vi": "Bấm hai từ khoá.",
+     "en": "Click the two keywords."
+    },
+    "hint": {
+     "vi": "Hỏi: ai nói, và nói về thời nào?",
+     "en": "Ask: who is speaking, and about which time?"
+    }
+   }
+  },
+  {
+   "id": 2,
+   "focus": "q",
+   "say": {
+    "vi": "Đáp án B: \"a long way in the future\".",
+    "en": "Option B: \"a long way in the future\"."
+   },
+   "fx": [
+    {
+     "k": "hl",
+     "in": "o:B",
+     "t": "a long way in the future"
+    }
+   ],
+   "interact": {
+    "type": "choice",
+    "prompt": {
+     "vi": "\"a long way in the future\" là xa về cái gì?",
+     "en": "\"a long way in the future\" is far in what way?"
+    },
+    "options": [
+     {
+      "vi": "thời gian",
+      "en": "time"
+     },
+     {
+      "vi": "nơi chốn",
+      "en": "place"
+     }
+    ],
+    "correct": 0,
+    "hint": {
+     "vi": "in the future = trong tương lai.",
+     "en": "in the future = at a later time."
+    },
+    "wrongFx": [
+     {
+      "k": "ul",
+      "in": "o:B",
+      "t": "in the future"
+     }
+    ],
+    "ok": {
+     "vi": "Đúng: B nói về xa trong thời gian.",
+     "en": "Correct: B is about being far away in time."
+    }
+   }
+  },
+  {
+   "id": 3,
+   "focus": "q",
+   "say": {
+    "vi": "Đáp án D: \"a long way away\". So với B thì xa về cái gì?",
+    "en": "Option D: \"a long way away\". Compared with B, far in what way?"
+   },
+   "fx": [
+    {
+     "k": "hl",
+     "in": "o:B",
+     "t": "a long way"
+    },
+    {
+     "k": "hl",
+     "in": "o:D",
+     "t": "a long way away"
+    },
+    {
+     "k": "arrow",
+     "from": {
+      "in": "o:B",
+      "t": "a long way"
+     },
+     "to": {
+      "in": "o:D",
+      "t": "a long way away"
+     }
+    }
+   ],
+   "interact": {
+    "type": "choice",
+    "prompt": {
+     "vi": "\"a long way away\" là xa về cái gì?",
+     "en": "\"a long way away\" is far in what way?"
+    },
+    "options": [
+     {
+      "vi": "thời gian",
+      "en": "time"
+     },
+     {
+      "vi": "nơi chốn",
+      "en": "place"
+     }
+    ],
+    "correct": 1,
+    "hint": {
+     "vi": "away = ở xa, nói về nơi chốn.",
+     "en": "away = at a distance, about place."
+    },
+    "wrongFx": [
+     {
+      "k": "ul",
+      "in": "o:B",
+      "t": "in the future"
+     },
+     {
+      "k": "ul",
+      "in": "o:D",
+      "t": "away"
+     }
+    ],
+    "ok": {
+     "vi": "Đúng: D nói về xa về nơi chốn, khác với B.",
+     "en": "Correct: D is about distance in place, not like B."
+    }
+   }
+  },
+  {
+   "id": 4,
+   "focus": "q",
+   "say": {
+    "vi": "Đáp án C có \"always\", một trạng từ mang ý tuyệt đối.",
+    "en": "Option C has \"always\", an adverb with an absolute meaning."
+   },
+   "fx": [
+    {
+     "k": "dim",
+     "what": [
+      "o:B",
+      "o:D"
+     ]
+    }
+   ],
+   "interact": {
+    "type": "pick",
+    "scope": "o:C",
+    "chunks": [
+     "People were",
+     "always",
+     "watching science fiction films"
+    ],
+    "correct": [
+     "always"
+    ],
+    "prompt": {
+     "vi": "Bấm trạng từ mang ý tuyệt đối.",
+     "en": "Click the adverb with an absolute meaning."
+    },
+    "hint": {
+     "vi": "Tìm từ nghĩa là \"luôn luôn\".",
+     "en": "Find the word that means \"all the time\"."
+    }
+   }
+  },
+  {
+   "id": 5,
+   "focus": "q",
+   "say": {
+    "vi": "Ghi nhớ quy luật này.",
+    "en": "Remember this rule."
+   },
+   "fx": [
+    {
+     "k": "hl",
+     "in": "o:C",
+     "t": "always"
+    }
+   ],
+   "interact": {
+    "type": "type",
+    "prompt": {
+     "vi": "Gõ lại quy luật theo màn hình.",
+     "en": "Type the rule as shown on the screen."
+    },
+    "prefix": {
+     "vi": "Đáp án có",
+     "en": "Answers with"
+    },
+    "parts": [
+     {
+      "vi": "always, never, only, solely",
+      "en": "always, never, only, solely"
+     },
+     {
+      "vi": "thường sai",
+      "en": "are usually wrong"
+     }
+    ],
+    "suffix": "",
+    "hint": {
+     "vi": "Gõ đúng từng chữ theo mẫu mờ.",
+     "en": "Type each word exactly as the faded text shows."
+    },
+    "ok": {
+     "vi": "Quy luật: đáp án có always, never, only, solely thường sai.",
+     "en": "Rule: answers with always, never, only, solely are usually wrong."
+    }
+   }
+  },
+  {
+   "id": 6,
+   "focus": "q",
+   "say": {
+    "vi": "Đáp án A không có diễn đạt cần lưu ý, mình giữ lại để đối chiếu sau. Trước khi đọc bài, em đoán đáp án nào hợp lý nhất?",
+    "en": "Option A has no expression to note, so we keep it for checking later. Before reading the text, which answer do you guess is the most likely?"
+   },
+   "fx": [
+    {
+     "k": "dim",
+     "what": [
+      "o:A"
+     ]
+    }
+   ],
+   "interact": {
+    "type": "options",
+    "mode": "guess",
+    "prompt": {
+     "vi": "Bấm một đáp án để đoán trước. Không chấm điểm.",
+     "en": "Click an answer to guess. This is not graded."
+    },
+    "ok": {
+     "vi": "Đã ghi lại. Giờ đọc bài để kiểm tra.",
+     "en": "Saved. Now read the text to check."
+    }
+   }
+  },
+  {
+   "id": 7,
+   "focus": "p",
+   "say": {
+    "vi": "Đọc bài. Tác giả nhớ lại những năm 1980.",
+    "en": "Read the text. The writer looks back to the 1980s."
+   },
+   "interact": {
+    "type": "pick",
+    "scope": "p",
+    "chunks": [
+     "I was younger",
+     "the 1980s",
+     "I can remember dreaming"
+    ],
+    "correct": [
+     "the 1980s"
+    ],
+    "prompt": {
+     "vi": "Bấm cụm chỉ thời gian ở câu đầu.",
+     "en": "Click the time phrase in the first sentence."
+    },
+    "hint": {
+     "vi": "Tìm cụm chỉ năm tháng.",
+     "en": "Find the phrase that names a period of years."
+    }
+   }
+  },
+  {
+   "id": 8,
+   "focus": "p",
+   "say": {
+    "vi": "Học quy luật: be likely to + V0 nghĩa là có khả năng xảy ra.",
+    "en": "Learn the rule: be likely to + V0 means it will probably happen."
+   },
+   "fx": [
+    {
+     "k": "note",
+     "in": "p",
+     "t": "likely to",
+     "say": {
+      "vi": "be likely to + V0: có khả năng",
+      "en": "be likely to + V0: will probably"
+     }
+    }
+   ],
+   "interact": {
+    "type": "type",
+    "prompt": {
+     "vi": "Gõ lại quy luật theo màn hình.",
+     "en": "Type the rule as shown on the screen."
+    },
+    "prefix": "",
+    "parts": [
+     {
+      "vi": "be likely to",
+      "en": "be likely to"
+     },
+     {
+      "vi": "+ V0",
+      "en": "+ V0"
+     },
+     {
+      "vi": "= có khả năng",
+      "en": "= will probably"
+     }
+    ],
+    "suffix": " ...",
+    "hint": {
+     "vi": "Gõ đúng từng chữ theo mẫu mờ.",
+     "en": "Type each word exactly as the faded text shows."
+    },
+    "ok": {
+     "vi": "be likely to + V0 = có khả năng.",
+     "en": "be likely to + V0 = will probably."
+    }
+   }
+  },
+  {
+   "id": 9,
+   "focus": "p",
+   "say": {
+    "vi": "Vậy \"not likely to happen\" nghĩa là gì?",
+    "en": "So what does \"not likely to happen\" mean?"
+   },
+   "fx": [
+    {
+     "k": "hl",
+     "in": "p",
+     "t": "probably not likely to happen in my lifetime"
+    }
+   ],
+   "interact": {
+    "type": "choice",
+    "prompt": {
+     "vi": "\"not likely to happen\" nghĩa là:",
+     "en": "\"not likely to happen\" means:"
+    },
+    "options": [
+     {
+      "vi": "rất có thể xảy ra",
+      "en": "very likely to happen"
+     },
+     {
+      "vi": "ít có khả năng xảy ra",
+      "en": "unlikely to happen"
+     }
+    ],
+    "correct": 1,
+    "hint": {
+     "vi": "Quy luật: likely = có khả năng, vậy not likely = ?",
+     "en": "Rule: likely = probable, so not likely = ?"
+    },
+    "wrongFx": [
+     {
+      "k": "ul",
+      "in": "p",
+      "t": "not likely to"
+     }
+    ],
+    "ok": {
+     "vi": "Đúng: not likely to = ít có khả năng.",
+     "en": "Correct: not likely to = unlikely."
+    }
+   }
+  },
+  {
+   "id": 10,
+   "focus": "p",
+   "say": {
+    "vi": "Tác giả mơ về hai phát minh.",
+    "en": "The writer dreamed of two inventions."
+   },
+   "interact": {
+    "type": "pick",
+    "scope": "p",
+    "chunks": [
+     "dreaming of",
+     "two inventions",
+     "I thought would change my world"
+    ],
+    "correct": [
+     "two inventions"
+    ],
+    "prompt": {
+     "vi": "Bấm cụm cho biết số lượng phát minh.",
+     "en": "Click the phrase that tells us how many inventions."
+    },
+    "hint": {
+     "vi": "Tìm cụm có số lượng.",
+     "en": "Find the phrase with a number."
+    }
+   }
+  },
+  {
+   "id": 11,
+   "focus": "p",
+   "say": {
+    "vi": "Các câu sau gọi hai phát minh là \"One\" và \"The other\". \"One\" là gì?",
+    "en": "The next sentences call the two inventions \"One\" and \"The other\". What is \"One\"?"
+   },
+   "fx": [
+    {
+     "k": "hl",
+     "in": "p",
+     "t": "One was"
+    }
+   ],
+   "interact": {
+    "type": "pick",
+    "scope": "p",
+    "chunks": [
+     "One was",
+     "a tiny video camera that I could carry around in my pocket and film moments whenever I had the opportunity",
+     "something I could use to see and speak to people miles away"
+    ],
+    "correct": [
+     "a tiny video camera that I could carry around in my pocket and film moments whenever I had the opportunity"
+    ],
+    "prompt": {
+     "vi": "Bấm cụm miêu tả \"One\".",
+     "en": "Click the phrase that describes \"One\"."
+    },
+    "hint": {
+     "vi": "Cụm miêu tả đứng ngay sau \"was\".",
+     "en": "The description comes right after \"was\"."
+    }
+   }
+  },
+  {
+   "id": 12,
+   "focus": "p",
+   "say": {
+    "vi": "\"The other\" là phát minh còn lại.",
+    "en": "\"The other\" is the second invention."
+   },
+   "fx": [
+    {
+     "k": "hl",
+     "in": "p",
+     "t": "The other was"
+    }
+   ],
+   "interact": {
+    "type": "pick",
+    "scope": "p",
+    "chunks": [
+     "The other was",
+     "something I could use to see and speak to people miles away",
+     "a tiny video camera that I could carry around in my pocket and film moments whenever I had the opportunity"
+    ],
+    "correct": [
+     "something I could use to see and speak to people miles away"
+    ],
+    "prompt": {
+     "vi": "Bấm cụm miêu tả \"The other\".",
+     "en": "Click the phrase that describes \"The other\"."
+    },
+    "hint": {
+     "vi": "Cụm miêu tả đứng ngay sau \"was\", giống câu trước.",
+     "en": "The description comes right after \"was\", like the sentence before."
+    }
+   }
+  },
+  {
+   "id": 13,
+   "focus": "p",
+   "say": {
+    "vi": "One cộng the other chính là two inventions. Hai phát minh đó là gì?",
+    "en": "One plus the other is the two inventions. What are the two inventions?"
+   },
+   "fx": [
+    {
+     "k": "hl",
+     "in": "p",
+     "t": "two inventions"
+    },
+    {
+     "k": "hl",
+     "in": "p",
+     "t": "One was"
+    },
+    {
+     "k": "note",
+     "in": "p",
+     "t": "One was",
+     "say": {
+      "vi": "= phát minh 1",
+      "en": "= invention 1"
+     }
+    },
+    {
+     "k": "hl",
+     "in": "p",
+     "t": "The other was"
+    },
+    {
+     "k": "note",
+     "in": "p",
+     "t": "The other was",
+     "say": {
+      "vi": "= phát minh 2",
+      "en": "= invention 2"
+     }
+    },
+    {
+     "k": "note",
+     "in": "p",
+     "t": "two inventions",
+     "say": {
+      "vi": "= 1 + 2",
+      "en": "= 1 + 2"
+     }
+    }
+   ],
+   "interact": {
+    "type": "choice",
+    "prompt": {
+     "vi": "Hai phát minh là:",
+     "en": "The two inventions are:"
+    },
+    "options": [
+     {
+      "vi": "a tiny video camera và the mobile phone",
+      "en": "a tiny video camera and the mobile phone"
+     },
+     {
+      "vi": "a tiny video camera và science fiction films",
+      "en": "a tiny video camera and science fiction films"
+     },
+     {
+      "vi": "a tiny video camera và the 1980s",
+      "en": "a tiny video camera and the 1980s"
+     }
+    ],
+    "correct": 0,
+    "hint": {
+     "vi": "Xem tiêu đề bài và câu miêu tả \"The other\".",
+     "en": "Look at the title and at the sentence about \"The other\"."
+    },
+    "wrongFx": [
+     {
+      "k": "hl",
+      "in": "p",
+      "t": "the mobile phone"
+     },
+     {
+      "k": "hl",
+      "in": "p",
+      "t": "something I could use to see and speak to people miles away"
+     }
+    ],
+    "ok": {
+     "vi": "Đúng: One + The other = camera + mobile phone.",
+     "en": "Correct: One + The other = camera + mobile phone."
+    }
+   }
+  },
+  {
+   "id": 14,
+   "focus": "p",
+   "say": {
+    "vi": "Câu cuối nói về phim khoa học viễn tưởng. Ai thường xem những thiết bị này?",
+    "en": "The last sentence is about science fiction films. Who often saw these devices?"
+   },
+   "fx": [
+    {
+     "k": "hl",
+     "in": "p",
+     "t": "I often saw them in science fiction films"
+    }
+   ],
+   "interact": {
+    "type": "choice",
+    "prompt": {
+     "vi": "Ai thường xem?",
+     "en": "Who often saw them?"
+    },
+    "options": [
+     {
+      "vi": "mọi người nói chung",
+      "en": "people in general"
+     },
+     {
+      "vi": "chỉ riêng tác giả",
+      "en": "only the writer"
+     }
+    ],
+    "correct": 1,
+    "hint": {
+     "vi": "Chủ ngữ của câu là \"I\".",
+     "en": "The subject of the sentence is \"I\"."
+    },
+    "wrongFx": [
+     {
+      "k": "ul",
+      "in": "p",
+      "t": "I often saw"
+     }
+    ],
+    "ok": {
+     "vi": "Đúng: chỉ riêng tác giả.",
+     "en": "Correct: only the writer."
+    }
+   }
+  },
+  {
+   "id": 15,
+   "focus": "both",
+   "say": {
+    "vi": "Đối chiếu đáp án A: bài có nhắc ý của A không?",
+    "en": "Check option A: does the text mention the idea in A?"
+   },
+   "fx": [
+    {
+     "k": "hl",
+     "in": "o:A",
+     "t": "didn't have a TV"
+    }
+   ],
+   "afterFx": [
+    {
+     "k": "mark",
+     "o": "A",
+     "v": "x"
+    }
+   ],
+   "interact": {
+    "type": "choice",
+    "prompt": {
+     "vi": "Bài có nhắc ý của A không?",
+     "en": "Does the text mention the idea in A?"
+    },
+    "options": [
+     {
+      "vi": "Có",
+      "en": "Yes"
+     },
+     {
+      "vi": "Không",
+      "en": "No"
+     }
+    ],
+    "correct": 1,
+    "hint": {
+     "vi": "Tìm trong bài xem có chỗ nào nói về TV không.",
+     "en": "Look in the text for anything about a TV."
+    },
+    "wrongFx": [
+     {
+      "k": "ul",
+      "in": "o:A",
+      "t": "TV"
+     }
+    ],
+    "ok": {
+     "vi": "Đúng: bài không nhắc đến TV. A sai.",
+     "en": "Correct: the text does not mention a TV. A is wrong."
+    }
+   }
+  },
+  {
+   "id": 16,
+   "focus": "both",
+   "say": {
+    "vi": "Đối chiếu đáp án C: bài chỉ nói về tác giả, và nói \"often\", không phải \"always\".",
+    "en": "Check option C: the text is only about the writer, and says \"often\", not \"always\"."
+   },
+   "fx": [
+    {
+     "k": "hl",
+     "in": "p",
+     "t": "I often saw them in science fiction films"
+    },
+    {
+     "k": "hl",
+     "in": "o:C",
+     "t": "always"
+    },
+    {
+     "k": "arrow",
+     "from": {
+      "in": "p",
+      "t": "often"
+     },
+     "to": {
+      "in": "o:C",
+      "t": "always"
+     }
+    }
+   ],
+   "afterFx": [
+    {
+     "k": "mark",
+     "o": "C",
+     "v": "x"
+    }
+   ],
+   "interact": {
+    "type": "choice",
+    "prompt": {
+     "vi": "\"often\" và \"always\":",
+     "en": "\"often\" and \"always\":"
+    },
+    "options": [
+     {
+      "vi": "giống nhau",
+      "en": "mean the same"
+     },
+     {
+      "vi": "khác nhau",
+      "en": "are different"
+     }
+    ],
+    "correct": 1,
+    "hint": {
+     "vi": "Nhớ quy luật: đáp án có always, never, only, solely thường sai.",
+     "en": "Remember the rule: answers with always, never, only, solely are usually wrong."
+    },
+    "ok": {
+     "vi": "Đúng: often khác always. C sai.",
+     "en": "Correct: often is not always. C is wrong."
+    }
+   }
+  },
+  {
+   "id": 17,
+   "focus": "both",
+   "say": {
+    "vi": "Đối chiếu đáp án D: \"friends who lived a long way away\" tương đương một cụm trong bài.",
+    "en": "Check option D: \"friends who lived a long way away\" matches a phrase in the text."
+   },
+   "fx": [
+    {
+     "k": "hl",
+     "in": "o:D",
+     "t": "friends who lived a long way away"
+    }
+   ],
+   "afterFx": [
+    {
+     "k": "mark",
+     "o": "D",
+     "v": "x"
+    }
+   ],
+   "interact": {
+    "type": "pick",
+    "scope": "p",
+    "chunks": [
+     "people miles away",
+     "science fiction films",
+     "plugged in"
+    ],
+    "correct": [
+     "people miles away"
+    ],
+    "prompt": {
+     "vi": "Bấm cụm tương đương trong bài.",
+     "en": "Click the matching phrase in the text."
+    },
+    "hint": {
+     "vi": "Tìm cụm nghĩa là \"người ở xa\".",
+     "en": "Find the phrase that means \"people far away\"."
+    },
+    "ok": {
+     "vi": "Đúng, cụm này có trong bài, nhưng các ý còn lại của D không liên quan nên D sai.",
+     "en": "Right, this phrase is in the text, but the rest of D is not, so D is wrong."
+    }
+   }
+  },
+  {
+   "id": 18,
+   "focus": "both",
+   "say": {
+    "vi": "Bây giờ hãy chọn đáp án đúng.",
+    "en": "Now choose the correct answer."
+   },
+   "interact": {
+    "type": "options",
+    "mode": "final",
+    "correct": "B",
+    "guessNote": true,
+    "prompt": {
+     "vi": "Bấm đáp án đúng.",
+     "en": "Click the correct answer."
+    },
+    "wrong": {
+     "A": {
+      "fx": [
+       {
+        "k": "hl",
+        "in": "o:A",
+        "t": "didn't have a TV"
+       }
+      ],
+      "hint": {
+       "vi": "A: bài không nhắc ý này.",
+       "en": "A: the text does not mention this."
+      }
+     },
+     "C": {
+      "fx": [
+       {
+        "k": "hl",
+        "in": "p",
+        "t": "often"
+       },
+       {
+        "k": "hl",
+        "in": "o:C",
+        "t": "always"
+       }
+      ],
+      "hint": {
+       "vi": "C: bài nói often, không phải always, và chỉ nói về tác giả.",
+       "en": "C: the text says often, not always, and only about the writer."
+      }
+     },
+     "D": {
+      "fx": [
+       {
+        "k": "hl",
+        "in": "p",
+        "t": "people miles away"
+       }
+      ],
+      "hint": {
+       "vi": "D: chỉ một ý trùng, các ý còn lại không liên quan.",
+       "en": "D: only one idea matches, the rest is not related."
+      }
+     }
+    },
+    "ok": {
+     "vi": "Chính xác, đáp án B.",
+     "en": "Exactly, the answer is B."
+    }
+   }
+  },
+  {
+   "id": 19,
+   "focus": "both",
+   "say": {
+    "vi": "Chính xác. \"a long way in the future\" tương đương một cụm trong bài.",
+    "en": "Exactly. \"a long way in the future\" matches a phrase in the text."
+   },
+   "fx": [
+    {
+     "k": "mark",
+     "o": "B",
+     "v": "ok"
+    },
+    {
+     "k": "hl",
+     "in": "o:B",
+     "t": "a long way in the future"
+    }
+   ],
+   "interact": {
+    "type": "pick",
+    "scope": "p",
+    "chunks": [
+     "probably not likely to happen in my lifetime",
+     "I often saw them in science fiction films",
+     "I can remember dreaming of two inventions"
+    ],
+    "correct": [
+     "probably not likely to happen in my lifetime"
+    ],
+    "prompt": {
+     "vi": "Bấm cụm trong bài làm bằng chứng cho B.",
+     "en": "Click the phrase in the text that is the evidence for B."
+    },
+    "hint": {
+     "vi": "Tìm cụm cùng nghĩa với \"a long way in the future\".",
+     "en": "Find the phrase with the same meaning as \"a long way in the future\"."
+    },
+    "ok": {
+     "vi": "Đúng: \"probably not likely to happen in my lifetime\" tương đương \"a long way in the future\".",
+     "en": "Correct: \"probably not likely to happen in my lifetime\" matches \"a long way in the future\"."
+    }
+   },
+   "afterFx": [
+    {
+     "k": "arrow",
+     "from": {
+      "in": "p",
+      "t": "probably not likely to happen in my lifetime"
+     },
+     "to": {
+      "in": "o:B",
+      "t": "a long way in the future"
+     }
+    }
+   ]
+  }
+ ]
+}
